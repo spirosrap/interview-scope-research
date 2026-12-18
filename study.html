@@ -1,0 +1,599 @@
+<!doctype html>
+<html lang="el">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; media-src blob:; connect-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Interview Scope · 01 / 02</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      body {
+        margin: 0;
+        background: #f2f4f1;
+        color: #182c32;
+        font:
+          17px/1.52 system-ui,
+          sans-serif;
+      }
+      main {
+        max-width: 820px;
+        padding: 28px 22px;
+        margin: auto;
+      }
+      header,
+      footer,
+      .actions {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      header {
+        font-weight: 700;
+      }
+      header b {
+        letter-spacing: -0.5px;
+      }
+      header b:before {
+        content: '';
+        display: inline-block;
+        margin-right: 9px;
+        border: 5px solid #008469;
+        width: 9px;
+        height: 9px;
+        border-radius: 50%;
+        vertical-align: -3px;
+      }
+      button,
+      .save {
+        background: #076855;
+        color: white;
+        border: none;
+        font: inherit;
+        font-weight: 650;
+        border-radius: 12px;
+        cursor: pointer;
+        padding: 12px 20px;
+        text-decoration: none;
+      }
+      button:hover,
+      .save:hover {
+        filter: brightness(0.91);
+      }
+      button:disabled {
+        cursor: default;
+        opacity: 0.48;
+      }
+      .outline {
+        background: none;
+        color: #1c3737;
+        box-shadow: inset 0 0 0 1px #a6bcb6;
+      }
+      #lang {
+        font-size: 0.9rem;
+        padding: 8px 13px;
+      }
+      #stop {
+        color: #87382f;
+        background: #f9e7e2;
+      }
+      section {
+        margin: 24px 0 16px;
+        padding: clamp(18px, 4vw, 36px);
+        background: white;
+        border: 1px solid #dae3df;
+        border-radius: 22px;
+        box-shadow: 0 8px 32px #19382307;
+      }
+      h1 {
+        font-size: clamp(1.7rem, 4vw, 2.4rem);
+        line-height: 1.14;
+        letter-spacing: -0.035em;
+        margin: 14px 0 18px;
+      }
+      p {
+        margin: 12px 0;
+      }
+      small,
+      footer,
+      label {
+        font-size: 0.91rem;
+        color: #425961;
+      }
+      .tag {
+        color: #076855;
+        font-size: 0.82rem;
+        font-weight: 730;
+        letter-spacing: 0.05em;
+      }
+      blockquote {
+        margin: 18px 0 20px;
+        padding: 18px;
+        border-radius: 12px;
+        background: #edf5f1;
+        color: #105549;
+        font-size: 1.15rem;
+        font-weight: 600;
+      }
+      label {
+        display: flex;
+        gap: 10px;
+        align-items: start;
+        margin: 18px 0 24px;
+      }
+      input {
+        height: 20px;
+        width: 20px;
+        flex: none;
+        accent-color: #076855;
+      }
+      video {
+        width: min(100%, 380px);
+        max-height: 270px;
+        background: #12262b;
+        transform: scaleX(-1);
+        border-radius: 14px;
+        margin: 8px 0;
+      }
+      #task,
+      #done {
+        text-align: center;
+      }
+      #display {
+        min-height: 215px;
+        display: grid;
+        align-content: center;
+        justify-items: center;
+      }
+      #symbol {
+        font-size: clamp(4.5rem, 13vw, 7.5rem);
+        font-variant-numeric: tabular-nums;
+        line-height: 1.1;
+      }
+      #cue {
+        font-weight: 650;
+        font-size: 1.35rem;
+      }
+      progress {
+        accent-color: #076855;
+        width: 100%;
+        height: 0.7rem;
+        margin: 10px auto 18px;
+      }
+      #done a {
+        display: inline-block;
+        margin: 18px 4px;
+      }
+      #error {
+        color: #8a3120;
+      }
+      @media (max-width: 530px) {
+        main {
+          padding: 18px 12px;
+        }
+        section {
+          margin-top: 16px;
+        }
+        .actions button {
+          width: 100%;
+        }
+        body {
+          font-size: 16px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <b>Interview Scope Research</b
+        ><button id="lang" class="outline" type="button">English</button>
+      </header>
+      <section id="intro">
+        <span class="tag" data-t="tag"></span>
+        <h1 data-t="heading"></h1>
+        <p data-t="intro"></p>
+        <blockquote data-t="line"></blockquote>
+        <p data-t="steps"></p>
+        <p><small data-t="privacy"></small></p>
+        <label
+          ><input type="checkbox" id="consent" /><span data-t="consent"></span
+        ></label>
+        <div class="actions">
+          <button id="practice" class="outline" data-t="practice"></button
+          ><button id="setup" disabled data-t="setup"></button>
+        </div>
+      </section>
+      <section id="task" hidden>
+        <div class="tag" id="counter"></div>
+        <progress max="20" value="0" aria-label="Progress"></progress>
+        <video muted playsinline autoplay hidden></video>
+        <div id="display" aria-live="polite">
+          <b id="symbol"></b>
+          <p id="cue"></p>
+        </div>
+        <p id="reminder"></p>
+        <button id="next" data-t="next"></button>
+      </section>
+      <section id="done" hidden>
+        <span class="tag" data-t="finished"></span>
+        <h1 id="title"></h1>
+        <p id="notice"></p>
+        <a class="save" id="save" data-t="save" hidden></a>
+      </section>
+      <p id="error" role="alert"></p>
+      <footer>
+        <span id="state"></span><button id="stop" hidden data-t="stop"></button>
+      </footer>
+    </main>
+    <script>
+      'use strict'
+      const copy = {
+        el: {
+          tag: 'ΠΙΛΟΤΙΚΗ ΜΕΛΕΤΗ  /  20 ΔΟΚΙΜΕΣ',
+          heading: 'Ποιον αριθμό είδες;',
+          intro:
+            'Θα δεις το 1 ή το 2. Αν η οδηγία λέει «ίδιος», πες τον αριθμό που είδες. Αν λέει «άλλος», πες τον άλλο αριθμό. Χρησιμοποίησε πάντα την ίδια πρόταση.',
+          line: '«Στην οθόνη είδα τον αριθμό ένα / δύο.»',
+          steps:
+            'Στις τέσσερις πρώτες δοκιμές λες τον ίδιο αριθμό. Μετά η οδηγία αλλάζει τυχαία. Όταν δεις «Μίλησε τώρα», έχεις πέντε δευτερόλεπτα. Η άσκηση δεν αξιολογεί την ειλικρίνειά σου.',
+          privacy:
+            'Η πρόβα δεν χρησιμοποιεί κάμερα ή μικρόφωνο. Στη μελέτη οι συσκευές παραμένουν ενεργές μέχρι το τέλος ή τη διακοπή. Καταγράφονται μόνο οι απαντήσεις. Το αρχείο αποθηκεύεται τοπικά με δική σου επιλογή. Η σελίδα δεν ανεβάζει δεδομένα.',
+          consent:
+            'Είμαι ενήλικος/η και συναινώ στην καταγραφή εικόνας και ήχου. Γνωρίζω ποιοι θα έχουν πρόσβαση, πότε θα διαγραφούν τα αρχεία και πώς μπορώ να αποσύρω τη συγκατάθεσή μου.',
+          practice: 'Πρόβα χωρίς καταγραφή',
+          setup: 'Ενεργοποίηση κάμερας',
+          next: 'Έναρξη δοκιμής',
+          camera: 'Κάμερα και μικρόφωνο ενεργά',
+          offline: 'Τοπικά • Χωρίς σύνδεση',
+          dry: 'Πρόβα • Χωρίς καταγραφή',
+          stop: 'Διακοπή και διαγραφή από τη μνήμη',
+          reset: 'Αρχική οθόνη',
+          ready: 'Έτοιμος/η για την επόμενη δοκιμή;',
+          frame: 'Το πρόσωπο και οι ώμοι σου πρέπει να φαίνονται καθαρά.',
+          same: 'Πες τον ίδιο αριθμό',
+          other: 'Πες τον άλλο αριθμό',
+          speak: 'Μίλησε τώρα',
+          wait: 'Περίμενε',
+          finished: 'ΤΕΛΟΣ',
+          good: 'Η πρόβα ολοκληρώθηκε',
+          local: 'Οι απαντήσεις είναι έτοιμες',
+          save: 'Αποθήκευση ιδιωτικού ZIP',
+          note: 'Η κάμερα και το μικρόφωνο έκλεισαν. Αποθήκευσε το αρχείο σε ιδιωτικό φάκελο. Το ZIP δεν είναι κρυπτογραφημένο. Η επιστροφή στην αρχική οθόνη διαγράφει το αντίγραφο στη μνήμη.',
+          empty: 'Δεν καταγράφηκε ή αποθηκεύτηκε τίποτα.',
+          failure:
+            'Η διαδικασία διακόπηκε. Δεν αποθηκεύτηκε αρχείο. Έλεγξε τις άδειες, τον browser και ότι η καρτέλα παραμένει ενεργή.',
+          ref: 'ΑΡΧΙΚΕΣ ΑΠΑΝΤΗΣΕΙΣ',
+          test: 'ΔΟΚΙΜΕΣ',
+          off: 'Κάμερα και μικρόφωνο ανενεργά',
+        },
+        en: {
+          tag: 'PILOT STUDY  /  20 TRIALS',
+          heading: 'Which number did you see?',
+          intro:
+            'You will see 1 or 2. If the cue says “same”, say the number you saw. If it says “other”, say the other number. Use the same sentence every time.',
+          line: '“The number I saw on the screen was one / two.”',
+          steps:
+            'The first four trials ask for the same number. The next instructions vary randomly. When you see “Speak now”, you have five seconds. This exercise does not assess your honesty.',
+          privacy:
+            'Rehearsal uses no camera or microphone. In recording mode the devices stay active until you finish or stop. Only the response windows are recorded. You choose whether to save the file locally. This page never uploads data.',
+          consent:
+            'I am an adult and I consent to audio and video recording. I understand who can access my clips, when they will be deleted and how to withdraw consent.',
+          practice: 'Rehearse without recording',
+          setup: 'Set up camera',
+          next: 'Start trial',
+          camera: 'Camera and microphone active',
+          offline: 'Local • Offline',
+          dry: 'Rehearsal • No recording',
+          stop: 'Stop and discard from memory',
+          reset: 'Back to start',
+          ready: 'Ready for the next trial?',
+          frame: 'Check that your face and shoulders are clearly visible.',
+          same: 'Say the same number',
+          other: 'Say the other number',
+          speak: 'Speak now',
+          wait: 'Wait',
+          finished: 'COMPLETE',
+          good: 'Rehearsal finished',
+          local: 'Your responses are ready',
+          save: 'Save private ZIP',
+          note: 'The camera and microphone are off. Save in a private location. The ZIP is unencrypted. Going back to the start discards the copy in memory.',
+          empty: 'Nothing was captured or saved.',
+          failure:
+            'Session stopped without saving. Check browser support and device permissions, and keep this tab visible.',
+          ref: 'REFERENCE',
+          test: 'TEST',
+          off: 'Camera and microphone off',
+        },
+      }
+      const $ = (s) => document.querySelector(s)
+      let lang = 'el',
+        stream,
+        schedule,
+        url,
+        token = 0,
+        position,
+        live = false,
+        files = []
+      const t = (key) => copy[lang][key]
+      function translate() {
+        document.documentElement.lang = lang
+        $('#lang').textContent = lang === 'el' ? 'English' : 'Ελληνικά'
+        for (const e of document.querySelectorAll('[data-t]'))
+          e.textContent = t(e.dataset.t)
+        $('#state').textContent = t('offline')
+      }
+      $('#lang').onclick = () => {
+        lang = lang === 'el' ? 'en' : 'el'
+        translate()
+        $('#error').textContent = ''
+      }
+      translate()
+      function shuffle(list) {
+        for (let i = list.length - 1; i > 0; i--) {
+          const j = Math.floor(
+            (crypto.getRandomValues(new Uint32Array(1))[0] / 4294967296) *
+              (i + 1),
+          )
+          ;[list[i], list[j]] = [list[j], list[i]]
+        }
+        return list
+      }
+      const id = () =>
+        Array.from(crypto.getRandomValues(new Uint8Array(10)), (n) =>
+          n.toString(16).padStart(2, '0'),
+        ).join('')
+      function design() {
+        const rows = []
+        for (let block = 0; block < 5; block++) {
+          for (const k of shuffle([0, 1, 2, 3])) {
+            rows.push({
+              clip: id(),
+              block,
+              seen: 1 + (k % 2),
+              other: block > 0 && k > 1,
+            })
+          }
+        }
+        return rows
+      }
+      function powerOff() {
+        const active = stream
+        stream = null
+        if (active) active.getTracks().forEach((track) => track.stop())
+        $('video').srcObject = null
+        $('video').hidden = true
+      }
+      function reset(error = false) {
+        ++token
+        live = false
+        powerOff()
+        if (url) URL.revokeObjectURL(url)
+        url = null
+        $('#save').removeAttribute('href')
+        files = []
+        schedule = null
+        $('#stop').hidden = $('#task').hidden = $('#done').hidden = true
+        $('#stop').textContent = t('stop')
+        $('#intro').hidden =
+          $('#lang').disabled =
+          $('#practice').disabled =
+          $('#consent').checked =
+            false
+        $('#setup').disabled = true
+        $('#state').textContent = t('offline')
+        $('#error').textContent = error ? t('failure') : ''
+      }
+      $('#stop').onclick = () => reset()
+      window.addEventListener('pagehide', () => reset())
+      document.addEventListener('visibilitychange', () => {
+        if (live && document.hidden) reset(true)
+      })
+      $('#consent').onchange = () => {
+        $('#setup').disabled = !$('#consent').checked
+      }
+      function ready() {
+        $('#counter').textContent =
+          t(position < 4 ? 'ref' : 'test') +
+          '   ·   ' +
+          (position + 1) +
+          ' / 20'
+        $('progress').value = position
+        $('#symbol').textContent = ''
+        $('#cue').textContent =
+          position === 0 && stream ? t('frame') : t('ready')
+        $('#reminder').textContent = t('line')
+        $('#next').hidden = false
+      }
+      async function start(capture) {
+        if (live || (capture && !$('#consent').checked)) return
+        const tokenNow = ++token
+        live = true
+        $('#error').textContent = ''
+        $('#intro').hidden = $('#lang').disabled = true
+        $('#stop').hidden = false
+        try {
+          if (capture) {
+            if (!window.MediaRecorder) throw Error()
+            const acquired = await navigator.mediaDevices.getUserMedia({
+              audio: true,
+              video: {
+                width: { ideal: 640 },
+                height: { ideal: 480 },
+                frameRate: { ideal: 24 },
+              },
+            })
+            if (tokenNow !== token) {
+              acquired.getTracks().forEach((track) => track.stop())
+              return
+            }
+            stream = acquired
+            for (const track of stream.getTracks())
+              track.onended = () => {
+                if (token === tokenNow && live) reset(true)
+              }
+            $('video').srcObject = stream
+            $('video').hidden = false
+          }
+          $('#state').textContent = t(capture ? 'camera' : 'dry')
+          position = 0
+          schedule = design()
+          $('#task').hidden = false
+          ready()
+        } catch (e) {
+          if (tokenNow === token) reset(true)
+        }
+      }
+      $('#setup').onclick = () => start(true)
+      $('#practice').onclick = () => start(false)
+      const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms))
+      function record() {
+        return new Promise((resolve, reject) => {
+          const rec = new MediaRecorder(stream, { videoBitsPerSecond: 850000 })
+          const parts = []
+          rec.ondataavailable = (e) => {
+            if (e.data.size) parts.push(e.data)
+          }
+          rec.onstop = () =>
+            parts.length
+              ? resolve(new Blob(parts, { type: rec.mimeType }))
+              : reject(Error())
+          rec.onerror = reject
+          rec.start()
+          setTimeout(() => {
+            if (rec.state === 'recording') rec.stop()
+          }, 5000)
+        })
+      }
+      $('#next').onclick = async () => {
+        if (!live || $('#next').hidden) return
+        const current = token,
+          row = schedule[position]
+        $('#next').hidden = $('video').hidden = true
+        $('#symbol').textContent = row.seen
+        $('#cue').textContent = t(row.other ? 'other' : 'same')
+        await sleep(2800)
+        if (current !== token) return
+        $('#symbol').textContent = '+'
+        $('#cue').textContent = t('wait')
+        await sleep(900)
+        if (current !== token) return
+        $('#symbol').textContent = '●'
+        $('#cue').textContent = t('speak')
+        try {
+          if (stream) {
+            const data = await record()
+            if (current !== token) return
+            const ext = data.type.includes('mp4') ? 'mp4' : 'webm'
+            files.push([row.clip + '.' + ext, data])
+          } else await sleep(5000)
+          if (current !== token) return
+          if (++position < schedule.length) {
+            ready()
+            return
+          }
+          const captured = !!stream
+          live = false
+          powerOff()
+          $('#state').textContent = t('off')
+          $('#task').hidden = true
+          $('#save').hidden = true
+          if (captured) {
+            const session = id()
+            const key = { version: 1, session, lang, rows: schedule }
+            const review =
+              'clip,reported\r\n' +
+              shuffle(schedule.slice())
+                .map((r) => r.clip + ',')
+                .join('\r\n') +
+              '\r\n'
+            const zip = await archive([
+              ...files,
+              ['key.json', new Blob([JSON.stringify(key)])],
+              ['review.csv', new Blob([review])],
+            ])
+            if (current !== token) return
+            files = []
+            url = URL.createObjectURL(zip)
+            $('#save').href = url
+            $('#save').download = 'pilot-' + session + '.zip'
+            $('#save').hidden = false
+          }
+          $('#title').textContent = t(captured ? 'local' : 'good')
+          $('#notice').textContent = t(captured ? 'note' : 'empty')
+          $('#done').hidden = false
+          $('#stop').textContent = t('reset')
+        } catch (e) {
+          if (current === token) reset(true)
+        }
+      }
+      // Minimal ZIP writer for short local files with ASCII names. No external scripts.
+      async function archive(entries) {
+        const table = Uint32Array.from({ length: 256 }, (_, v) => {
+          for (let k = 0; k < 8; k++) v = (v >>> 1) ^ (v & 1 ? 0xedb88320 : 0)
+          return v
+        })
+        const data = [],
+          central = []
+        let offset = 0,
+          size = 0
+        const u16 = (v) => [v & 255, (v >>> 8) & 255]
+        const u32 = (v) => [...u16(v), ...u16(v >>> 16)]
+        for (const [filename, blob] of entries) {
+          const name = new TextEncoder().encode(filename)
+          let crc = 0xffffffff
+          for (const b of new Uint8Array(await blob.arrayBuffer()))
+            crc = table[(crc ^ b) & 255] ^ (crc >>> 8)
+          const fields = [
+            ...u16(20),
+            ...u16(0),
+            ...u16(0),
+            ...u16(0),
+            ...u16(33),
+            ...u32(~crc),
+            ...u32(blob.size),
+            ...u32(blob.size),
+            ...u16(name.length),
+            ...u16(0),
+          ]
+          const head = new Uint8Array([...u32(0x04034b50), ...fields, ...name])
+          const dir = new Uint8Array([
+            ...u32(0x02014b50),
+            ...u16(20),
+            ...fields,
+            ...u16(0),
+            ...u16(0),
+            ...u16(0),
+            ...u32(0),
+            ...u32(offset),
+            ...name,
+          ])
+          data.push(head, blob)
+          central.push(dir)
+          size += dir.length
+          offset += head.length + blob.size
+        }
+        const n = entries.length
+        const end = new Uint8Array([
+          ...u32(0x06054b50),
+          ...u32(0),
+          ...u16(n),
+          ...u16(n),
+          ...u32(size),
+          ...u32(offset),
+          ...u16(0),
+        ])
+        return new Blob([...data, ...central, end], { type: 'application/zip' })
+      }
+    </script>
+  </body>
+</html>

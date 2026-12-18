@@ -13,3 +13,23 @@ This is a **scripted reporting task**. It measures whether we can distinguish fo
 5. Treat the first sessions as a feasibility pilot. Look for timing, lighting, order, device or prompt shortcuts. Keep the two languages separate. For a later model study use the four valid same-number references, analyze nonverbal features separately from duration and content, and hold out whole participants. Freeze the model, abstention and sampling rules before collecting an independent confirmation set. Establish each label's precision, coverage and false alarms with participant-level uncertainty. Do not select a cutoff on the confirmation set. No level of accuracy here alone establishes what a person believes in a real interview.
 
 The response is deliberately scripted, so vocabulary provides no useful independent vote. Fixed capture length controls file length, while speaking duration and reading load can still vary. The organizer should record any procedural deviations privately.
+
+## Review the private session
+
+With Python 3.12, run from the project folder using paths to the private archive and two independently completed copies of the CSV. Each copy must retain the original `clip,reported` header and random clip identifiers. The order of rows may differ.
+
+```sh
+python study.py "$ARCHIVE" "$REVIEW_A" "$REVIEW_B"
+```
+
+The checker validates the archive and balanced design, then prints only exclusion and retention counts. It cannot verify who reviewed a clip or whether they heard it correctly. For later feature extraction add `--manifest "$PRIVATE_DIRECTORY/approved.json"` to create a new private file with retained clip IDs, block numbers, designated labels and a random session ID. Keep that file separate from the reviewers and out of Git. A participant must never appear under multiple session IDs in an evaluation. No feature extraction, uploading or live scoring takes place on this page.
+
+## Testing without a participant
+
+The unit tests use synthetic answer keys. To test both languages and the local recording flow, install Playwright and its browsers in a development environment, then run the browser test. The WebKit pass uses rehearsal mode. Chromium is launched with simulated camera and microphone devices for a 20-clip test. Temporary files are discarded.
+
+```sh
+npm install --no-save --package-lock=false playwright
+npx playwright install webkit chromium
+node test_browser.mjs
+```

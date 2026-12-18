@@ -35,6 +35,10 @@ python report.py > preview.md
 
 The demo generates random inputs unrelated to any participant. The last command renders the published results from the aggregate file. [Methods](METHODS.md) explains the private feature-table interface and the additional verification command.
 
+## Greek and English study kit
+
+Download [study.html](study.html) and open the saved file locally. Rehearsal works without a camera or microphone. An optional adult recording session saves four references and sixteen randomized responses in a private ZIP. [The protocol and review checker](STUDY.md) explain how to verify the spoken numbers and reject incomplete blocks. No new participant recordings were used in the results above.
+
 ## Scope
 
 This is the public research companion to a local customization of [Interview Scope](https://github.com/jimclydegm/LieDetectorAstra6.3). It contains the V3 evaluation and reports. The application and the separate factual claim checker are outside this repository. No participant recordings, transcripts, individual outputs or model weights are distributed. Do not use these experiments to judge a person or make consequential decisions.
