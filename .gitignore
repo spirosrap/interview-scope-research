@@ -1,0 +1,19 @@
+# Ignore by default. Review each additional publishable path.
+/*
+!/.gitignore
+!/AGENTS.md
+!/README.md
+!/PLAN.md
+!/METHODS.md
+!/requirements.txt
+!/evaluate.py
+!/test_evaluate.py
+!/study.html
+!/STUDY.md
+!/study.py
+!/test_study.py
+!/test_browser.mjs
+!/results.json
+!/RESULTS.md
+!/report.py
+!/report.html
