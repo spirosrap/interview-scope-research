@@ -305,6 +305,14 @@
           unlabelled: 'Unlabelled baseline',
           absolute: 'No baseline',
           size: 'Duration and word count',
+          'replication.new_games': 'New Greek players · eligible',
+          'replication.new_all': 'New Greek players · before filtering',
+          'replication.new_complete': 'New Greek players · complete rounds',
+          'replication.expanded': 'New Greek players · all formats',
+          'replication.earlier': 'Earlier Greek players · original 19/24',
+          always: 'Always choosing true',
+          carry:
+            'Forced choices matched 9 of 16 new statements. The earlier result was 19 of 24. The mixed-format test includes the paired games.',
           'controlled.all': 'Controlled · four channels',
           'controlled.matched': 'Controlled · similar durations',
           'controlled.transfer': 'Greek games · controlled model',
@@ -348,6 +356,14 @@
           unlabelled: 'Δείγμα χωρίς σήμανση',
           absolute: 'Χωρίς δείγμα αναφοράς',
           size: 'Διάρκεια και πλήθος λέξεων',
+          'replication.new_games': 'Νέοι παίκτες · έγκυρα δείγματα',
+          'replication.new_all': 'Νέοι παίκτες · πριν το φίλτρο',
+          'replication.new_complete': 'Νέοι παίκτες · πλήρεις γύροι',
+          'replication.expanded': 'Νέοι παίκτες · όλα τα παιχνίδια',
+          'replication.earlier': 'Αρχικό δείγμα · 19/24',
+          always: 'Πάντα «αλήθεια»',
+          carry:
+            'Με υποχρεωτική επιλογή, το μοντέλο βρήκε 9 από τις 16 νέες απαντήσεις. Στο αρχικό δείγμα βρήκε 19 από τις 24. Η δοκιμή όλων των παιχνιδιών περιλαμβάνει και τα παιχνίδια σε ζευγάρια.',
           'controlled.all': 'Πείραμα · τέσσερα μοντέλα',
           'controlled.matched': 'Πείραμα · παρόμοια διάρκεια',
           'controlled.transfer': 'Ελληνικά παιχνίδια · πείραμα',
@@ -366,9 +382,9 @@
       }
       const $ = (id) => document.getElementById(id)
       let lang = 'en',
-        rule = 'agree90',
-        sample = 'trials.transfer',
-        model = 'absolute'
+        rule = 'forced',
+        sample = 'replication.new_games',
+        model = 'unlabelled'
       const t = (k) => strings[lang][k]
       const pct = (v) =>
         v === null
@@ -464,9 +480,18 @@
           truths +
           '. ' +
           t(
-            subset === 'transfer' ? 'gr' : base === 'trials' ? 'court' : 'ctl',
+            base === 'replication'
+              ? 'carry'
+              : subset === 'transfer'
+                ? 'gr'
+                : base === 'trials'
+                  ? 'court'
+                  : 'ctl',
           ) +
-          (model === 'size' ? ' ' + t('single') : '')
+          (model === 'size' ? ' ' + t('single') : '') +
+          (base === 'replication'
+            ? ' ' + t('always') + ' · ' + truths + ' / ' + a.n + '.'
+            : '')
       }
       function options() {
         document.documentElement.lang = lang

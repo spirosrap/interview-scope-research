@@ -9,6 +9,16 @@ const browser = await webkit.launch({
 const data = JSON.parse(
   readFileSync(new URL('./results.json', import.meta.url)),
 )
+const fresh = JSON.parse(
+  readFileSync(new URL('./replication.json', import.meta.url)),
+)
+data.replication = {
+  new_games: { unlabelled: fresh.paired_games.eligible },
+  new_all: { unlabelled: fresh.paired_games.all_later },
+  new_complete: { unlabelled: fresh.paired_games.complete_rounds },
+  expanded: { unlabelled: fresh.all_formats.eligible },
+  earlier: { unlabelled: data.controlled.transfer.unlabelled },
+}
 const errors = []
 let comparisons = 0
 try {
@@ -18,6 +28,11 @@ try {
     if (!r.url().startsWith('file:')) errors.push(r.url())
   })
   await page.goto(new URL('./report.html', import.meta.url).href)
+  assert.equal(await page.locator('#correct').textContent(), '9 / 16')
+  assert.equal(
+    await page.locator('#sample').inputValue(),
+    'replication.new_games',
+  )
   for (const lang of ['en', 'el']) {
     if (lang === 'el') {
       await page.setViewportSize({ width: 375, height: 812 })

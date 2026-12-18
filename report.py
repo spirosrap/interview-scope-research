@@ -40,7 +40,7 @@ def report(data):
         "",
         "The first row in each section is the primary test. Each table also includes weaker rules and comparison models. The size control uses a single base model. Greek transfer reuses the same target clips across different source models. Do not add the rows together.",
         "",
-        "[Overview](README.md) · [Plan](PLAN.md) · [Counts, group support and intervals](results.json)",
+        "[New Greek test](GREEK_TEST.md) · [Overview](README.md) · [Plan](PLAN.md) · [Counts, group support and intervals](results.json)",
     ]
     for src, heading in SOURCES.items():
         for section, models in data[src].items():
@@ -64,6 +64,19 @@ def report(data):
 
 
 def html(data):
+    new = json.loads(Path("replication.json").read_text())
+    samples = {
+        "new_games": new["paired_games"]["eligible"],
+        "new_all": new["paired_games"]["all_later"],
+        "new_complete": new["paired_games"]["complete_rounds"],
+        "expanded": new["all_formats"]["eligible"],
+        "earlier": data["controlled"]["transfer"]["unlabelled"],
+    }
+    data = {
+        "replication": {k: {"unlabelled": v} for k, v in samples.items() if v},
+        **data,
+    }
+
     payload = json.dumps(data, allow_nan=False, separators=(",", ":")).replace(
         "<", "\\u003c"
     )

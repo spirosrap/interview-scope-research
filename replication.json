@@ -1,0 +1,666 @@
+{
+  "paired_games": {
+    "reference_statements": 12,
+    "later_candidates": 30,
+    "tracking_excluded": 14,
+    "eligible": {
+      "n": 16,
+      "groups": 4,
+      "actual_false": 6,
+      "brier": 0.316257,
+      "forced": {
+        "calls": 16,
+        "abstain": 0,
+        "coverage": 1.0,
+        "hits": 9,
+        "accuracy": 0.5625,
+        "interval": null,
+        "false_alarms": 4,
+        "false_alarm_rate": 0.4,
+        "true": {
+          "calls": 9,
+          "hits": 6,
+          "groups": 2,
+          "precision": 0.666667,
+          "interval": null
+        },
+        "false": {
+          "calls": 7,
+          "hits": 3,
+          "groups": 2,
+          "precision": 0.428571,
+          "interval": null
+        }
+      },
+      "agreement": {
+        "calls": 1,
+        "abstain": 15,
+        "coverage": 0.0625,
+        "hits": 1,
+        "accuracy": 1.0,
+        "interval": null,
+        "false_alarms": 0,
+        "false_alarm_rate": 0.0,
+        "true": {
+          "calls": 1,
+          "hits": 1,
+          "groups": 1,
+          "precision": 1.0,
+          "interval": null
+        },
+        "false": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        }
+      },
+      "agree80": {
+        "calls": 0,
+        "abstain": 16,
+        "coverage": 0.0,
+        "hits": 0,
+        "accuracy": null,
+        "interval": null,
+        "false_alarms": 0,
+        "false_alarm_rate": 0.0,
+        "true": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        },
+        "false": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        }
+      },
+      "agree90": {
+        "calls": 0,
+        "abstain": 16,
+        "coverage": 0.0,
+        "hits": 0,
+        "accuracy": null,
+        "interval": null,
+        "false_alarms": 0,
+        "false_alarm_rate": 0.0,
+        "true": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        },
+        "false": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        }
+      },
+      "always_true_hits": 10,
+      "always_true_accuracy": 0.625,
+      "balanced_accuracy": 0.55,
+      "equal_speaker_accuracy": 0.670833
+    },
+    "all_later": {
+      "n": 30,
+      "groups": 4,
+      "actual_false": 10,
+      "brier": 0.314044,
+      "forced": {
+        "calls": 30,
+        "abstain": 0,
+        "coverage": 1.0,
+        "hits": 13,
+        "accuracy": 0.433333,
+        "interval": null,
+        "false_alarms": 11,
+        "false_alarm_rate": 0.55,
+        "true": {
+          "calls": 15,
+          "hits": 9,
+          "groups": 3,
+          "precision": 0.6,
+          "interval": null
+        },
+        "false": {
+          "calls": 15,
+          "hits": 4,
+          "groups": 3,
+          "precision": 0.266667,
+          "interval": null
+        }
+      },
+      "agreement": {
+        "calls": 2,
+        "abstain": 28,
+        "coverage": 0.066667,
+        "hits": 1,
+        "accuracy": 0.5,
+        "interval": null,
+        "false_alarms": 0,
+        "false_alarm_rate": 0.0,
+        "true": {
+          "calls": 2,
+          "hits": 1,
+          "groups": 2,
+          "precision": 0.5,
+          "interval": null
+        },
+        "false": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        }
+      },
+      "agree80": {
+        "calls": 0,
+        "abstain": 30,
+        "coverage": 0.0,
+        "hits": 0,
+        "accuracy": null,
+        "interval": null,
+        "false_alarms": 0,
+        "false_alarm_rate": 0.0,
+        "true": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        },
+        "false": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        }
+      },
+      "agree90": {
+        "calls": 0,
+        "abstain": 30,
+        "coverage": 0.0,
+        "hits": 0,
+        "accuracy": null,
+        "interval": null,
+        "false_alarms": 0,
+        "false_alarm_rate": 0.0,
+        "true": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        },
+        "false": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        }
+      },
+      "always_true_hits": 20,
+      "always_true_accuracy": 0.666667,
+      "balanced_accuracy": 0.425,
+      "equal_speaker_accuracy": 0.444444
+    },
+    "complete_rounds": {
+      "n": 9,
+      "groups": 2,
+      "actual_false": 3,
+      "brier": 0.399917,
+      "forced": {
+        "calls": 9,
+        "abstain": 0,
+        "coverage": 1.0,
+        "hits": 4,
+        "accuracy": 0.444444,
+        "interval": null,
+        "false_alarms": 4,
+        "false_alarm_rate": 0.666667,
+        "true": {
+          "calls": 3,
+          "hits": 2,
+          "groups": 1,
+          "precision": 0.666667,
+          "interval": null
+        },
+        "false": {
+          "calls": 6,
+          "hits": 2,
+          "groups": 1,
+          "precision": 0.333333,
+          "interval": null
+        }
+      },
+      "agreement": {
+        "calls": 0,
+        "abstain": 9,
+        "coverage": 0.0,
+        "hits": 0,
+        "accuracy": null,
+        "interval": null,
+        "false_alarms": 0,
+        "false_alarm_rate": 0.0,
+        "true": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        },
+        "false": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        }
+      },
+      "agree80": {
+        "calls": 0,
+        "abstain": 9,
+        "coverage": 0.0,
+        "hits": 0,
+        "accuracy": null,
+        "interval": null,
+        "false_alarms": 0,
+        "false_alarm_rate": 0.0,
+        "true": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        },
+        "false": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        }
+      },
+      "agree90": {
+        "calls": 0,
+        "abstain": 9,
+        "coverage": 0.0,
+        "hits": 0,
+        "accuracy": null,
+        "interval": null,
+        "false_alarms": 0,
+        "false_alarm_rate": 0.0,
+        "true": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        },
+        "false": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        }
+      },
+      "always_true_hits": 6,
+      "always_true_accuracy": 0.666667,
+      "balanced_accuracy": 0.5,
+      "equal_speaker_accuracy": 0.5
+    }
+  },
+  "all_formats": {
+    "reference_statements": 18,
+    "later_candidates": 39,
+    "tracking_excluded": 18,
+    "eligible": {
+      "n": 21,
+      "groups": 5,
+      "actual_false": 8,
+      "brier": 0.280803,
+      "forced": {
+        "calls": 21,
+        "abstain": 0,
+        "coverage": 1.0,
+        "hits": 13,
+        "accuracy": 0.619048,
+        "interval": null,
+        "false_alarms": 4,
+        "false_alarm_rate": 0.307692,
+        "true": {
+          "calls": 13,
+          "hits": 9,
+          "groups": 3,
+          "precision": 0.692308,
+          "interval": null
+        },
+        "false": {
+          "calls": 8,
+          "hits": 4,
+          "groups": 3,
+          "precision": 0.5,
+          "interval": null
+        }
+      },
+      "agreement": {
+        "calls": 1,
+        "abstain": 20,
+        "coverage": 0.047619,
+        "hits": 1,
+        "accuracy": 1.0,
+        "interval": null,
+        "false_alarms": 0,
+        "false_alarm_rate": 0.0,
+        "true": {
+          "calls": 1,
+          "hits": 1,
+          "groups": 1,
+          "precision": 1.0,
+          "interval": null
+        },
+        "false": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        }
+      },
+      "agree80": {
+        "calls": 0,
+        "abstain": 21,
+        "coverage": 0.0,
+        "hits": 0,
+        "accuracy": null,
+        "interval": null,
+        "false_alarms": 0,
+        "false_alarm_rate": 0.0,
+        "true": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        },
+        "false": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        }
+      },
+      "agree90": {
+        "calls": 0,
+        "abstain": 21,
+        "coverage": 0.0,
+        "hits": 0,
+        "accuracy": null,
+        "interval": null,
+        "false_alarms": 0,
+        "false_alarm_rate": 0.0,
+        "true": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        },
+        "false": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        }
+      },
+      "always_true_hits": 13,
+      "always_true_accuracy": 0.619048,
+      "balanced_accuracy": 0.596154,
+      "equal_speaker_accuracy": 0.696667
+    },
+    "all_later": {
+      "n": 39,
+      "groups": 6,
+      "actual_false": 13,
+      "brier": 0.324149,
+      "forced": {
+        "calls": 39,
+        "abstain": 0,
+        "coverage": 1.0,
+        "hits": 18,
+        "accuracy": 0.461538,
+        "interval": null,
+        "false_alarms": 13,
+        "false_alarm_rate": 0.5,
+        "true": {
+          "calls": 21,
+          "hits": 13,
+          "groups": 5,
+          "precision": 0.619048,
+          "interval": null
+        },
+        "false": {
+          "calls": 18,
+          "hits": 5,
+          "groups": 5,
+          "precision": 0.277778,
+          "interval": null
+        }
+      },
+      "agreement": {
+        "calls": 2,
+        "abstain": 37,
+        "coverage": 0.051282,
+        "hits": 1,
+        "accuracy": 0.5,
+        "interval": null,
+        "false_alarms": 0,
+        "false_alarm_rate": 0.0,
+        "true": {
+          "calls": 2,
+          "hits": 1,
+          "groups": 2,
+          "precision": 0.5,
+          "interval": null
+        },
+        "false": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        }
+      },
+      "agree80": {
+        "calls": 0,
+        "abstain": 39,
+        "coverage": 0.0,
+        "hits": 0,
+        "accuracy": null,
+        "interval": null,
+        "false_alarms": 0,
+        "false_alarm_rate": 0.0,
+        "true": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        },
+        "false": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        }
+      },
+      "agree90": {
+        "calls": 0,
+        "abstain": 39,
+        "coverage": 0.0,
+        "hits": 0,
+        "accuracy": null,
+        "interval": null,
+        "false_alarms": 0,
+        "false_alarm_rate": 0.0,
+        "true": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        },
+        "false": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        }
+      },
+      "always_true_hits": 26,
+      "always_true_accuracy": 0.666667,
+      "balanced_accuracy": 0.442308,
+      "equal_speaker_accuracy": 0.435185
+    },
+    "complete_rounds": {
+      "n": 12,
+      "groups": 3,
+      "actual_false": 4,
+      "brier": 0.303395,
+      "forced": {
+        "calls": 12,
+        "abstain": 0,
+        "coverage": 1.0,
+        "hits": 7,
+        "accuracy": 0.583333,
+        "interval": null,
+        "false_alarms": 4,
+        "false_alarm_rate": 0.5,
+        "true": {
+          "calls": 5,
+          "hits": 4,
+          "groups": 2,
+          "precision": 0.8,
+          "interval": null
+        },
+        "false": {
+          "calls": 7,
+          "hits": 3,
+          "groups": 2,
+          "precision": 0.428571,
+          "interval": null
+        }
+      },
+      "agreement": {
+        "calls": 0,
+        "abstain": 12,
+        "coverage": 0.0,
+        "hits": 0,
+        "accuracy": null,
+        "interval": null,
+        "false_alarms": 0,
+        "false_alarm_rate": 0.0,
+        "true": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        },
+        "false": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        }
+      },
+      "agree80": {
+        "calls": 0,
+        "abstain": 12,
+        "coverage": 0.0,
+        "hits": 0,
+        "accuracy": null,
+        "interval": null,
+        "false_alarms": 0,
+        "false_alarm_rate": 0.0,
+        "true": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        },
+        "false": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        }
+      },
+      "agree90": {
+        "calls": 0,
+        "abstain": 12,
+        "coverage": 0.0,
+        "hits": 0,
+        "accuracy": null,
+        "interval": null,
+        "false_alarms": 0,
+        "false_alarm_rate": 0.0,
+        "true": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        },
+        "false": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        }
+      },
+      "always_true_hits": 8,
+      "always_true_accuracy": 0.666667,
+      "balanced_accuracy": 0.625,
+      "equal_speaker_accuracy": 0.666667
+    }
+  },
+  "diagnostics": {
+    "old_within_speaker": {
+      "both_classes": 4,
+      "constant_decision": 0,
+      "pairs": 30,
+      "false_ranked_higher": 24,
+      "ties": 0
+    },
+    "new_within_speaker": {
+      "both_classes": 3,
+      "constant_decision": 3,
+      "pairs": 17,
+      "false_ranked_higher": 7,
+      "ties": 0
+    },
+    "median_seconds_retained": 2.72,
+    "median_seconds_excluded": 1.56
+  }
+}

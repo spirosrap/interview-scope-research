@@ -4,7 +4,7 @@ Counts in the last three columns give correct calls over calls issued. **—** m
 
 The first row in each section is the primary test. Each table also includes weaker rules and comparison models. The size control uses a single base model. Greek transfer reuses the same target clips across different source models. Do not add the rows together.
 
-[Overview](README.md) · [Plan](PLAN.md) · [Counts, group support and intervals](results.json)
+[New Greek test](GREEK_TEST.md) · [Overview](README.md) · [Plan](PLAN.md) · [Counts, group support and intervals](results.json)
 
 ## Controlled · four channels · Grouped test
 

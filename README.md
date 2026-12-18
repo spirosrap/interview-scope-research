@@ -2,11 +2,13 @@
 
 Can agreement between face, movement, voice and language models make a behavioral label more reliable? This repository tests that question on held-out recordings. The code reports aggregate errors and how often it declines to classify an answer. It does not rate anyone's honesty.
 
+**New Greek test.** The earlier 19/24 result fell to **9/16** on four new players in comparable games. Always choosing true got 10/16. Only three of seven false calls matched the reveal. [See the new test, exclusions and within-player checks](GREEK_TEST.md).
+
 **V3 did not reach 90% precision for both labels.** The strict rule required all channels to agree and the combined score to reach 90% in that direction. On controlled answers the rule abstained every time. The courtroom model transferred poorly to Greek speech, where seven of eleven confident false calls conflicted with the game's reveal.
 
 [Interactive report · English / Ελληνικά](report.html) · [All results](RESULTS.md) · [Evaluation plan](PLAN.md) · [Sources and methods](METHODS.md) · [Aggregate data](results.json)
 
-Download [report.html](report.html) and open the saved file locally to compare all four decision rules offline. The report defaults to the Greek transfer test that exposed the most false alarms at the strict cutoff.
+Download [report.html](report.html) and open the saved file locally to compare all four decision rules offline. The report opens on the new Greek players. Choose the earlier Greek sample to compare the same rule on the original players.
 
 ## What happened at the 90% cutoff
 
