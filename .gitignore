@@ -20,3 +20,8 @@
 !/verify.py
 !/report.html.in
 !/test_report.mjs
+!/GREEK_PLAN.md
+!/GREEK_TEST.md
+!/replication.py
+!/test_replication.py
+!/replication.json
