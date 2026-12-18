@@ -4,7 +4,9 @@ Can agreement between face, movement, voice and language models make a behaviora
 
 **V3 did not reach 90% precision for both labels.** The strict rule required all channels to agree and the combined score to reach 90% in that direction. On controlled answers the rule abstained every time. The courtroom model transferred poorly to Greek speech, where seven of eleven confident false calls conflicted with the game's reveal.
 
-[All results](RESULTS.md) · [Evaluation plan](PLAN.md) · [Sources and methods](METHODS.md) · [Aggregate data](results.json)
+[Interactive report · English / Ελληνικά](report.html) · [All results](RESULTS.md) · [Evaluation plan](PLAN.md) · [Sources and methods](METHODS.md) · [Aggregate data](results.json)
+
+Download [report.html](report.html) and open the saved file locally to compare all four decision rules offline. The report defaults to the Greek transfer test that exposed the most false alarms at the strict cutoff.
 
 ## What happened at the 90% cutoff
 
@@ -31,13 +33,16 @@ python -m pip install -r requirements.txt
 python -m unittest -v
 python evaluate.py --demo
 python report.py > preview.md
+python report.py --html > preview.html
 ```
 
-The demo generates random inputs unrelated to any participant. The last command renders the published results from the aggregate file. [Methods](METHODS.md) explains the private feature-table interface and the additional verification command.
+The demo generates random inputs unrelated to any participant. The two report commands render the published results from the aggregate file. [Methods](METHODS.md) explains the private feature-table interface and the additional verification command.
 
 ## Greek and English study kit
 
 Download [study.html](study.html) and open the saved file locally. Rehearsal works without a camera or microphone. An optional adult recording session saves four references and sixteen randomized responses in a private ZIP. [The protocol and review checker](STUDY.md) explain how to verify the spoken numbers and reject incomplete blocks. No new participant recordings were used in the results above.
+
+With the browser test dependencies described in the [study guide](STUDY.md), run `node test_report.mjs` to check both languages against the published counts.
 
 ## Scope
 

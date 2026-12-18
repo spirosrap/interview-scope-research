@@ -18,3 +18,5 @@
 !/report.py
 !/report.html
 !/verify.py
+!/report.html.in
+!/test_report.mjs

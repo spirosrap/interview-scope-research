@@ -1,5 +1,6 @@
 """Create the aggregate report from results.json without access to private inputs."""
 
+import argparse
 import json
 from pathlib import Path
 
@@ -62,5 +63,16 @@ def report(data):
     return "\n".join(lines) + "\n"
 
 
+def html(data):
+    payload = json.dumps(data, allow_nan=False, separators=(",", ":")).replace(
+        "<", "\\u003c"
+    )
+    return Path("report.html.in").read_text().replace("__RESULTS__", payload)
+
+
 if __name__ == "__main__":
-    print(report(json.loads(Path("results.json").read_text())), end="")
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--html", action="store_true")
+    args = parser.parse_args()
+    results = json.loads(Path("results.json").read_text())
+    print(html(results) if args.html else report(results), end="")

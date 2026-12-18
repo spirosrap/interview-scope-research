@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'"
+    />
+    <title>Interview Scope · V3</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #f2f4f1;
+        color: #182c32;
+        font:
+          16px/1.45 system-ui,
+          sans-serif;
+        font-variant-numeric: tabular-nums;
+      }
+      main {
+        max-width: 1060px;
+        margin: auto;
+        padding: 30px 24px;
+      }
+      header,
+      .line,
+      .key,
+      .figures {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      header b {
+        letter-spacing: -0.4px;
+      }
+      header b:before {
+        content: '';
+        display: inline-block;
+        margin-right: 9px;
+        border: 5px solid #008469;
+        width: 9px;
+        height: 9px;
+        border-radius: 50%;
+        vertical-align: -3px;
+      }
+      button,
+      select {
+        font: inherit;
+        color: inherit;
+        background: white;
+        border: 1px solid #b8cbc2;
+        border-radius: 10px;
+        padding: 10px 12px;
+        cursor: pointer;
+      }
+      button {
+        padding: 6px 12px;
+        font-weight: 600;
+      }
+      h1 {
+        font-size: clamp(1.85rem, 4.1vw, 2.65rem);
+        line-height: 1.1;
+        letter-spacing: -0.045em;
+        margin: 28px 0 12px;
+      }
+      p {
+        margin: 8px 0 16px;
+      }
+      .sub,
+      small,
+      footer,
+      label,
+      .key {
+        color: #495e62;
+      }
+      .sub {
+        max-width: 820px;
+      }
+      .filters {
+        display: grid;
+        grid-template-columns: 1.3fr 1fr;
+        gap: 16px;
+        margin: 24px 0 16px;
+      }
+      label {
+        font-size: 0.91rem;
+        font-weight: 600;
+        min-width: 0;
+      }
+      select {
+        min-height: 42px;
+        display: block;
+        margin-top: 6px;
+        width: 100%;
+        color: #152e31;
+        font-size: 1rem;
+      }
+      .panel {
+        background: white;
+        border: 1px solid #dbe5de;
+        border-radius: 18px;
+        padding: clamp(12px, 2.5vw, 26px);
+      }
+      .rules {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 5px;
+        background: #e9efeb;
+        border-radius: 12px;
+        padding: 4px;
+      }
+      .rules button {
+        font-size: 0.93rem;
+        background: transparent;
+        min-height: 42px;
+        border: none;
+      }
+      .rules button[aria-pressed='true'] {
+        background: #174a43;
+        color: #fff;
+      }
+      #total {
+        margin: 18px 0 14px;
+        font-size: 0.94rem;
+      }
+      .figures {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        margin: 16px 0;
+      }
+      .figures strong {
+        display: block;
+        font-size: clamp(1.5rem, 4vw, 2.2rem);
+        letter-spacing: -0.04em;
+      }
+      .figures span {
+        font-size: 0.88rem;
+        color: #415958;
+      }
+      .track {
+        display: flex;
+        height: 15px;
+        overflow: hidden;
+        border-radius: 6px;
+        background: #e6ebea;
+        margin: 10px 0 12px;
+      }
+      .hit {
+        background: #087963;
+      }
+      .miss {
+        background: #c3542c;
+      }
+      .blank {
+        background: #e6ebea;
+      }
+      .key {
+        justify-content: flex-start;
+        gap: 21px;
+        font-size: 0.88rem;
+      }
+      .key i {
+        display: inline-block;
+        width: 10px;
+        height: 10px;
+        border-radius: 3px;
+        margin-right: 6px;
+      }
+      .cards {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+        margin-top: 22px;
+      }
+      article {
+        border: 1px solid #dae4de;
+        border-radius: 13px;
+        padding: 16px;
+      }
+      article strong {
+        font-size: 1.65rem;
+      }
+      article p {
+        margin: 6px 0;
+        font-size: 0.96rem;
+      }
+      article small {
+        font-size: 0.85rem;
+      }
+      aside {
+        background: #f9f2df;
+        color: #553e20;
+        border-radius: 12px;
+        margin-top: 18px;
+        padding: 14px;
+      }
+      footer {
+        font-size: 0.9rem;
+        margin-top: 16px;
+      }
+      @media (max-width: 690px) {
+        main {
+          padding: 18px 12px;
+        }
+        .cards,
+        .filters {
+          grid-template-columns: 1fr;
+          gap: 10px;
+        }
+        .rules {
+          grid-template-columns: 1fr 1fr;
+        }
+        .figures {
+          gap: 6px;
+          align-items: start;
+        }
+        .key {
+          gap: 10px;
+        }
+        .figures span {
+          font-size: 0.79rem;
+        }
+        article {
+          padding: 12px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <b>Interview Scope Research · V3</b><button id="lang">Ελληνικά</button>
+      </header>
+      <h1 data-t="title"></h1>
+      <p class="sub" data-t="lead"></p>
+      <div class="filters">
+        <label
+          ><span data-t="sample"></span
+          ><select id="sample"></select
+        ></label>
+        <label
+          ><span data-t="reference"></span
+          ><select id="reference"></select
+        ></label>
+      </div>
+      <section class="panel">
+        <div class="rules" id="rules"></div>
+        <div aria-live="polite">
+          <div id="total"></div>
+          <div id="overall"></div>
+          <div class="figures">
+            <div>
+              <strong id="coverage"></strong><span data-t="coverage"></span>
+            </div>
+            <div>
+              <strong id="correct"></strong><span data-t="correct"></span>
+            </div>
+            <div>
+              <strong id="silent"></strong><span data-t="silent"></span>
+            </div>
+          </div>
+          <div class="cards">
+            <article id="true"></article>
+            <article id="false"></article>
+          </div>
+          <aside id="warning"></aside>
+        </div>
+      </section>
+      <footer data-t="foot"></footer>
+    </main>
+    <script>
+      const results = __RESULTS__
+      const strings = {
+        en: {
+          title: 'How often was the label right?',
+          lead: 'The 90% rule required a high score and agreement across the models. No test demonstrated 90% precision for both labels. Change the rule to see which errors remain.',
+          sample: 'Evaluation sample',
+          reference: 'Model',
+          coverage: 'Answers labelled',
+          correct: 'Correct / labelled',
+          silent: 'No label',
+          right: 'Correct',
+          wrong: 'Incorrect',
+          abstain: 'No label',
+          groups: 'groups',
+          answers: 'answers',
+          truths: 'designated truths',
+          true: 'Called true',
+          false: 'Called false',
+          precision: 'correct calls',
+          from: 'Contributing groups',
+          none: 'No calls. Precision is unknown.',
+          alarms: 'Designated truths flagged false',
+          forced: 'Always decide',
+          agreement: 'Agreement only',
+          agree80: 'Agree + 80%',
+          agree90: 'Agree + 90%',
+          personal: 'Designated true baseline',
+          unlabelled: 'Unlabelled baseline',
+          absolute: 'No baseline',
+          size: 'Duration and word count',
+          'controlled.all': 'Controlled · four channels',
+          'controlled.matched': 'Controlled · similar durations',
+          'controlled.transfer': 'Greek games · controlled model',
+          'speech.all': 'Controlled · voice and language',
+          'speech.matched': 'Speech · similar durations',
+          'speech.transfer': 'Greek games · speech model',
+          'trials.all': 'Courtroom · four channels',
+          'trials.transfer': 'Greek games · courtroom model',
+          gr: 'Game reveals are self-reported. These few speakers cannot establish reliability for Greek interviews.',
+          court:
+            'The labels come from case outcomes. A case may contain more than one speaker.',
+          ctl: 'The labels reflect assigned conditions in a controlled exercise.',
+          single: 'The size control has a single base vote.',
+          foot: 'All numbers describe groups of recordings. A model score is not a probability that an individual is lying. The two controlled samples overlap, as do the Greek tests. Each bar uses its own denominator.',
+        },
+        el: {
+          title: 'Πόσο συχνά ήταν σωστή η ένδειξη;',
+          lead: 'Ο κανόνας του 90% απαιτεί υψηλή βαθμολογία και συμφωνία των μοντέλων. Καμία δοκιμή δεν τεκμηρίωσε ακρίβεια 90% και για τις δύο ενδείξεις. Άλλαξε τον κανόνα για να δεις πόσα λάθη απομένουν.',
+          sample: 'Δείγμα αξιολόγησης',
+          reference: 'Μοντέλο',
+          coverage: 'Κάλυψη',
+          correct: 'Σωστές / ενδείξεις',
+          silent: 'Χωρίς ένδειξη',
+          right: 'Σωστές',
+          wrong: 'Λάθος',
+          abstain: 'Χωρίς ένδειξη',
+          groups: 'ομάδες',
+          answers: 'απαντήσεις',
+          truths: 'με σήμανση «αλήθεια»',
+          true: 'Ένδειξη «Αλήθεια»',
+          false: 'Ένδειξη «Ψέμα»',
+          precision: 'σωστές ενδείξεις',
+          from: 'Ομάδες με ένδειξη',
+          none: 'Καμία ένδειξη. Η ακρίβεια είναι άγνωστη.',
+          alarms: 'Απαντήσεις με σήμανση «αλήθεια» που χαρακτηρίστηκαν «ψέμα»',
+          forced: 'Πάντα ένδειξη',
+          agreement: 'Μόνο συμφωνία',
+          agree80: 'Συμφωνία + 80%',
+          agree90: 'Συμφωνία + 90%',
+          personal: 'Δείγμα με σήμανση «αλήθεια»',
+          unlabelled: 'Δείγμα χωρίς σήμανση',
+          absolute: 'Χωρίς δείγμα αναφοράς',
+          size: 'Διάρκεια και πλήθος λέξεων',
+          'controlled.all': 'Πείραμα · τέσσερα μοντέλα',
+          'controlled.matched': 'Πείραμα · παρόμοια διάρκεια',
+          'controlled.transfer': 'Ελληνικά παιχνίδια · πείραμα',
+          'speech.all': 'Πείραμα · φωνή και γλώσσα',
+          'speech.matched': 'Ομιλία · παρόμοια διάρκεια',
+          'speech.transfer': 'Ελληνικά παιχνίδια · ομιλία',
+          'trials.all': 'Δίκες · τέσσερα μοντέλα',
+          'trials.transfer': 'Ελληνικά παιχνίδια · μοντέλο δικών',
+          gr: 'Οι απαντήσεις προέρχονται από τις αποκαλύψεις των παικτών. Οι ομιλητές είναι πολύ λίγοι για να εκτιμηθεί η αξιοπιστία σε ελληνικές συνεντεύξεις.',
+          court:
+            'Οι σημάνσεις βασίζονται στις εκβάσεις των δικών. Σε μια υπόθεση μπορεί να μιλούν διαφορετικά άτομα.',
+          ctl: 'Οι σημάνσεις αντιστοιχούν στις οδηγίες ενός ελεγχόμενου πειράματος.',
+          single: 'Η σύγκριση με βάση το μήκος χρησιμοποιεί μόνο μία ψήφο.',
+          foot: 'Οι αριθμοί περιγράφουν σύνολα καταγραφών. Η βαθμολογία δεν εκφράζει την πιθανότητα να λέει ψέματα ένα άτομο. Τα δείγματα του πειράματος επικαλύπτονται, όπως και τα ελληνικά δείγματα. Κάθε μπάρα έχει δικό της παρονομαστή.',
+        },
+      }
+      const $ = (id) => document.getElementById(id)
+      let lang = 'en',
+        rule = 'agree90',
+        sample = 'trials.transfer',
+        model = 'absolute'
+      const t = (k) => strings[lang][k]
+      const pct = (v) =>
+        v === null
+          ? '—'
+          : new Intl.NumberFormat(lang, {
+              style: 'percent',
+              maximumFractionDigits: 1,
+            }).format(v)
+      function bar(hits, calls, n) {
+        return (
+          '<div class="track"><div class="hit" style="width:' +
+          (100 * hits) / n +
+          '%"></div><div class="miss" style="width:' +
+          (100 * (calls - hits)) / n +
+          '%"></div></div>'
+        )
+      }
+      function render() {
+        const [base, subset] = sample.split('.')
+        const choices = results[base][subset]
+        const a = choices[model],
+          q = a[rule],
+          truths = a.n - a.actual_false
+        $('rules').replaceChildren()
+        for (const key of ['forced', 'agreement', 'agree80', 'agree90']) {
+          const b = document.createElement('button')
+          b.textContent = t(key)
+          b.id = key
+          b.setAttribute('aria-pressed', String(rule === key))
+          b.onclick = () => {
+            rule = key
+            render()
+            $(key).focus({ preventScroll: true })
+          }
+          $('rules').appendChild(b)
+        }
+        $('total').textContent = [
+          a.n + ' ' + t('answers'),
+          a.groups + ' ' + t('groups'),
+          truths + ' ' + t('truths'),
+        ].join(' · ')
+        $('overall').innerHTML =
+          bar(q.hits, q.calls, a.n) +
+          '<div class="key">' +
+          [
+            ['hit', 'right', q.hits],
+            ['miss', 'wrong', q.calls - q.hits],
+            ['blank', 'abstain', q.abstain],
+          ]
+            .map(
+              ([cls, k, n]) =>
+                '<span><i class="' +
+                cls +
+                '"></i>' +
+                t(k) +
+                ' ' +
+                n +
+                '</span>',
+            )
+            .join('') +
+          '</div>'
+        $('coverage').textContent = pct(q.coverage)
+        $('correct').textContent = q.calls ? q.hits + ' / ' + q.calls : '—'
+        $('silent').textContent = q.abstain
+        for (const key of ['true', 'false']) {
+          const l = q[key]
+          $(key).innerHTML =
+            '<div class="line"><b>' +
+            t(key) +
+            '</b><strong>' +
+            pct(l.precision) +
+            '</strong></div>' +
+            (l.calls
+              ? bar(l.hits, l.calls, l.calls) +
+                '<p>' +
+                l.hits +
+                ' / ' +
+                l.calls +
+                ' ' +
+                t('precision') +
+                '</p><small>' +
+                t('from') +
+                ' · ' +
+                l.groups +
+                '</small>'
+              : '<p>' + t('none') + '</p>')
+        }
+        $('warning').textContent =
+          t('alarms') +
+          ' · ' +
+          q.false_alarms +
+          ' / ' +
+          truths +
+          '. ' +
+          t(
+            subset === 'transfer' ? 'gr' : base === 'trials' ? 'court' : 'ctl',
+          ) +
+          (model === 'size' ? ' ' + t('single') : '')
+      }
+      function options() {
+        document.documentElement.lang = lang
+        $('lang').textContent = lang === 'en' ? 'Ελληνικά' : 'English'
+        for (const e of document.querySelectorAll('[data-t]'))
+          e.textContent = t(e.dataset.t)
+        const keys = Object.keys(results).flatMap((b) =>
+          Object.keys(results[b]).map((s) => b + '.' + s),
+        )
+        $('sample').replaceChildren(
+          ...keys.map((k) => new Option(t(k), k, false, k === sample)),
+        )
+        const [b, s] = sample.split('.'),
+          models = Object.keys(results[b][s])
+        if (!models.includes(model)) model = models[0]
+        $('reference').replaceChildren(
+          ...models.map((k) => new Option(t(k), k, false, k === model)),
+        )
+        render()
+      }
+      $('sample').onchange = (e) => {
+        sample = e.target.value
+        model = ''
+        options()
+      }
+      $('reference').onchange = (e) => {
+        model = e.target.value
+        render()
+      }
+      $('lang').onclick = () => {
+        lang = lang === 'en' ? 'el' : 'en'
+        options()
+      }
+      options()
+    </script>
+  </body>
+</html>
