@@ -125,3 +125,8 @@
 !/astra_levels.py
 !/test_astra_levels.py
 !/astra_levels.json
+!/ASTRA_CONFIDENCE_PLAN.md
+!/ASTRA_CONFIDENCE.md
+!/astra_confidence.py
+!/test_astra_confidence.py
+!/astra_confidence.json

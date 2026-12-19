@@ -1,0 +1,8 @@
+# Do stronger preferences or agreement identify reliable game decisions?
+
+This is a retrospective diagnostic on the [same four settings](ASTRA_LEVELS.md), after seeing their aggregate scores. We already know High leads and that some errors are shared. Freeze the checks below before calculating the new tables. No new model calls, fit, deployment change or claim of independent validation.
+
+- Use the saved game pairs. Keep earlier exclusions, require a usable, non-tied choice of the same target in both orders, and count each speaker once. Leave out archive cases and omit languages represented by a single speaker from all public performance numbers.
+- At each reasoning level test a minimum preference of 51, 55, 60, 65, 70, 75, 80, 85 and 90 percent in **both** orders. Apply it to the weaker of the two weights on the same option. The weights are relative preferences. They have no established probability interpretation.
+- Test unanimity of all four levels, at least three stable votes out of four, High agreeing with the earlier [transcript condition](ASTRA_CHANNELS.md), High agreeing with the earlier behavior condition, and High agreeing with both. A missing choice casts no vote. Check how often every setting picked the same wrong option. Compare this with how often any level made a stable correct choice, an optimistic limit for selecting among those choices using the answer key.
+- Report correct, wrong, skipped, coverage and accuracy among decisions. Each error is one false alarm and one miss. Compare performance with 90% and report how many decisions remain. Do not fit a cutoff, pool archives, or count reversed presentations as extra people. Small selected subsets cannot certify a system for new speakers.
