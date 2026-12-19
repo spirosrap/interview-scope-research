@@ -2,6 +2,8 @@
 
 Can agreement between face, movement, voice and language models make a behavioral label more reliable? This repository tests that question on held-out recordings. The code reports aggregate errors and how often it declines to classify an answer. It does not rate anyone's honesty.
 
+**V5 · External test on Box of Lies.** The personalized model matched 7/17 annotations from eight guests. Always choosing false matched 12/17. The separate speech-only model matched 19/36 from twelve guests. Neither personalized model issued a decision at 90% in the main tests. [Results, exclusions and interpretation](DIALOGUE.md).
+
 **V5 · Personalized calibration.** Revealing the first pair’s labels left accuracy at 28/60 in the controlled test and reduced it from 8/16 to 6/16 on the Greek games. Probability error did not improve. The 90% cutoff produced no calls. [Results and warm-up checks](CALIBRATION.md) · [Evaluation plan](CALIBRATION_PLAN.md).
 
 **V4 · Additional controlled speakers.** On ten speakers with entirely new movement data, V4 got **29/60 labels** and **15/30 pairs** right. Of 41 false calls, 21 were errors. Requiring agreement left 13 calls, seven correct. This extends an Indonesian study previously used for speech analysis. [Results and uncertainty](EXTENSION.md) · [Existing recordings and access requirements](RECORDINGS.md).

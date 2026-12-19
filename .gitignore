@@ -44,3 +44,8 @@
 !/CALIBRATION.md
 !/calibration_results.json
 !/DIALOGUE_PLAN.md
+!/DIALOGUE.md
+!/dialogue.py
+!/dialogue_source.py
+!/test_dialogue.py
+!/dialogue_results.json

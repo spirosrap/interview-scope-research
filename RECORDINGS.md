@@ -12,6 +12,10 @@ Yeni Dwi Rahayu, Chastine Fatichah, Anny Yuniarti, Yusti Probowati and Eka Alifi
 
 The [extension plan](EXTENSION_PLAN.md) specifies how to test more speakers from this study without using any four-channel training speaker in the test. The speech-only study previously covered the entire collection.
 
+## Public dialogue transfer
+
+The [University of Michigan Multimodal Dialog Deception release](https://web.eecs.umich.edu/~mihalcea/downloads.html) provides time-aligned annotations and a pointer to public videos. The [V5 transfer test](DIALOGUE.md) used guest descriptions from an English-language game. Its annotation rule defaults to deceptive unless the content supports a truthful description. Keep this task separate from assigned interview answers.
+
 ## Independent collections considered
 
 | Collection | What would be tested | What limits access or comparison |
