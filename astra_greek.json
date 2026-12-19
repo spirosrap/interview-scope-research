@@ -1,0 +1,437 @@
+{
+  "later": {
+    "eligible": {
+      "n": 16,
+      "always_true_hits": 10,
+      "always_first_second_third_hits": [
+        8,
+        6,
+        12
+      ],
+      "v3": {
+        "calls": 16,
+        "abstentions": 0,
+        "coverage": 1.0,
+        "correct": 9,
+        "accuracy": 0.5625,
+        "correct_false": 3,
+        "correct_true": 6,
+        "false_alarms": 4,
+        "misses": 3
+      },
+      "app": {
+        "calls": 0,
+        "abstentions": 16,
+        "coverage": 0.0,
+        "correct": 0,
+        "accuracy": null,
+        "correct_false": 0,
+        "correct_true": 0,
+        "false_alarms": 0,
+        "misses": 0,
+        "paired": {
+          "v3_correct": 0,
+          "improved": 0,
+          "regressed": 0,
+          "accuracy_difference": null,
+          "leave_one_player_out_range": null
+        }
+      },
+      "forced_game": {
+        "calls": 16,
+        "abstentions": 0,
+        "coverage": 1.0,
+        "correct": 12,
+        "accuracy": 0.75,
+        "correct_false": 4,
+        "correct_true": 8,
+        "false_alarms": 2,
+        "misses": 2,
+        "paired": {
+          "v3_correct": 9,
+          "improved": 5,
+          "regressed": 2,
+          "accuracy_difference": 0.1875,
+          "leave_one_player_out_range": [
+            0.1,
+            0.272727
+          ]
+        }
+      }
+    },
+    "all": {
+      "n": 30,
+      "always_true_hits": 20,
+      "always_first_second_third_hits": [
+        12,
+        16,
+        22
+      ],
+      "v3": {
+        "calls": 30,
+        "abstentions": 0,
+        "coverage": 1.0,
+        "correct": 13,
+        "accuracy": 0.433333,
+        "correct_false": 4,
+        "correct_true": 9,
+        "false_alarms": 11,
+        "misses": 6
+      },
+      "app": {
+        "calls": 0,
+        "abstentions": 30,
+        "coverage": 0.0,
+        "correct": 0,
+        "accuracy": null,
+        "correct_false": 0,
+        "correct_true": 0,
+        "false_alarms": 0,
+        "misses": 0,
+        "paired": {
+          "v3_correct": 0,
+          "improved": 0,
+          "regressed": 0,
+          "accuracy_difference": null,
+          "leave_one_player_out_range": null
+        }
+      },
+      "forced_game": {
+        "calls": 30,
+        "abstentions": 0,
+        "coverage": 1.0,
+        "correct": 22,
+        "accuracy": 0.733333,
+        "correct_false": 6,
+        "correct_true": 16,
+        "false_alarms": 4,
+        "misses": 4,
+        "paired": {
+          "v3_correct": 13,
+          "improved": 13,
+          "regressed": 4,
+          "accuracy_difference": 0.3,
+          "leave_one_player_out_range": [
+            0.190476,
+            0.375
+          ]
+        }
+      }
+    },
+    "rounds": {
+      "n": 10,
+      "players": 4,
+      "completed_game_calls": 10,
+      "forced_hits": 6,
+      "forced_choice_counts": [
+        1,
+        3,
+        6
+      ],
+      "winning_weight_range": [
+        36,
+        43
+      ],
+      "v3_highest_hits": 2,
+      "always_first_second_third_hits": [
+        1,
+        3,
+        6
+      ],
+      "uniform_expected_hits": 3.3333,
+      "mean_winning_weight": 0.383,
+      "forced_only_correct": 4,
+      "v3_only_correct": 0
+    }
+  },
+  "later_without_flagged_round": {
+    "eligible": {
+      "n": 15,
+      "always_true_hits": 9,
+      "always_first_second_third_hits": [
+        7,
+        6,
+        11
+      ],
+      "v3": {
+        "calls": 15,
+        "abstentions": 0,
+        "coverage": 1.0,
+        "correct": 8,
+        "accuracy": 0.533333,
+        "correct_false": 3,
+        "correct_true": 5,
+        "false_alarms": 4,
+        "misses": 3
+      },
+      "app": {
+        "calls": 0,
+        "abstentions": 15,
+        "coverage": 0.0,
+        "correct": 0,
+        "accuracy": null,
+        "correct_false": 0,
+        "correct_true": 0,
+        "false_alarms": 0,
+        "misses": 0,
+        "paired": {
+          "v3_correct": 0,
+          "improved": 0,
+          "regressed": 0,
+          "accuracy_difference": null,
+          "leave_one_player_out_range": null
+        }
+      },
+      "forced_game": {
+        "calls": 15,
+        "abstentions": 0,
+        "coverage": 1.0,
+        "correct": 11,
+        "accuracy": 0.733333,
+        "correct_false": 4,
+        "correct_true": 7,
+        "false_alarms": 2,
+        "misses": 2,
+        "paired": {
+          "v3_correct": 8,
+          "improved": 5,
+          "regressed": 2,
+          "accuracy_difference": 0.2,
+          "leave_one_player_out_range": [
+            0.111111,
+            0.3
+          ]
+        }
+      }
+    },
+    "all": {
+      "n": 27,
+      "always_true_hits": 18,
+      "always_first_second_third_hits": [
+        11,
+        15,
+        19
+      ],
+      "v3": {
+        "calls": 27,
+        "abstentions": 0,
+        "coverage": 1.0,
+        "correct": 12,
+        "accuracy": 0.444444,
+        "correct_false": 4,
+        "correct_true": 8,
+        "false_alarms": 10,
+        "misses": 5
+      },
+      "app": {
+        "calls": 0,
+        "abstentions": 27,
+        "coverage": 0.0,
+        "correct": 0,
+        "accuracy": null,
+        "correct_false": 0,
+        "correct_true": 0,
+        "false_alarms": 0,
+        "misses": 0,
+        "paired": {
+          "v3_correct": 0,
+          "improved": 0,
+          "regressed": 0,
+          "accuracy_difference": null,
+          "leave_one_player_out_range": null
+        }
+      },
+      "forced_game": {
+        "calls": 27,
+        "abstentions": 0,
+        "coverage": 1.0,
+        "correct": 19,
+        "accuracy": 0.703704,
+        "correct_false": 5,
+        "correct_true": 14,
+        "false_alarms": 4,
+        "misses": 4,
+        "paired": {
+          "v3_correct": 12,
+          "improved": 11,
+          "regressed": 4,
+          "accuracy_difference": 0.259259,
+          "leave_one_player_out_range": [
+            0.111111,
+            0.333333
+          ]
+        }
+      }
+    },
+    "rounds": {
+      "n": 9,
+      "players": 4,
+      "completed_game_calls": 9,
+      "forced_hits": 5,
+      "forced_choice_counts": [
+        1,
+        3,
+        5
+      ],
+      "winning_weight_range": [
+        36,
+        43
+      ],
+      "v3_highest_hits": 2,
+      "always_first_second_third_hits": [
+        1,
+        3,
+        5
+      ],
+      "uniform_expected_hits": 3.0,
+      "mean_winning_weight": 0.381111,
+      "forced_only_correct": 3,
+      "v3_only_correct": 0
+    }
+  },
+  "earlier": {
+    "eligible": {
+      "n": 24,
+      "always_true_hits": 17,
+      "always_first_second_third_hits": [
+        13,
+        17,
+        11
+      ],
+      "v3": {
+        "calls": 24,
+        "abstentions": 0,
+        "coverage": 1.0,
+        "correct": 19,
+        "accuracy": 0.791667,
+        "correct_false": 6,
+        "correct_true": 13,
+        "false_alarms": 4,
+        "misses": 1
+      },
+      "app": {
+        "calls": 0,
+        "abstentions": 24,
+        "coverage": 0.0,
+        "correct": 0,
+        "accuracy": null,
+        "correct_false": 0,
+        "correct_true": 0,
+        "false_alarms": 0,
+        "misses": 0,
+        "paired": {
+          "v3_correct": 0,
+          "improved": 0,
+          "regressed": 0,
+          "accuracy_difference": null,
+          "leave_one_player_out_range": null
+        }
+      },
+      "forced_game": {
+        "calls": 24,
+        "abstentions": 0,
+        "coverage": 1.0,
+        "correct": 15,
+        "accuracy": 0.625,
+        "correct_false": 3,
+        "correct_true": 12,
+        "false_alarms": 5,
+        "misses": 4,
+        "paired": {
+          "v3_correct": 19,
+          "improved": 3,
+          "regressed": 7,
+          "accuracy_difference": -0.166667,
+          "leave_one_player_out_range": [
+            -0.4375,
+            -0.052632
+          ]
+        }
+      }
+    },
+    "all": {
+      "n": 33,
+      "always_true_hits": 22,
+      "always_first_second_third_hits": [
+        19,
+        21,
+        15
+      ],
+      "v3": {
+        "calls": 33,
+        "abstentions": 0,
+        "coverage": 1.0,
+        "correct": 25,
+        "accuracy": 0.757576,
+        "correct_false": 9,
+        "correct_true": 16,
+        "false_alarms": 6,
+        "misses": 2
+      },
+      "app": {
+        "calls": 0,
+        "abstentions": 33,
+        "coverage": 0.0,
+        "correct": 0,
+        "accuracy": null,
+        "correct_false": 0,
+        "correct_true": 0,
+        "false_alarms": 0,
+        "misses": 0,
+        "paired": {
+          "v3_correct": 0,
+          "improved": 0,
+          "regressed": 0,
+          "accuracy_difference": null,
+          "leave_one_player_out_range": null
+        }
+      },
+      "forced_game": {
+        "calls": 33,
+        "abstentions": 0,
+        "coverage": 1.0,
+        "correct": 23,
+        "accuracy": 0.69697,
+        "correct_false": 6,
+        "correct_true": 17,
+        "false_alarms": 5,
+        "misses": 5,
+        "paired": {
+          "v3_correct": 25,
+          "improved": 6,
+          "regressed": 8,
+          "accuracy_difference": -0.060606,
+          "leave_one_player_out_range": [
+            -0.285714,
+            0.037037
+          ]
+        }
+      }
+    },
+    "rounds": {
+      "n": 11,
+      "players": 4,
+      "completed_game_calls": 11,
+      "forced_hits": 6,
+      "forced_choice_counts": [
+        3,
+        5,
+        3
+      ],
+      "winning_weight_range": [
+        36,
+        42
+      ],
+      "v3_highest_hits": 8,
+      "always_first_second_third_hits": [
+        4,
+        5,
+        2
+      ],
+      "uniform_expected_hits": 3.6667,
+      "mean_winning_weight": 0.382727,
+      "forced_only_correct": 3,
+      "v3_only_correct": 5
+    }
+  }
+}

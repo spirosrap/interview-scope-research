@@ -4,6 +4,8 @@
 
 Can agreement between face, movement, voice and language models make a behavioral label more reliable? This repository tests that question on held-out recordings. The code reports aggregate errors and how often it declines to classify an answer. It does not rate anyone's honesty.
 
+**Astra and V3 · Greek videos.** The app returned no numerical estimate on 63 pre-reveal statements. A separate prompt forced Astra to choose one answer per trio. It got 6/10 later rounds right, tying always choosing third, and 6/11 earlier rounds. V3's highest score picked 2/10 and 8/11. [Statement and round results](ASTRA_GREEK.md) · [Plan](ASTRA_GREEK_PLAN.md) · [Code](astra_greek.py).
+
 **V3 · Doubling the training answers.** Expanding training from 16 to 31 speakers improved controlled accuracy from 54/120 to 63/120. The later Greek sample fell from 9/16 to 7/16, with seven false alarms on ten true answers. The refit missed its targets. [Results](V3_REFIT.md) · [Plan](V3_REFIT_PLAN.md) · [Code](v3_refit.py).
 
 **V3 · Follow-up on later recordings.** The unchanged four-channel formula got 54/120 controlled answers right. Always choosing true scored higher on each of four additional game samples. A stricter agreement rule missed its target. [Results and limitations](V3_FOLLOWUP.md) · [Plan](V3_FOLLOWUP_PLAN.md) · [Evaluation](v3_followup.py).
