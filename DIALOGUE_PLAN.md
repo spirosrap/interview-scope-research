@@ -1,0 +1,20 @@
+# V5 · External test on Box of Lies
+
+This plan precedes any model scores on this dataset. Before writing it we checked the public annotations, round structure, candidate counts and example camera views. This is a transfer test on a different English-language game, not a replication of an assigned-answer interview.
+
+## Source and sampling
+
+Use the [University of Michigan Multimodal Dialog Deception release](https://web.eecs.umich.edu/~mihalcea/downloads.html) by Felix Soldner, Verónica Pérez-Rosas and Rada Mihalcea. The authors supply ELAN annotations and point to the original public video playlist in the README. Use only ordinary public access. Preserve the published veracity labels. Their coding defaults to deceptive unless an accurate description indicates otherwise. This can label ordinary banter as deceptive and does not establish a speaker’s intent.
+
+* Start with all 25 annotations, match titles, and join both split appearances across parts. Use only guest speech in explicitly guest-described turns. Exclude the recurring host and turns without an explicit role. Keep the same guest together. No identity is a predictor.
+* Use nonempty guest transcript intervals of at least one second, at least 80% contained in a guest turn, with at most 25% overlap with transcribed host speech. Require at least 80% coverage by one published condition. Require a first example of each condition and at least one subsequent answer before obtaining the source episodes. This screening uses label availability, never the predictions. There are 12 candidate guests in 14 video files before media checks.
+* Check timing by comparing local English speech recognition against the supplied speech tier. Exclude intervals without at least one shared normalized word. Use the supplied transcript for linguistic features. Keep a sensitivity check without the recognition filter. No manual label changes or timing shifts.
+* Crop to the left 60% of the frame where the guest sits to avoid tracking the host. Review five equally spaced samples at 10–90% of each interval, before scoring. The four-channel test requires the guest's face to be visible in at least three of five samples, with eight or more valid tracked face observations and three or more pose observations. Make a separate voice and language test on the larger sample without the visibility requirement. Keep these cohorts separate.
+
+## Fixed test
+
+For each view separately, reserve the first eligible example of each condition per guest. Discard everything through the later of these two, and score only subsequent intervals. Exclude any target overlapping a reference. Separately report results restricted to later guest turns, which avoids reusing the same object. Use turn numbers for this check and chronological utterance indices for the reference separation. Do not report a view with fewer than two test speakers. This rule is for privacy and does not make a small sample reliable.
+
+Use the existing [V5](CALIBRATION_PLAN.md) depth-one mappings fitted on the original 16 controlled speakers for the four-channel test, and the 196 controlled speakers for the speech-only test. Keep the same training folds, normalization, features, penalty, thresholds and learned combinations. No new fitting on game data. Verify margins and probability mappings by the second optimizer. Compare personalized with unlabelled, direction alone, true-reference only, length control, a constant 0.5 and both constant labels. Use the same 0.5 decision boundary and 90% abstention rule. No presumption about the game's class frequencies.
+
+The primary outcome is the change in Brier score from adding the reference key, with paired whole-speaker resampling. Report both label precisions, errors, coverage and same-person rankings on all comparable false–true pairs, including across turns. Report how many speakers contribute. Repeated statements may concern the same object. Do not use individual answer counts as independent evidence. Publish only methods, code and aggregates. Keep recordings, utterances, names, IDs and private features out of version control.
