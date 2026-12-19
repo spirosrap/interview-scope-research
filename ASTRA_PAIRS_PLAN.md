@@ -1,0 +1,17 @@
+# Same-speaker comparisons · plan before inference
+
+Use the six returning speakers from the [archive follow-up](ASTRA_ESTIMATE.md). Each contributes one supported statement and one contradicted statement, defined by the existing answer key. The labels concern claims, not intent. The recordings, key and prior single-clip estimates are already known. This is a pilot on familiar footage. There is no independent test set, training or tuning.
+
+## Input and controls
+
+- Sort by first appearance in the archive. In the first pass use the earlier archive index first (three targets of each class first). Independently repeat with the excerpts swapped. No history, feedback, answer key, source links, additional names or web search. Never select the better order.
+- Join each pair with a one-second black, silent separator. Use the same original excerpts in both orders, preserve aspect ratio and verify the source hashes. Supply boundaries and brief, neutral descriptions identifying which claim to score in each excerpt. Treat answers to questions in context. Ask for a short quote from each answer as a check on target selection. No inference of honesty from appearance, voice or manner.
+- Run GPT-6.3 Astra at Medium, as in the earlier study, with video and audio. Separately run the same comparisons using only the earlier automatically generated captions, including questions, with the same scope descriptions and no scores. No tools for text. These transcripts can have errors and may include names spoken aloud. The model might recognize the material in either condition.
+- Tell the model that exactly one of the two target statements is contradicted by the record. Ask for a compulsory A/B selection plus an integer 0–100 weight for A, with B receiving the remainder. Allow a 50/50 guess. Use a single prompt per condition, independent requests, no optimization or retries of completed reviews. Log failures. If a modality cannot be run, report that. Delete uploaded files after each request.
+- Require completion, a valid selection consistent with the weight, the intended targets, and, for video, frames and sound covering both excerpts. Check quote attribution before scoring. Treat a wrong target, missing media or invalid output as an unusable request. Keep individual results, clips and API records private.
+
+## Scoring
+
+The primary count is speakers where **both orders favor the contradicted statement with more than half the weight**. Report consistent errors, disagreements, exact ties and unusable pairs separately. Inconsistent, tied and unusable pairs have no stable decision. Give coverage over all six and accuracy on stable decisions. Every wrong choice misses the contradicted statement and wrongly flags the supported one. Report each order's forced accuracy, agreement under reversal, A selections, neutral guesses and mean weight on the contradicted side. Count speakers once. Swapping positions is a sensitivity check, never six extra speakers.
+
+Report video versus text on the same speakers, including stable gains and losses. Distinguish three pairs about the same issue from three comparing different claims. Compare with choosing the larger of the prior standalone Medium estimates (ties abstain), and a fixed first-position guess. The earlier standalone ranking is already known. A forced choice under a one-of-two guarantee cannot be compared directly with classifying individual statements. Neither weights nor selection accuracy establish probabilities of lying. Record token use and upload cleanup.
