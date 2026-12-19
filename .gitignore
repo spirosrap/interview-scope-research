@@ -56,3 +56,8 @@
 !/v6_results.json
 !/V6.md
 !/verify_v6.py
+!/TRANSFER_PLAN.md
+!/transfer.py
+!/test_transfer.py
+!/transfer_results.json
+!/TRANSFER.md
