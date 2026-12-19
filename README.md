@@ -4,6 +4,8 @@
 
 Can agreement between face, movement, voice and language models make a behavioral label more reliable? This repository tests that question on held-out recordings. The code reports aggregate errors and how often it declines to classify an answer. It does not rate anyone's honesty.
 
+**Astra · Combined analysis at Max.** On 36 published game pairs, Max made 16 consistent correct decisions and 11 mistakes. Medium made 14 correct decisions and 11 mistakes. Max used 5.30 times as many tokens overall and missed the cross-language criteria. [Results](ASTRA_COMBINED_MAX.md) · [Plan](ASTRA_COMBINED_MAX_PLAN.md) · [Scorer](astra_combined_max.py).
+
 **Astra · Words, behavior or both.** On 31 shared game pairs, adding behavioral cues raised stable successes from 9 to 12 and mistakes from 6 to 10 compared with the previous video prompt. Behavior alone produced more errors than correct decisions across the full public game sample. [Results](ASTRA_CHANNELS.md) · [Plan](ASTRA_CHANNELS_PLAN.md) · [Prompts](astra_channels_prompts.json) · [Scorer](astra_channels.py).
 
 **Astra · Earlier examples across languages.** Labeled examples improved the count of consistently correct pairs in English, Portuguese and French. They also increased errors in English and Portuguese. The candidate missed its transfer criteria. [Results](ASTRA_TRANSFER.md) · [Plan](ASTRA_TRANSFER_PLAN.md) · [Scorer](astra_transfer.py).

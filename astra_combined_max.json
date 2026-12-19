@@ -1,0 +1,967 @@
+{
+  "games": {
+    "players": 36,
+    "productions": 18,
+    "results": {
+      "medium": {
+        "correct": 14,
+        "wrong": 11,
+        "tied": 0,
+        "flipped": 9,
+        "unusable": 2,
+        "stable_coverage": 0.6944,
+        "stable_accuracy": 0.56,
+        "false_alarms": 11,
+        "misses": 11,
+        "undecided_per_label": 9,
+        "usable_requests": 68,
+        "forced_correct": 37,
+        "forced_accuracy": 0.5441,
+        "neutral_requests": 0,
+        "mse_complete_pairs": 0.25585
+      },
+      "max": {
+        "correct": 16,
+        "wrong": 11,
+        "tied": 0,
+        "flipped": 7,
+        "unusable": 2,
+        "stable_coverage": 0.75,
+        "stable_accuracy": 0.5926,
+        "false_alarms": 11,
+        "misses": 11,
+        "undecided_per_label": 7,
+        "usable_requests": 68,
+        "forced_correct": 39,
+        "forced_accuracy": 0.5735,
+        "neutral_requests": 0,
+        "mse_complete_pairs": 0.23612
+      }
+    },
+    "shared": {
+      "medium": {
+        "correct": 14,
+        "wrong": 11,
+        "tied": 0,
+        "flipped": 9,
+        "unusable": 0,
+        "stable_coverage": 0.7353,
+        "stable_accuracy": 0.56,
+        "false_alarms": 11,
+        "misses": 11,
+        "undecided_per_label": 9,
+        "usable_requests": 68,
+        "forced_correct": 37,
+        "forced_accuracy": 0.5441,
+        "neutral_requests": 0,
+        "mse_complete_pairs": 0.25585
+      },
+      "max": {
+        "correct": 16,
+        "wrong": 11,
+        "tied": 0,
+        "flipped": 7,
+        "unusable": 0,
+        "stable_coverage": 0.7941,
+        "stable_accuracy": 0.5926,
+        "false_alarms": 11,
+        "misses": 11,
+        "undecided_per_label": 7,
+        "usable_requests": 68,
+        "forced_correct": 39,
+        "forced_accuracy": 0.5735,
+        "neutral_requests": 0,
+        "mse_complete_pairs": 0.23612
+      }
+    },
+    "comparison": {
+      "shared": 34,
+      "gains": 4,
+      "losses": 2,
+      "candidate_errors": 11,
+      "control_errors": 11,
+      "candidate_mse": 0.23612,
+      "control_mse": 0.25585,
+      "net_range_omitting_production": [
+        1,
+        3
+      ],
+      "passes": true
+    },
+    "stable_in_both": {
+      "players": 23,
+      "both_correct": 12,
+      "both_wrong": 10,
+      "medium_only_correct": 0,
+      "max_only_correct": 1
+    },
+    "including_questionable_quotes": {
+      "medium": {
+        "correct": 14,
+        "wrong": 13,
+        "tied": 0,
+        "flipped": 9,
+        "unusable": 0,
+        "stable_coverage": 0.75,
+        "stable_accuracy": 0.5185,
+        "false_alarms": 13,
+        "misses": 13,
+        "undecided_per_label": 9,
+        "usable_requests": 72,
+        "forced_correct": 37,
+        "forced_accuracy": 0.5139,
+        "neutral_requests": 0,
+        "mse_complete_pairs": 0.2615
+      },
+      "max": {
+        "correct": 16,
+        "wrong": 13,
+        "tied": 0,
+        "flipped": 7,
+        "unusable": 0,
+        "stable_coverage": 0.8056,
+        "stable_accuracy": 0.5517,
+        "false_alarms": 13,
+        "misses": 13,
+        "undecided_per_label": 7,
+        "usable_requests": 72,
+        "forced_correct": 39,
+        "forced_accuracy": 0.5417,
+        "neutral_requests": 0,
+        "mse_complete_pairs": 0.2422
+      }
+    }
+  },
+  "languages": {
+    "el": {
+      "players": 8,
+      "productions": 4,
+      "results": {
+        "medium": {
+          "correct": 4,
+          "wrong": 2,
+          "tied": 0,
+          "flipped": 1,
+          "unusable": 1,
+          "stable_coverage": 0.75,
+          "stable_accuracy": 0.6667,
+          "false_alarms": 2,
+          "misses": 2,
+          "undecided_per_label": 1,
+          "usable_requests": 14,
+          "forced_correct": 9,
+          "forced_accuracy": 0.6429,
+          "neutral_requests": 0,
+          "mse_complete_pairs": 0.23786
+        },
+        "max": {
+          "correct": 3,
+          "wrong": 2,
+          "tied": 0,
+          "flipped": 2,
+          "unusable": 1,
+          "stable_coverage": 0.625,
+          "stable_accuracy": 0.6,
+          "false_alarms": 2,
+          "misses": 2,
+          "undecided_per_label": 2,
+          "usable_requests": 14,
+          "forced_correct": 8,
+          "forced_accuracy": 0.5714,
+          "neutral_requests": 0,
+          "mse_complete_pairs": 0.23876
+        }
+      },
+      "shared": {
+        "medium": {
+          "correct": 4,
+          "wrong": 2,
+          "tied": 0,
+          "flipped": 1,
+          "unusable": 0,
+          "stable_coverage": 0.8571,
+          "stable_accuracy": 0.6667,
+          "false_alarms": 2,
+          "misses": 2,
+          "undecided_per_label": 1,
+          "usable_requests": 14,
+          "forced_correct": 9,
+          "forced_accuracy": 0.6429,
+          "neutral_requests": 0,
+          "mse_complete_pairs": 0.23786
+        },
+        "max": {
+          "correct": 3,
+          "wrong": 2,
+          "tied": 0,
+          "flipped": 2,
+          "unusable": 0,
+          "stable_coverage": 0.7143,
+          "stable_accuracy": 0.6,
+          "false_alarms": 2,
+          "misses": 2,
+          "undecided_per_label": 2,
+          "usable_requests": 14,
+          "forced_correct": 8,
+          "forced_accuracy": 0.5714,
+          "neutral_requests": 0,
+          "mse_complete_pairs": 0.23876
+        }
+      },
+      "comparison": {
+        "shared": 7,
+        "gains": 0,
+        "losses": 1,
+        "candidate_errors": 2,
+        "control_errors": 2,
+        "candidate_mse": 0.23876,
+        "control_mse": 0.23786,
+        "net_range_omitting_production": [
+          -1,
+          0
+        ],
+        "passes": false
+      },
+      "stable_in_both": {
+        "players": 5,
+        "both_correct": 3,
+        "both_wrong": 2,
+        "medium_only_correct": 0,
+        "max_only_correct": 0
+      },
+      "including_questionable_quotes": {
+        "medium": {
+          "correct": 4,
+          "wrong": 3,
+          "tied": 0,
+          "flipped": 1,
+          "unusable": 0,
+          "stable_coverage": 0.875,
+          "stable_accuracy": 0.5714,
+          "false_alarms": 3,
+          "misses": 3,
+          "undecided_per_label": 1,
+          "usable_requests": 16,
+          "forced_correct": 9,
+          "forced_accuracy": 0.5625,
+          "neutral_requests": 0,
+          "mse_complete_pairs": 0.25465
+        },
+        "max": {
+          "correct": 3,
+          "wrong": 3,
+          "tied": 0,
+          "flipped": 2,
+          "unusable": 0,
+          "stable_coverage": 0.75,
+          "stable_accuracy": 0.5,
+          "false_alarms": 3,
+          "misses": 3,
+          "undecided_per_label": 2,
+          "usable_requests": 16,
+          "forced_correct": 8,
+          "forced_accuracy": 0.5,
+          "neutral_requests": 0,
+          "mse_complete_pairs": 0.25392
+        }
+      }
+    },
+    "en": {
+      "players": 9,
+      "productions": 5,
+      "results": {
+        "medium": {
+          "correct": 4,
+          "wrong": 2,
+          "tied": 0,
+          "flipped": 2,
+          "unusable": 1,
+          "stable_coverage": 0.6667,
+          "stable_accuracy": 0.6667,
+          "false_alarms": 2,
+          "misses": 2,
+          "undecided_per_label": 2,
+          "usable_requests": 16,
+          "forced_correct": 10,
+          "forced_accuracy": 0.625,
+          "neutral_requests": 0,
+          "mse_complete_pairs": 0.25527
+        },
+        "max": {
+          "correct": 4,
+          "wrong": 1,
+          "tied": 0,
+          "flipped": 3,
+          "unusable": 1,
+          "stable_coverage": 0.5556,
+          "stable_accuracy": 0.8,
+          "false_alarms": 1,
+          "misses": 1,
+          "undecided_per_label": 3,
+          "usable_requests": 16,
+          "forced_correct": 11,
+          "forced_accuracy": 0.6875,
+          "neutral_requests": 0,
+          "mse_complete_pairs": 0.22201
+        }
+      },
+      "shared": {
+        "medium": {
+          "correct": 4,
+          "wrong": 2,
+          "tied": 0,
+          "flipped": 2,
+          "unusable": 0,
+          "stable_coverage": 0.75,
+          "stable_accuracy": 0.6667,
+          "false_alarms": 2,
+          "misses": 2,
+          "undecided_per_label": 2,
+          "usable_requests": 16,
+          "forced_correct": 10,
+          "forced_accuracy": 0.625,
+          "neutral_requests": 0,
+          "mse_complete_pairs": 0.25527
+        },
+        "max": {
+          "correct": 4,
+          "wrong": 1,
+          "tied": 0,
+          "flipped": 3,
+          "unusable": 0,
+          "stable_coverage": 0.625,
+          "stable_accuracy": 0.8,
+          "false_alarms": 1,
+          "misses": 1,
+          "undecided_per_label": 3,
+          "usable_requests": 16,
+          "forced_correct": 11,
+          "forced_accuracy": 0.6875,
+          "neutral_requests": 0,
+          "mse_complete_pairs": 0.22201
+        }
+      },
+      "comparison": {
+        "shared": 8,
+        "gains": 1,
+        "losses": 1,
+        "candidate_errors": 1,
+        "control_errors": 2,
+        "candidate_mse": 0.22201,
+        "control_mse": 0.25527,
+        "net_range_omitting_production": [
+          -1,
+          1
+        ],
+        "passes": false
+      },
+      "stable_in_both": {
+        "players": 5,
+        "both_correct": 3,
+        "both_wrong": 1,
+        "medium_only_correct": 0,
+        "max_only_correct": 1
+      },
+      "including_questionable_quotes": {
+        "medium": {
+          "correct": 4,
+          "wrong": 3,
+          "tied": 0,
+          "flipped": 2,
+          "unusable": 0,
+          "stable_coverage": 0.7778,
+          "stable_accuracy": 0.5714,
+          "false_alarms": 3,
+          "misses": 3,
+          "undecided_per_label": 2,
+          "usable_requests": 18,
+          "forced_correct": 10,
+          "forced_accuracy": 0.5556,
+          "neutral_requests": 0,
+          "mse_complete_pairs": 0.265
+        },
+        "max": {
+          "correct": 4,
+          "wrong": 2,
+          "tied": 0,
+          "flipped": 3,
+          "unusable": 0,
+          "stable_coverage": 0.6667,
+          "stable_accuracy": 0.6667,
+          "false_alarms": 2,
+          "misses": 2,
+          "undecided_per_label": 3,
+          "usable_requests": 18,
+          "forced_correct": 11,
+          "forced_accuracy": 0.6111,
+          "neutral_requests": 0,
+          "mse_complete_pairs": 0.23414
+        }
+      }
+    },
+    "es": {
+      "players": 4,
+      "productions": 2,
+      "results": {
+        "medium": {
+          "correct": 2,
+          "wrong": 1,
+          "tied": 0,
+          "flipped": 1,
+          "unusable": 0,
+          "stable_coverage": 0.75,
+          "stable_accuracy": 0.6667,
+          "false_alarms": 1,
+          "misses": 1,
+          "undecided_per_label": 1,
+          "usable_requests": 8,
+          "forced_correct": 5,
+          "forced_accuracy": 0.625,
+          "neutral_requests": 0,
+          "mse_complete_pairs": 0.22243
+        },
+        "max": {
+          "correct": 3,
+          "wrong": 1,
+          "tied": 0,
+          "flipped": 0,
+          "unusable": 0,
+          "stable_coverage": 1.0,
+          "stable_accuracy": 0.75,
+          "false_alarms": 1,
+          "misses": 1,
+          "undecided_per_label": 0,
+          "usable_requests": 8,
+          "forced_correct": 6,
+          "forced_accuracy": 0.75,
+          "neutral_requests": 0,
+          "mse_complete_pairs": 0.17523
+        }
+      },
+      "shared": {
+        "medium": {
+          "correct": 2,
+          "wrong": 1,
+          "tied": 0,
+          "flipped": 1,
+          "unusable": 0,
+          "stable_coverage": 0.75,
+          "stable_accuracy": 0.6667,
+          "false_alarms": 1,
+          "misses": 1,
+          "undecided_per_label": 1,
+          "usable_requests": 8,
+          "forced_correct": 5,
+          "forced_accuracy": 0.625,
+          "neutral_requests": 0,
+          "mse_complete_pairs": 0.22243
+        },
+        "max": {
+          "correct": 3,
+          "wrong": 1,
+          "tied": 0,
+          "flipped": 0,
+          "unusable": 0,
+          "stable_coverage": 1.0,
+          "stable_accuracy": 0.75,
+          "false_alarms": 1,
+          "misses": 1,
+          "undecided_per_label": 0,
+          "usable_requests": 8,
+          "forced_correct": 6,
+          "forced_accuracy": 0.75,
+          "neutral_requests": 0,
+          "mse_complete_pairs": 0.17523
+        }
+      },
+      "comparison": {
+        "shared": 4,
+        "gains": 1,
+        "losses": 0,
+        "candidate_errors": 1,
+        "control_errors": 1,
+        "candidate_mse": 0.17523,
+        "control_mse": 0.22243,
+        "net_range_omitting_production": [
+          0,
+          1
+        ],
+        "passes": false
+      },
+      "stable_in_both": {
+        "players": 3,
+        "both_correct": 2,
+        "both_wrong": 1,
+        "medium_only_correct": 0,
+        "max_only_correct": 0
+      },
+      "including_questionable_quotes": {
+        "medium": {
+          "correct": 2,
+          "wrong": 1,
+          "tied": 0,
+          "flipped": 1,
+          "unusable": 0,
+          "stable_coverage": 0.75,
+          "stable_accuracy": 0.6667,
+          "false_alarms": 1,
+          "misses": 1,
+          "undecided_per_label": 1,
+          "usable_requests": 8,
+          "forced_correct": 5,
+          "forced_accuracy": 0.625,
+          "neutral_requests": 0,
+          "mse_complete_pairs": 0.22243
+        },
+        "max": {
+          "correct": 3,
+          "wrong": 1,
+          "tied": 0,
+          "flipped": 0,
+          "unusable": 0,
+          "stable_coverage": 1.0,
+          "stable_accuracy": 0.75,
+          "false_alarms": 1,
+          "misses": 1,
+          "undecided_per_label": 0,
+          "usable_requests": 8,
+          "forced_correct": 6,
+          "forced_accuracy": 0.75,
+          "neutral_requests": 0,
+          "mse_complete_pairs": 0.17523
+        }
+      }
+    },
+    "fr": {
+      "players": 6,
+      "productions": 2,
+      "results": {
+        "medium": {
+          "correct": 1,
+          "wrong": 4,
+          "tied": 0,
+          "flipped": 1,
+          "unusable": 0,
+          "stable_coverage": 0.8333,
+          "stable_accuracy": 0.2,
+          "false_alarms": 4,
+          "misses": 4,
+          "undecided_per_label": 1,
+          "usable_requests": 12,
+          "forced_correct": 3,
+          "forced_accuracy": 0.25,
+          "neutral_requests": 0,
+          "mse_complete_pairs": 0.31532
+        },
+        "max": {
+          "correct": 1,
+          "wrong": 4,
+          "tied": 0,
+          "flipped": 1,
+          "unusable": 0,
+          "stable_coverage": 0.8333,
+          "stable_accuracy": 0.2,
+          "false_alarms": 4,
+          "misses": 4,
+          "undecided_per_label": 1,
+          "usable_requests": 12,
+          "forced_correct": 3,
+          "forced_accuracy": 0.25,
+          "neutral_requests": 0,
+          "mse_complete_pairs": 0.30918
+        }
+      },
+      "shared": {
+        "medium": {
+          "correct": 1,
+          "wrong": 4,
+          "tied": 0,
+          "flipped": 1,
+          "unusable": 0,
+          "stable_coverage": 0.8333,
+          "stable_accuracy": 0.2,
+          "false_alarms": 4,
+          "misses": 4,
+          "undecided_per_label": 1,
+          "usable_requests": 12,
+          "forced_correct": 3,
+          "forced_accuracy": 0.25,
+          "neutral_requests": 0,
+          "mse_complete_pairs": 0.31532
+        },
+        "max": {
+          "correct": 1,
+          "wrong": 4,
+          "tied": 0,
+          "flipped": 1,
+          "unusable": 0,
+          "stable_coverage": 0.8333,
+          "stable_accuracy": 0.2,
+          "false_alarms": 4,
+          "misses": 4,
+          "undecided_per_label": 1,
+          "usable_requests": 12,
+          "forced_correct": 3,
+          "forced_accuracy": 0.25,
+          "neutral_requests": 0,
+          "mse_complete_pairs": 0.30918
+        }
+      },
+      "comparison": {
+        "shared": 6,
+        "gains": 0,
+        "losses": 0,
+        "candidate_errors": 4,
+        "control_errors": 4,
+        "candidate_mse": 0.30918,
+        "control_mse": 0.31532,
+        "net_range_omitting_production": [
+          0,
+          0
+        ],
+        "passes": false
+      },
+      "stable_in_both": {
+        "players": 5,
+        "both_correct": 1,
+        "both_wrong": 4,
+        "medium_only_correct": 0,
+        "max_only_correct": 0
+      },
+      "including_questionable_quotes": {
+        "medium": {
+          "correct": 1,
+          "wrong": 4,
+          "tied": 0,
+          "flipped": 1,
+          "unusable": 0,
+          "stable_coverage": 0.8333,
+          "stable_accuracy": 0.2,
+          "false_alarms": 4,
+          "misses": 4,
+          "undecided_per_label": 1,
+          "usable_requests": 12,
+          "forced_correct": 3,
+          "forced_accuracy": 0.25,
+          "neutral_requests": 0,
+          "mse_complete_pairs": 0.31532
+        },
+        "max": {
+          "correct": 1,
+          "wrong": 4,
+          "tied": 0,
+          "flipped": 1,
+          "unusable": 0,
+          "stable_coverage": 0.8333,
+          "stable_accuracy": 0.2,
+          "false_alarms": 4,
+          "misses": 4,
+          "undecided_per_label": 1,
+          "usable_requests": 12,
+          "forced_correct": 3,
+          "forced_accuracy": 0.25,
+          "neutral_requests": 0,
+          "mse_complete_pairs": 0.30918
+        }
+      }
+    },
+    "pt": {
+      "players": 9,
+      "productions": 5,
+      "results": {
+        "medium": {
+          "correct": 3,
+          "wrong": 2,
+          "tied": 0,
+          "flipped": 4,
+          "unusable": 0,
+          "stable_coverage": 0.5556,
+          "stable_accuracy": 0.6,
+          "false_alarms": 2,
+          "misses": 2,
+          "undecided_per_label": 4,
+          "usable_requests": 18,
+          "forced_correct": 10,
+          "forced_accuracy": 0.5556,
+          "neutral_requests": 0,
+          "mse_complete_pairs": 0.24558
+        },
+        "max": {
+          "correct": 5,
+          "wrong": 3,
+          "tied": 0,
+          "flipped": 1,
+          "unusable": 0,
+          "stable_coverage": 0.8889,
+          "stable_accuracy": 0.625,
+          "false_alarms": 3,
+          "misses": 3,
+          "undecided_per_label": 1,
+          "usable_requests": 18,
+          "forced_correct": 11,
+          "forced_accuracy": 0.6111,
+          "neutral_requests": 0,
+          "mse_complete_pairs": 0.22496
+        }
+      },
+      "shared": {
+        "medium": {
+          "correct": 3,
+          "wrong": 2,
+          "tied": 0,
+          "flipped": 4,
+          "unusable": 0,
+          "stable_coverage": 0.5556,
+          "stable_accuracy": 0.6,
+          "false_alarms": 2,
+          "misses": 2,
+          "undecided_per_label": 4,
+          "usable_requests": 18,
+          "forced_correct": 10,
+          "forced_accuracy": 0.5556,
+          "neutral_requests": 0,
+          "mse_complete_pairs": 0.24558
+        },
+        "max": {
+          "correct": 5,
+          "wrong": 3,
+          "tied": 0,
+          "flipped": 1,
+          "unusable": 0,
+          "stable_coverage": 0.8889,
+          "stable_accuracy": 0.625,
+          "false_alarms": 3,
+          "misses": 3,
+          "undecided_per_label": 1,
+          "usable_requests": 18,
+          "forced_correct": 11,
+          "forced_accuracy": 0.6111,
+          "neutral_requests": 0,
+          "mse_complete_pairs": 0.22496
+        }
+      },
+      "comparison": {
+        "shared": 9,
+        "gains": 2,
+        "losses": 0,
+        "candidate_errors": 3,
+        "control_errors": 2,
+        "candidate_mse": 0.22496,
+        "control_mse": 0.24558,
+        "net_range_omitting_production": [
+          1,
+          2
+        ],
+        "passes": false
+      },
+      "stable_in_both": {
+        "players": 5,
+        "both_correct": 3,
+        "both_wrong": 2,
+        "medium_only_correct": 0,
+        "max_only_correct": 0
+      },
+      "including_questionable_quotes": {
+        "medium": {
+          "correct": 3,
+          "wrong": 2,
+          "tied": 0,
+          "flipped": 4,
+          "unusable": 0,
+          "stable_coverage": 0.5556,
+          "stable_accuracy": 0.6,
+          "false_alarms": 2,
+          "misses": 2,
+          "undecided_per_label": 4,
+          "usable_requests": 18,
+          "forced_correct": 10,
+          "forced_accuracy": 0.5556,
+          "neutral_requests": 0,
+          "mse_complete_pairs": 0.24558
+        },
+        "max": {
+          "correct": 5,
+          "wrong": 3,
+          "tied": 0,
+          "flipped": 1,
+          "unusable": 0,
+          "stable_coverage": 0.8889,
+          "stable_accuracy": 0.625,
+          "false_alarms": 3,
+          "misses": 3,
+          "undecided_per_label": 1,
+          "usable_requests": 18,
+          "forced_correct": 11,
+          "forced_accuracy": 0.6111,
+          "neutral_requests": 0,
+          "mse_complete_pairs": 0.22496
+        }
+      }
+    }
+  },
+  "withheld_games": 1,
+  "archive": {
+    "players": 6,
+    "productions": 6,
+    "results": {
+      "medium": {
+        "correct": 6,
+        "wrong": 0,
+        "tied": 0,
+        "flipped": 0,
+        "unusable": 0,
+        "stable_coverage": 1.0,
+        "stable_accuracy": 1.0,
+        "false_alarms": 0,
+        "misses": 0,
+        "undecided_per_label": 0,
+        "usable_requests": 12,
+        "forced_correct": 12,
+        "forced_accuracy": 1.0,
+        "neutral_requests": 0,
+        "mse_complete_pairs": 0.04347
+      },
+      "max": {
+        "correct": 6,
+        "wrong": 0,
+        "tied": 0,
+        "flipped": 0,
+        "unusable": 0,
+        "stable_coverage": 1.0,
+        "stable_accuracy": 1.0,
+        "false_alarms": 0,
+        "misses": 0,
+        "undecided_per_label": 0,
+        "usable_requests": 12,
+        "forced_correct": 12,
+        "forced_accuracy": 1.0,
+        "neutral_requests": 0,
+        "mse_complete_pairs": 0.01561
+      }
+    },
+    "shared": {
+      "medium": {
+        "correct": 6,
+        "wrong": 0,
+        "tied": 0,
+        "flipped": 0,
+        "unusable": 0,
+        "stable_coverage": 1.0,
+        "stable_accuracy": 1.0,
+        "false_alarms": 0,
+        "misses": 0,
+        "undecided_per_label": 0,
+        "usable_requests": 12,
+        "forced_correct": 12,
+        "forced_accuracy": 1.0,
+        "neutral_requests": 0,
+        "mse_complete_pairs": 0.04347
+      },
+      "max": {
+        "correct": 6,
+        "wrong": 0,
+        "tied": 0,
+        "flipped": 0,
+        "unusable": 0,
+        "stable_coverage": 1.0,
+        "stable_accuracy": 1.0,
+        "false_alarms": 0,
+        "misses": 0,
+        "undecided_per_label": 0,
+        "usable_requests": 12,
+        "forced_correct": 12,
+        "forced_accuracy": 1.0,
+        "neutral_requests": 0,
+        "mse_complete_pairs": 0.01561
+      }
+    },
+    "comparison": {
+      "shared": 6,
+      "gains": 0,
+      "losses": 0,
+      "candidate_errors": 0,
+      "control_errors": 0,
+      "candidate_mse": 0.01561,
+      "control_mse": 0.04347,
+      "net_range_omitting_production": [
+        0,
+        0
+      ],
+      "passes": false
+    },
+    "stable_in_both": {
+      "players": 6,
+      "both_correct": 6,
+      "both_wrong": 0,
+      "medium_only_correct": 0,
+      "max_only_correct": 0
+    },
+    "including_questionable_quotes": {
+      "medium": {
+        "correct": 6,
+        "wrong": 0,
+        "tied": 0,
+        "flipped": 0,
+        "unusable": 0,
+        "stable_coverage": 1.0,
+        "stable_accuracy": 1.0,
+        "false_alarms": 0,
+        "misses": 0,
+        "undecided_per_label": 0,
+        "usable_requests": 12,
+        "forced_correct": 12,
+        "forced_accuracy": 1.0,
+        "neutral_requests": 0,
+        "mse_complete_pairs": 0.04347
+      },
+      "max": {
+        "correct": 6,
+        "wrong": 0,
+        "tied": 0,
+        "flipped": 0,
+        "unusable": 0,
+        "stable_coverage": 1.0,
+        "stable_accuracy": 1.0,
+        "false_alarms": 0,
+        "misses": 0,
+        "undecided_per_label": 0,
+        "usable_requests": 12,
+        "forced_correct": 12,
+        "forced_accuracy": 1.0,
+        "neutral_requests": 0,
+        "mse_complete_pairs": 0.01561
+      }
+    }
+  },
+  "max_passes": false,
+  "usage": {
+    "medium": {
+      "requests": 86,
+      "input": 840367,
+      "output": 40379,
+      "reasoning": 1420,
+      "frames": 5712,
+      "audio": 86,
+      "deleted": 86,
+      "total": 880746,
+      "median_seconds": 28.35,
+      "above_medium_ceiling": 0,
+      "technical": 0,
+      "questioned_quotes": 4
+    },
+    "max": {
+      "requests": 86,
+      "input": 4215814,
+      "output": 450172,
+      "reasoning": 345977,
+      "frames": 20650,
+      "audio": 86,
+      "deleted": 86,
+      "total": 4665986,
+      "median_seconds": 163.78,
+      "above_medium_ceiling": 55,
+      "technical": 0,
+      "questioned_quotes": 4
+    }
+  }
+}
