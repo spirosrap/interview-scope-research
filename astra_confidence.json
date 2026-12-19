@@ -1,0 +1,427 @@
+{
+  "players": 36,
+  "thresholds": {
+    "medium": {
+      "51": {
+        "correct": 14,
+        "wrong": 11,
+        "false_alarms": 11,
+        "misses": 11,
+        "decided": 25,
+        "skipped": 11,
+        "coverage": 0.6944,
+        "accuracy": 0.56
+      },
+      "55": {
+        "correct": 14,
+        "wrong": 11,
+        "false_alarms": 11,
+        "misses": 11,
+        "decided": 25,
+        "skipped": 11,
+        "coverage": 0.6944,
+        "accuracy": 0.56
+      },
+      "60": {
+        "correct": 8,
+        "wrong": 7,
+        "false_alarms": 7,
+        "misses": 7,
+        "decided": 15,
+        "skipped": 21,
+        "coverage": 0.4167,
+        "accuracy": 0.5333
+      },
+      "65": {
+        "correct": 4,
+        "wrong": 2,
+        "false_alarms": 2,
+        "misses": 2,
+        "decided": 6,
+        "skipped": 30,
+        "coverage": 0.1667,
+        "accuracy": 0.6667
+      },
+      "70": {
+        "correct": 1,
+        "wrong": 1,
+        "false_alarms": 1,
+        "misses": 1,
+        "decided": 2,
+        "skipped": 34,
+        "coverage": 0.0556,
+        "accuracy": 0.5
+      },
+      "75": {
+        "correct": 1,
+        "wrong": 0,
+        "false_alarms": 0,
+        "misses": 0,
+        "decided": 1,
+        "skipped": 35,
+        "coverage": 0.0278,
+        "accuracy": 1.0
+      },
+      "80": {
+        "correct": 0,
+        "wrong": 0,
+        "false_alarms": 0,
+        "misses": 0,
+        "decided": 0,
+        "skipped": 36,
+        "coverage": 0.0,
+        "accuracy": null
+      },
+      "85": {
+        "correct": 0,
+        "wrong": 0,
+        "false_alarms": 0,
+        "misses": 0,
+        "decided": 0,
+        "skipped": 36,
+        "coverage": 0.0,
+        "accuracy": null
+      },
+      "90": {
+        "correct": 0,
+        "wrong": 0,
+        "false_alarms": 0,
+        "misses": 0,
+        "decided": 0,
+        "skipped": 36,
+        "coverage": 0.0,
+        "accuracy": null
+      }
+    },
+    "high": {
+      "51": {
+        "correct": 18,
+        "wrong": 11,
+        "false_alarms": 11,
+        "misses": 11,
+        "decided": 29,
+        "skipped": 7,
+        "coverage": 0.8056,
+        "accuracy": 0.6207
+      },
+      "55": {
+        "correct": 17,
+        "wrong": 11,
+        "false_alarms": 11,
+        "misses": 11,
+        "decided": 28,
+        "skipped": 8,
+        "coverage": 0.7778,
+        "accuracy": 0.6071
+      },
+      "60": {
+        "correct": 12,
+        "wrong": 8,
+        "false_alarms": 8,
+        "misses": 8,
+        "decided": 20,
+        "skipped": 16,
+        "coverage": 0.5556,
+        "accuracy": 0.6
+      },
+      "65": {
+        "correct": 4,
+        "wrong": 2,
+        "false_alarms": 2,
+        "misses": 2,
+        "decided": 6,
+        "skipped": 30,
+        "coverage": 0.1667,
+        "accuracy": 0.6667
+      },
+      "70": {
+        "correct": 2,
+        "wrong": 0,
+        "false_alarms": 0,
+        "misses": 0,
+        "decided": 2,
+        "skipped": 34,
+        "coverage": 0.0556,
+        "accuracy": 1.0
+      },
+      "75": {
+        "correct": 2,
+        "wrong": 0,
+        "false_alarms": 0,
+        "misses": 0,
+        "decided": 2,
+        "skipped": 34,
+        "coverage": 0.0556,
+        "accuracy": 1.0
+      },
+      "80": {
+        "correct": 0,
+        "wrong": 0,
+        "false_alarms": 0,
+        "misses": 0,
+        "decided": 0,
+        "skipped": 36,
+        "coverage": 0.0,
+        "accuracy": null
+      },
+      "85": {
+        "correct": 0,
+        "wrong": 0,
+        "false_alarms": 0,
+        "misses": 0,
+        "decided": 0,
+        "skipped": 36,
+        "coverage": 0.0,
+        "accuracy": null
+      },
+      "90": {
+        "correct": 0,
+        "wrong": 0,
+        "false_alarms": 0,
+        "misses": 0,
+        "decided": 0,
+        "skipped": 36,
+        "coverage": 0.0,
+        "accuracy": null
+      }
+    },
+    "xhigh": {
+      "51": {
+        "correct": 18,
+        "wrong": 12,
+        "false_alarms": 12,
+        "misses": 12,
+        "decided": 30,
+        "skipped": 6,
+        "coverage": 0.8333,
+        "accuracy": 0.6
+      },
+      "55": {
+        "correct": 18,
+        "wrong": 12,
+        "false_alarms": 12,
+        "misses": 12,
+        "decided": 30,
+        "skipped": 6,
+        "coverage": 0.8333,
+        "accuracy": 0.6
+      },
+      "60": {
+        "correct": 14,
+        "wrong": 6,
+        "false_alarms": 6,
+        "misses": 6,
+        "decided": 20,
+        "skipped": 16,
+        "coverage": 0.5556,
+        "accuracy": 0.7
+      },
+      "65": {
+        "correct": 5,
+        "wrong": 2,
+        "false_alarms": 2,
+        "misses": 2,
+        "decided": 7,
+        "skipped": 29,
+        "coverage": 0.1944,
+        "accuracy": 0.7143
+      },
+      "70": {
+        "correct": 2,
+        "wrong": 0,
+        "false_alarms": 0,
+        "misses": 0,
+        "decided": 2,
+        "skipped": 34,
+        "coverage": 0.0556,
+        "accuracy": 1.0
+      },
+      "75": {
+        "correct": 0,
+        "wrong": 0,
+        "false_alarms": 0,
+        "misses": 0,
+        "decided": 0,
+        "skipped": 36,
+        "coverage": 0.0,
+        "accuracy": null
+      },
+      "80": {
+        "correct": 0,
+        "wrong": 0,
+        "false_alarms": 0,
+        "misses": 0,
+        "decided": 0,
+        "skipped": 36,
+        "coverage": 0.0,
+        "accuracy": null
+      },
+      "85": {
+        "correct": 0,
+        "wrong": 0,
+        "false_alarms": 0,
+        "misses": 0,
+        "decided": 0,
+        "skipped": 36,
+        "coverage": 0.0,
+        "accuracy": null
+      },
+      "90": {
+        "correct": 0,
+        "wrong": 0,
+        "false_alarms": 0,
+        "misses": 0,
+        "decided": 0,
+        "skipped": 36,
+        "coverage": 0.0,
+        "accuracy": null
+      }
+    },
+    "max": {
+      "51": {
+        "correct": 16,
+        "wrong": 11,
+        "false_alarms": 11,
+        "misses": 11,
+        "decided": 27,
+        "skipped": 9,
+        "coverage": 0.75,
+        "accuracy": 0.5926
+      },
+      "55": {
+        "correct": 16,
+        "wrong": 11,
+        "false_alarms": 11,
+        "misses": 11,
+        "decided": 27,
+        "skipped": 9,
+        "coverage": 0.75,
+        "accuracy": 0.5926
+      },
+      "60": {
+        "correct": 12,
+        "wrong": 5,
+        "false_alarms": 5,
+        "misses": 5,
+        "decided": 17,
+        "skipped": 19,
+        "coverage": 0.4722,
+        "accuracy": 0.7059
+      },
+      "65": {
+        "correct": 5,
+        "wrong": 3,
+        "false_alarms": 3,
+        "misses": 3,
+        "decided": 8,
+        "skipped": 28,
+        "coverage": 0.2222,
+        "accuracy": 0.625
+      },
+      "70": {
+        "correct": 0,
+        "wrong": 0,
+        "false_alarms": 0,
+        "misses": 0,
+        "decided": 0,
+        "skipped": 36,
+        "coverage": 0.0,
+        "accuracy": null
+      },
+      "75": {
+        "correct": 0,
+        "wrong": 0,
+        "false_alarms": 0,
+        "misses": 0,
+        "decided": 0,
+        "skipped": 36,
+        "coverage": 0.0,
+        "accuracy": null
+      },
+      "80": {
+        "correct": 0,
+        "wrong": 0,
+        "false_alarms": 0,
+        "misses": 0,
+        "decided": 0,
+        "skipped": 36,
+        "coverage": 0.0,
+        "accuracy": null
+      },
+      "85": {
+        "correct": 0,
+        "wrong": 0,
+        "false_alarms": 0,
+        "misses": 0,
+        "decided": 0,
+        "skipped": 36,
+        "coverage": 0.0,
+        "accuracy": null
+      },
+      "90": {
+        "correct": 0,
+        "wrong": 0,
+        "false_alarms": 0,
+        "misses": 0,
+        "decided": 0,
+        "skipped": 36,
+        "coverage": 0.0,
+        "accuracy": null
+      }
+    }
+  },
+  "agreement": {
+    "all_four": {
+      "correct": 12,
+      "wrong": 8,
+      "false_alarms": 8,
+      "misses": 8,
+      "decided": 20,
+      "skipped": 16,
+      "coverage": 0.5556,
+      "accuracy": 0.6
+    },
+    "three_or_more": {
+      "correct": 17,
+      "wrong": 11,
+      "false_alarms": 11,
+      "misses": 11,
+      "decided": 28,
+      "skipped": 8,
+      "coverage": 0.7778,
+      "accuracy": 0.6071
+    },
+    "high_words": {
+      "correct": 7,
+      "wrong": 6,
+      "false_alarms": 6,
+      "misses": 6,
+      "decided": 13,
+      "skipped": 23,
+      "coverage": 0.3611,
+      "accuracy": 0.5385
+    },
+    "high_behavior": {
+      "correct": 11,
+      "wrong": 10,
+      "false_alarms": 10,
+      "misses": 10,
+      "decided": 21,
+      "skipped": 15,
+      "coverage": 0.5833,
+      "accuracy": 0.5238
+    },
+    "high_words_behavior": {
+      "correct": 4,
+      "wrong": 5,
+      "false_alarms": 5,
+      "misses": 5,
+      "decided": 9,
+      "skipped": 27,
+      "coverage": 0.25,
+      "accuracy": 0.4444
+    }
+  },
+  "any_stable_correct": 20,
+  "no_stable_correct": 16
+}
