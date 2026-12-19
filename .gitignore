@@ -32,3 +32,7 @@
 !/within_results.json
 !/verify_within.py
 !/EXTENSION_PLAN.md
+!/RECORDINGS.md
+!/extension.py
+!/check_conditions.py
+!/test_extension.py
