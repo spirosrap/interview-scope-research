@@ -99,3 +99,7 @@
 !/astra_estimate.py
 !/test_astra_estimate.py
 !/ASTRA_PAIRS_PLAN.md
+!/ASTRA_PAIRS.md
+!/astra_pairs.py
+!/test_astra_pairs.py
+!/astra_pairs.json

@@ -4,6 +4,8 @@
 
 Can agreement between face, movement, voice and language models make a behavioral label more reliable? This repository tests that question on held-out recordings. The code reports aggregate errors and how often it declines to classify an answer. It does not rate anyone's honesty.
 
+**Astra · Two statements by one speaker.** With both video orders tested, Astra consistently picked the contradicted statement in 6/6 public archive pairs. Captions alone matched every forced pick, mostly at 50/50. No Greek game pair had a stable correct choice. [Paired results](ASTRA_PAIRS.md) · [Plan](ASTRA_PAIRS_PLAN.md) · [Scorer](astra_pairs.py).
+
 **Astra · Single-statement estimates in v1.2.** Medium returned percentages for all 12 archive targets. Six were neutral and six fell below 50%. It flagged none of the six contradicted answers. [Results and limitations](ASTRA_ESTIMATE.md) · [Plan](ASTRA_ESTIMATE_PLAN.md) · [Code](astra_estimate.py).
 
 **Astra · Medium versus Max.** We ran 24 live reviews of 12 archive clips. Both settings abstained on every target statement. Max used 5.19 times as many tokens. Neither setting had measurable accuracy. [Results and timing](ASTRA_EFFORT.md) · [Plan](ASTRA_EFFORT_PLAN.md) · [Code](astra_effort.py).

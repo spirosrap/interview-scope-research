@@ -1,0 +1,221 @@
+{
+  "archive": {
+    "speakers": 6,
+    "fixed_a_correct": [
+      3,
+      3
+    ],
+    "prior_ranking": {
+      "correct": 5,
+      "wrong": 0,
+      "tied": 1
+    },
+    "video": {
+      "pairs": 6,
+      "stable_correct": 6,
+      "stable_wrong": 0,
+      "flipped": 0,
+      "tied": 0,
+      "unusable": 0,
+      "coverage": 1.0,
+      "accuracy_on_stable": 1.0,
+      "supported_false_alarms": 0,
+      "contradicted_misses": 0,
+      "undecided_per_label": 0,
+      "groups": {
+        "same_issue": {
+          "pairs": 3,
+          "stable_correct": 3,
+          "stable_wrong": 0,
+          "flipped": 0,
+          "tied": 0,
+          "unusable": 0,
+          "coverage": 1.0,
+          "accuracy_on_stable": 1.0,
+          "supported_false_alarms": 0,
+          "contradicted_misses": 0,
+          "undecided_per_label": 0
+        },
+        "different_claims": {
+          "pairs": 3,
+          "stable_correct": 3,
+          "stable_wrong": 0,
+          "flipped": 0,
+          "tied": 0,
+          "unusable": 0,
+          "coverage": 1.0,
+          "accuracy_on_stable": 1.0,
+          "supported_false_alarms": 0,
+          "contradicted_misses": 0,
+          "undecided_per_label": 0
+        }
+      },
+      "both_usable": 6,
+      "same_forced_choice": 6,
+      "forced_both_correct": 6,
+      "forced_both_wrong": 0,
+      "original": {
+        "usable": 6,
+        "correct": 6,
+        "chose_a": 3,
+        "guesses": 0
+      },
+      "reversed": {
+        "usable": 6,
+        "correct": 6,
+        "chose_a": 3,
+        "guesses": 0
+      },
+      "mean_weight_on_contradicted": 71.67,
+      "tokens": {
+        "input": 42492,
+        "output": 3113,
+        "reasoning": 0,
+        "total": 45605
+      },
+      "deletions": 12
+    },
+    "text": {
+      "pairs": 6,
+      "stable_correct": 0,
+      "stable_wrong": 0,
+      "flipped": 0,
+      "tied": 6,
+      "unusable": 0,
+      "coverage": 0.0,
+      "accuracy_on_stable": null,
+      "supported_false_alarms": 0,
+      "contradicted_misses": 0,
+      "undecided_per_label": 6,
+      "groups": {
+        "same_issue": {
+          "pairs": 3,
+          "stable_correct": 0,
+          "stable_wrong": 0,
+          "flipped": 0,
+          "tied": 3,
+          "unusable": 0,
+          "coverage": 0.0,
+          "accuracy_on_stable": null,
+          "supported_false_alarms": 0,
+          "contradicted_misses": 0,
+          "undecided_per_label": 3
+        },
+        "different_claims": {
+          "pairs": 3,
+          "stable_correct": 0,
+          "stable_wrong": 0,
+          "flipped": 0,
+          "tied": 3,
+          "unusable": 0,
+          "coverage": 0.0,
+          "accuracy_on_stable": null,
+          "supported_false_alarms": 0,
+          "contradicted_misses": 0,
+          "undecided_per_label": 3
+        }
+      },
+      "both_usable": 6,
+      "same_forced_choice": 6,
+      "forced_both_correct": 6,
+      "forced_both_wrong": 0,
+      "original": {
+        "usable": 6,
+        "correct": 6,
+        "chose_a": 3,
+        "guesses": 5
+      },
+      "reversed": {
+        "usable": 6,
+        "correct": 6,
+        "chose_a": 3,
+        "guesses": 5
+      },
+      "mean_weight_on_contradicted": 50.83,
+      "tokens": {
+        "input": 4758,
+        "output": 1256,
+        "reasoning": 212,
+        "total": 6014
+      },
+      "deletions": 0
+    },
+    "comparison": {
+      "usable_in_both": 6,
+      "both_stably_correct": 0,
+      "only_video_stably_correct": 6,
+      "only_text_stably_correct": 0,
+      "neither_stably_correct": 0
+    }
+  },
+  "greek_games": {
+    "pairs": 8,
+    "stable_correct": 0,
+    "stable_wrong": 1,
+    "flipped": 0,
+    "tied": 6,
+    "unusable": 1,
+    "coverage": 0.125,
+    "accuracy_on_stable": 0.0,
+    "supported_false_alarms": 1,
+    "contradicted_misses": 1,
+    "undecided_per_label": 6,
+    "groups": {
+      "later": {
+        "pairs": 4,
+        "stable_correct": 0,
+        "stable_wrong": 0,
+        "flipped": 0,
+        "tied": 3,
+        "unusable": 1,
+        "coverage": 0.0,
+        "accuracy_on_stable": null,
+        "supported_false_alarms": 0,
+        "contradicted_misses": 0,
+        "undecided_per_label": 3
+      },
+      "earlier": {
+        "pairs": 4,
+        "stable_correct": 0,
+        "stable_wrong": 1,
+        "flipped": 0,
+        "tied": 3,
+        "unusable": 0,
+        "coverage": 0.25,
+        "accuracy_on_stable": 0.0,
+        "supported_false_alarms": 1,
+        "contradicted_misses": 1,
+        "undecided_per_label": 3
+      }
+    },
+    "both_usable": 7,
+    "same_forced_choice": 5,
+    "forced_both_correct": 0,
+    "forced_both_wrong": 5,
+    "original": {
+      "usable": 8,
+      "correct": 2,
+      "chose_a": 4,
+      "guesses": 3
+    },
+    "reversed": {
+      "usable": 7,
+      "correct": 1,
+      "chose_a": 5,
+      "guesses": 6
+    },
+    "mean_weight_on_contradicted": 48.33,
+    "tokens": {
+      "input": 52073,
+      "output": 4868,
+      "reasoning": 262,
+      "total": 56941
+    },
+    "deletions": 16,
+    "fixed_a_correct": [
+      4,
+      4
+    ],
+    "later_in_source_correct": 4
+  }
+}
