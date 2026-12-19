@@ -104,3 +104,7 @@
 !/test_astra_pairs.py
 !/astra_pairs.json
 !/ASTRA_TRANSFER_PLAN.md
+!/ASTRA_TRANSFER.md
+!/astra_transfer.py
+!/test_astra_transfer.py
+!/astra_transfer.json
