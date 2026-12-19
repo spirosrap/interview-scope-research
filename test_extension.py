@@ -86,6 +86,21 @@ class TestExtension(unittest.TestCase):
             with self.assertRaises(ValueError):
                 check_conditions.compare(old, bad, summaries)
 
+    def test_duration_audit(self):
+        files = [{"filename": name} for name in ["a", "b"]]
+        table = [{"q": {"duration": x}} for x in [1, 2]]
+        audio = [
+            {**r, "audio_duration": d}
+            for r, d in zip(files, ["1.04", "2.3"], strict=True)
+        ]
+        self.assertEqual(
+            check_conditions.duration_check(files, table, audio[::-1]),
+            {"over_150ms": 1, "max_seconds": 0.3},
+        )
+        audio[0]["audio_duration"] = "nan"
+        with self.assertRaises(ValueError):
+            check_conditions.duration_check(files, table, audio)
+
     def test_fail_closed(self):
         old, extra = demo()
         for bad in [

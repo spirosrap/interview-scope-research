@@ -1,8 +1,9 @@
 """Check two releases of the Indonesian study. Print only aggregate counts."""
 
+import argparse
 import csv
 import json
-import sys
+import math
 from pathlib import Path
 
 from within import require
@@ -57,18 +58,45 @@ def compare(original, revised, table):
     return {"recordings": len(seen), "speakers": len(people)}
 
 
+def duration_check(original, table, audio):
+    """Compare published durations against the WAV-based summary table."""
+    durations = {r["filename"]: float(r["audio_duration"]) for r in audio}
+    require(
+        len(audio) == len(durations) == len(original)
+        and set(durations) == {r["filename"] for r in original},
+        "Audio keys differ",
+    )
+    diffs = []
+    for row, summary in zip(original, table, strict=True):
+        a, b = durations[row["filename"]], summary["q"]["duration"]
+        require(
+            math.isfinite(a) and math.isfinite(b) and min(a, b) > 0, "Invalid duration"
+        )
+        diffs.append(abs(a - b))
+    return {
+        "over_150ms": sum(d > 0.15 for d in diffs),
+        "max_seconds": round(max(diffs), 6),
+    }
+
+
 def read(path):
     with Path(path).open(encoding="utf-8-sig", newline="") as f:
         return list(csv.DictReader(f))
 
 
 if __name__ == "__main__":
-    print(
-        json.dumps(
-            compare(
-                read(sys.argv[1]),
-                read(sys.argv[2]),
-                json.loads(Path(sys.argv[3]).read_text()),
-            )
-        )
-    )
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("original", type=Path)
+    parser.add_argument("revised", type=Path)
+    parser.add_argument("table", type=Path)
+    parser.add_argument("--audio", type=Path, nargs=2, metavar=("ORIGINAL", "REVISED"))
+    args = parser.parse_args()
+    old = read(args.original)
+    table = json.loads(args.table.read_text())
+    report = compare(old, read(args.revised), table)
+    if args.audio:
+        for label, path in zip(
+            ["original_audio", "revised_audio"], args.audio, strict=True
+        ):
+            report[label] = duration_check(old, table, read(path))
+    print(json.dumps(report, allow_nan=False))

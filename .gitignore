@@ -36,3 +36,5 @@
 !/extension.py
 !/check_conditions.py
 !/test_extension.py
+!/EXTENSION.md
+!/extension_results.json

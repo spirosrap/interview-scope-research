@@ -2,6 +2,8 @@
 
 Can agreement between face, movement, voice and language models make a behavioral label more reliable? This repository tests that question on held-out recordings. The code reports aggregate errors and how often it declines to classify an answer. It does not rate anyone's honesty.
 
+**V4 · Additional controlled speakers.** On ten speakers with entirely new movement data, V4 got **29/60 labels** and **15/30 pairs** right. Of 41 false calls, 21 were errors. Requiring agreement left 13 calls, seven correct. This extends an Indonesian study previously used for speech analysis. [Results and uncertainty](EXTENSION.md) · [Existing recordings and access requirements](RECORDINGS.md).
+
 **V4 · Within-speaker results.** Training on pairs of answers from the same person improved the ranking on the later Greek games from 7/17 to 9/17. Individual labels fell from 9/16 correct to 7/16. Even with the first round's answer key, the alternative method got only 8/16 right. [See the V4 comparison and its limits](WITHIN.md).
 
 **V3 · Greek replication.** The earlier 19/24 result fell to **9/16** on four new players in comparable games. Always choosing true got 10/16. Only three of seven false calls matched the reveal. [See the new test, exclusions and within-player checks](GREEK_TEST.md).

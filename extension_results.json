@@ -1,0 +1,1206 @@
+{
+  "audit": {
+    "original_visual": 145,
+    "additional_window_records": 114,
+    "overlap": 0,
+    "added_visual": 114,
+    "old_speakers_with_visual": 21,
+    "training_speakers": 16,
+    "training_answers": 92,
+    "nontraining_speakers_with_visual": 18,
+    "nontraining_speakers_with_reference": 15
+  },
+  "bootstrap_draws": 20000,
+  "primary": {
+    "n": 60,
+    "groups": 10,
+    "actual_false": 30,
+    "always_true_hits": 30,
+    "models": {
+      "v3": {
+        "ranking": {
+          "pairs": 30,
+          "wins": 12,
+          "ties": 0,
+          "credit": 12.0,
+          "accuracy": 0.4,
+          "comparable_speakers": 10,
+          "constant_decisions": 2,
+          "speaker_mean": 0.4,
+          "omit_one_range": [
+            0.37037,
+            0.444444
+          ]
+        },
+        "forced": {
+          "calls": 60,
+          "hits": 25,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.416667,
+          "false_alarms": 20,
+          "true": {
+            "calls": 25,
+            "hits": 10,
+            "groups": 9,
+            "precision": 0.4,
+            "recall": 0.333333
+          },
+          "false": {
+            "calls": 35,
+            "hits": 15,
+            "groups": 9,
+            "precision": 0.428571,
+            "recall": 0.5
+          }
+        },
+        "agreement": {
+          "calls": 7,
+          "hits": 5,
+          "abstain": 53,
+          "coverage": 0.116667,
+          "accuracy": 0.714286,
+          "false_alarms": 0,
+          "true": {
+            "calls": 5,
+            "hits": 3,
+            "groups": 3,
+            "precision": 0.6,
+            "recall": 0.1
+          },
+          "false": {
+            "calls": 2,
+            "hits": 2,
+            "groups": 2,
+            "precision": 1.0,
+            "recall": 0.066667
+          }
+        }
+      },
+      "paired": {
+        "ranking": {
+          "pairs": 30,
+          "wins": 15,
+          "ties": 0,
+          "credit": 15.0,
+          "accuracy": 0.5,
+          "comparable_speakers": 10,
+          "constant_decisions": 4,
+          "speaker_mean": 0.5,
+          "omit_one_range": [
+            0.444444,
+            0.555556
+          ]
+        },
+        "forced": {
+          "calls": 60,
+          "hits": 29,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.483333,
+          "false_alarms": 21,
+          "true": {
+            "calls": 19,
+            "hits": 9,
+            "groups": 6,
+            "precision": 0.473684,
+            "recall": 0.3
+          },
+          "false": {
+            "calls": 41,
+            "hits": 20,
+            "groups": 10,
+            "precision": 0.487805,
+            "recall": 0.666667
+          }
+        },
+        "agreement": {
+          "calls": 13,
+          "hits": 7,
+          "abstain": 47,
+          "coverage": 0.216667,
+          "accuracy": 0.538462,
+          "false_alarms": 3,
+          "true": {
+            "calls": 5,
+            "hits": 2,
+            "groups": 3,
+            "precision": 0.4,
+            "recall": 0.066667
+          },
+          "false": {
+            "calls": 8,
+            "hits": 5,
+            "groups": 3,
+            "precision": 0.625,
+            "recall": 0.166667
+          }
+        }
+      },
+      "personal_direction": {
+        "ranking": {
+          "pairs": 30,
+          "wins": 20,
+          "ties": 0,
+          "credit": 20.0,
+          "accuracy": 0.666667,
+          "comparable_speakers": 10,
+          "constant_decisions": 5,
+          "speaker_mean": 0.666667,
+          "omit_one_range": [
+            0.62963,
+            0.740741
+          ]
+        },
+        "forced": {
+          "calls": 60,
+          "hits": 34,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.566667,
+          "false_alarms": 8,
+          "true": {
+            "calls": 40,
+            "hits": 22,
+            "groups": 9,
+            "precision": 0.55,
+            "recall": 0.733333
+          },
+          "false": {
+            "calls": 20,
+            "hits": 12,
+            "groups": 6,
+            "precision": 0.6,
+            "recall": 0.4
+          }
+        },
+        "agreement": {
+          "calls": 15,
+          "hits": 11,
+          "abstain": 45,
+          "coverage": 0.25,
+          "accuracy": 0.733333,
+          "false_alarms": 1,
+          "true": {
+            "calls": 12,
+            "hits": 9,
+            "groups": 7,
+            "precision": 0.75,
+            "recall": 0.3
+          },
+          "false": {
+            "calls": 3,
+            "hits": 2,
+            "groups": 1,
+            "precision": 0.666667,
+            "recall": 0.066667
+          }
+        }
+      },
+      "length": {
+        "ranking": {
+          "pairs": 30,
+          "wins": 15,
+          "ties": 0,
+          "credit": 15.0,
+          "accuracy": 0.5,
+          "comparable_speakers": 10,
+          "constant_decisions": 1,
+          "speaker_mean": 0.5,
+          "omit_one_range": [
+            0.444444,
+            0.518519
+          ]
+        },
+        "forced": {
+          "calls": 60,
+          "hits": 35,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.583333,
+          "false_alarms": 12,
+          "true": {
+            "calls": 31,
+            "hits": 18,
+            "groups": 10,
+            "precision": 0.580645,
+            "recall": 0.6
+          },
+          "false": {
+            "calls": 29,
+            "hits": 17,
+            "groups": 9,
+            "precision": 0.586207,
+            "recall": 0.566667
+          }
+        },
+        "agreement": {
+          "calls": 60,
+          "hits": 35,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.583333,
+          "false_alarms": 12,
+          "true": {
+            "calls": 31,
+            "hits": 18,
+            "groups": 10,
+            "precision": 0.580645,
+            "recall": 0.6
+          },
+          "false": {
+            "calls": 29,
+            "hits": 17,
+            "groups": 9,
+            "precision": 0.586207,
+            "recall": 0.566667
+          }
+        }
+      }
+    },
+    "paired_intervals": {
+      "ranking": {
+        "estimate": 0.5,
+        "interval": [
+          0.3,
+          0.7
+        ],
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "estimate": 0.483333,
+        "interval": [
+          0.4,
+          0.566667
+        ],
+        "undefined_draws": 0
+      },
+      "precision_true": {
+        "estimate": 0.473684,
+        "interval": [
+          0.3,
+          0.615385
+        ],
+        "undefined_draws": 2
+      },
+      "precision_false": {
+        "estimate": 0.487805,
+        "interval": [
+          0.411765,
+          0.55
+        ],
+        "undefined_draws": 0
+      },
+      "ranking_minus_length": {
+        "estimate": 0.0,
+        "interval": [
+          -0.266667,
+          0.266667
+        ],
+        "undefined_draws": 0
+      },
+      "accuracy_minus_length": {
+        "estimate": -0.1,
+        "interval": [
+          -0.2,
+          0.0
+        ],
+        "undefined_draws": 0
+      }
+    }
+  },
+  "primary_matched": {
+    "n": 14,
+    "groups": 6,
+    "actual_false": 7,
+    "always_true_hits": 7,
+    "models": {
+      "v3": {
+        "ranking": {
+          "pairs": 7,
+          "wins": 3,
+          "ties": 0,
+          "credit": 3.0,
+          "accuracy": 0.428571,
+          "comparable_speakers": 6,
+          "constant_decisions": 2,
+          "speaker_mean": 0.333333,
+          "omit_one_range": [
+            0.2,
+            0.5
+          ]
+        },
+        "forced": {
+          "calls": 14,
+          "hits": 7,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.5,
+          "false_alarms": 4,
+          "true": {
+            "calls": 6,
+            "hits": 3,
+            "groups": 5,
+            "precision": 0.5,
+            "recall": 0.428571
+          },
+          "false": {
+            "calls": 8,
+            "hits": 4,
+            "groups": 5,
+            "precision": 0.5,
+            "recall": 0.571429
+          }
+        },
+        "agreement": {
+          "calls": 1,
+          "hits": 1,
+          "abstain": 13,
+          "coverage": 0.071429,
+          "accuracy": 1.0,
+          "false_alarms": 0,
+          "true": {
+            "calls": 1,
+            "hits": 1,
+            "groups": 1,
+            "precision": 1.0,
+            "recall": 0.142857
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        }
+      },
+      "paired": {
+        "ranking": {
+          "pairs": 7,
+          "wins": 3,
+          "ties": 0,
+          "credit": 3.0,
+          "accuracy": 0.428571,
+          "comparable_speakers": 6,
+          "constant_decisions": 5,
+          "speaker_mean": 0.5,
+          "omit_one_range": [
+            0.333333,
+            0.6
+          ]
+        },
+        "forced": {
+          "calls": 14,
+          "hits": 8,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.571429,
+          "false_alarms": 5,
+          "true": {
+            "calls": 3,
+            "hits": 2,
+            "groups": 2,
+            "precision": 0.666667,
+            "recall": 0.285714
+          },
+          "false": {
+            "calls": 11,
+            "hits": 6,
+            "groups": 5,
+            "precision": 0.545455,
+            "recall": 0.857143
+          }
+        },
+        "agreement": {
+          "calls": 3,
+          "hits": 2,
+          "abstain": 11,
+          "coverage": 0.214286,
+          "accuracy": 0.666667,
+          "false_alarms": 1,
+          "true": {
+            "calls": 1,
+            "hits": 1,
+            "groups": 1,
+            "precision": 1.0,
+            "recall": 0.142857
+          },
+          "false": {
+            "calls": 2,
+            "hits": 1,
+            "groups": 2,
+            "precision": 0.5,
+            "recall": 0.142857
+          }
+        }
+      },
+      "personal_direction": {
+        "ranking": {
+          "pairs": 7,
+          "wins": 5,
+          "ties": 0,
+          "credit": 5.0,
+          "accuracy": 0.714286,
+          "comparable_speakers": 6,
+          "constant_decisions": 5,
+          "speaker_mean": 0.833333,
+          "omit_one_range": [
+            0.666667,
+            1.0
+          ]
+        },
+        "forced": {
+          "calls": 14,
+          "hits": 8,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.571429,
+          "false_alarms": 1,
+          "true": {
+            "calls": 11,
+            "hits": 6,
+            "groups": 5,
+            "precision": 0.545455,
+            "recall": 0.857143
+          },
+          "false": {
+            "calls": 3,
+            "hits": 2,
+            "groups": 2,
+            "precision": 0.666667,
+            "recall": 0.285714
+          }
+        },
+        "agreement": {
+          "calls": 2,
+          "hits": 2,
+          "abstain": 12,
+          "coverage": 0.142857,
+          "accuracy": 1.0,
+          "false_alarms": 0,
+          "true": {
+            "calls": 2,
+            "hits": 2,
+            "groups": 2,
+            "precision": 1.0,
+            "recall": 0.285714
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        }
+      },
+      "length": {
+        "ranking": {
+          "pairs": 7,
+          "wins": 2,
+          "ties": 0,
+          "credit": 2.0,
+          "accuracy": 0.285714,
+          "comparable_speakers": 6,
+          "constant_decisions": 5,
+          "speaker_mean": 0.333333,
+          "omit_one_range": [
+            0.166667,
+            0.4
+          ]
+        },
+        "forced": {
+          "calls": 14,
+          "hits": 6,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.428571,
+          "false_alarms": 3,
+          "true": {
+            "calls": 9,
+            "hits": 4,
+            "groups": 4,
+            "precision": 0.444444,
+            "recall": 0.571429
+          },
+          "false": {
+            "calls": 5,
+            "hits": 2,
+            "groups": 3,
+            "precision": 0.4,
+            "recall": 0.285714
+          }
+        },
+        "agreement": {
+          "calls": 14,
+          "hits": 6,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.428571,
+          "false_alarms": 3,
+          "true": {
+            "calls": 9,
+            "hits": 4,
+            "groups": 4,
+            "precision": 0.444444,
+            "recall": 0.571429
+          },
+          "false": {
+            "calls": 5,
+            "hits": 2,
+            "groups": 3,
+            "precision": 0.4,
+            "recall": 0.285714
+          }
+        }
+      }
+    },
+    "paired_intervals": {
+      "ranking": {
+        "estimate": 0.428571,
+        "interval": [
+          0.111111,
+          0.833333
+        ],
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "estimate": 0.571429,
+        "interval": [
+          0.5,
+          0.75
+        ],
+        "undefined_draws": 0
+      },
+      "precision_true": {
+        "estimate": 0.666667,
+        "interval": [
+          0.5,
+          1.0
+        ],
+        "undefined_draws": 1681
+      },
+      "precision_false": {
+        "estimate": 0.545455,
+        "interval": [
+          0.5,
+          0.714286
+        ],
+        "undefined_draws": 0
+      },
+      "ranking_minus_length": {
+        "estimate": 0.142857,
+        "interval": [
+          -0.333333,
+          0.666667
+        ],
+        "undefined_draws": 0
+      },
+      "accuracy_minus_length": {
+        "estimate": 0.142857,
+        "interval": [
+          0.0,
+          0.333333
+        ],
+        "undefined_draws": 0
+      }
+    }
+  },
+  "expanded": {
+    "n": 90,
+    "groups": 15,
+    "actual_false": 45,
+    "always_true_hits": 45,
+    "models": {
+      "v3": {
+        "ranking": {
+          "pairs": 45,
+          "wins": 17,
+          "ties": 0,
+          "credit": 17.0,
+          "accuracy": 0.377778,
+          "comparable_speakers": 15,
+          "constant_decisions": 3,
+          "speaker_mean": 0.377778,
+          "omit_one_range": [
+            0.333333,
+            0.404762
+          ]
+        },
+        "forced": {
+          "calls": 90,
+          "hits": 34,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.377778,
+          "false_alarms": 28,
+          "true": {
+            "calls": 45,
+            "hits": 17,
+            "groups": 14,
+            "precision": 0.377778,
+            "recall": 0.377778
+          },
+          "false": {
+            "calls": 45,
+            "hits": 17,
+            "groups": 13,
+            "precision": 0.377778,
+            "recall": 0.377778
+          }
+        },
+        "agreement": {
+          "calls": 7,
+          "hits": 5,
+          "abstain": 83,
+          "coverage": 0.077778,
+          "accuracy": 0.714286,
+          "false_alarms": 0,
+          "true": {
+            "calls": 5,
+            "hits": 3,
+            "groups": 3,
+            "precision": 0.6,
+            "recall": 0.066667
+          },
+          "false": {
+            "calls": 2,
+            "hits": 2,
+            "groups": 2,
+            "precision": 1.0,
+            "recall": 0.044444
+          }
+        }
+      },
+      "paired": {
+        "ranking": {
+          "pairs": 45,
+          "wins": 25,
+          "ties": 0,
+          "credit": 25.0,
+          "accuracy": 0.555556,
+          "comparable_speakers": 15,
+          "constant_decisions": 4,
+          "speaker_mean": 0.555556,
+          "omit_one_range": [
+            0.52381,
+            0.595238
+          ]
+        },
+        "forced": {
+          "calls": 90,
+          "hits": 47,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.522222,
+          "false_alarms": 28,
+          "true": {
+            "calls": 32,
+            "hits": 17,
+            "groups": 11,
+            "precision": 0.53125,
+            "recall": 0.377778
+          },
+          "false": {
+            "calls": 58,
+            "hits": 30,
+            "groups": 15,
+            "precision": 0.517241,
+            "recall": 0.666667
+          }
+        },
+        "agreement": {
+          "calls": 16,
+          "hits": 10,
+          "abstain": 74,
+          "coverage": 0.177778,
+          "accuracy": 0.625,
+          "false_alarms": 3,
+          "true": {
+            "calls": 5,
+            "hits": 2,
+            "groups": 3,
+            "precision": 0.4,
+            "recall": 0.044444
+          },
+          "false": {
+            "calls": 11,
+            "hits": 8,
+            "groups": 4,
+            "precision": 0.727273,
+            "recall": 0.177778
+          }
+        }
+      },
+      "personal_direction": {
+        "ranking": {
+          "pairs": 45,
+          "wins": 27,
+          "ties": 0,
+          "credit": 27.0,
+          "accuracy": 0.6,
+          "comparable_speakers": 15,
+          "constant_decisions": 6,
+          "speaker_mean": 0.6,
+          "omit_one_range": [
+            0.571429,
+            0.642857
+          ]
+        },
+        "forced": {
+          "calls": 90,
+          "hits": 47,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.522222,
+          "false_alarms": 15,
+          "true": {
+            "calls": 58,
+            "hits": 30,
+            "groups": 14,
+            "precision": 0.517241,
+            "recall": 0.666667
+          },
+          "false": {
+            "calls": 32,
+            "hits": 17,
+            "groups": 10,
+            "precision": 0.53125,
+            "recall": 0.377778
+          }
+        },
+        "agreement": {
+          "calls": 21,
+          "hits": 14,
+          "abstain": 69,
+          "coverage": 0.233333,
+          "accuracy": 0.666667,
+          "false_alarms": 3,
+          "true": {
+            "calls": 16,
+            "hits": 12,
+            "groups": 10,
+            "precision": 0.75,
+            "recall": 0.266667
+          },
+          "false": {
+            "calls": 5,
+            "hits": 2,
+            "groups": 2,
+            "precision": 0.4,
+            "recall": 0.044444
+          }
+        }
+      },
+      "length": {
+        "ranking": {
+          "pairs": 45,
+          "wins": 23,
+          "ties": 0,
+          "credit": 23.0,
+          "accuracy": 0.511111,
+          "comparable_speakers": 15,
+          "constant_decisions": 1,
+          "speaker_mean": 0.511111,
+          "omit_one_range": [
+            0.47619,
+            0.52381
+          ]
+        },
+        "forced": {
+          "calls": 90,
+          "hits": 51,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.566667,
+          "false_alarms": 16,
+          "true": {
+            "calls": 52,
+            "hits": 29,
+            "groups": 15,
+            "precision": 0.557692,
+            "recall": 0.644444
+          },
+          "false": {
+            "calls": 38,
+            "hits": 22,
+            "groups": 14,
+            "precision": 0.578947,
+            "recall": 0.488889
+          }
+        },
+        "agreement": {
+          "calls": 90,
+          "hits": 51,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.566667,
+          "false_alarms": 16,
+          "true": {
+            "calls": 52,
+            "hits": 29,
+            "groups": 15,
+            "precision": 0.557692,
+            "recall": 0.644444
+          },
+          "false": {
+            "calls": 38,
+            "hits": 22,
+            "groups": 14,
+            "precision": 0.578947,
+            "recall": 0.488889
+          }
+        }
+      }
+    },
+    "paired_intervals": {
+      "ranking": {
+        "estimate": 0.555556,
+        "interval": [
+          0.377778,
+          0.711111
+        ],
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "estimate": 0.522222,
+        "interval": [
+          0.433333,
+          0.611111
+        ],
+        "undefined_draws": 0
+      },
+      "precision_true": {
+        "estimate": 0.53125,
+        "interval": [
+          0.4,
+          0.676471
+        ],
+        "undefined_draws": 0
+      },
+      "precision_false": {
+        "estimate": 0.517241,
+        "interval": [
+          0.444444,
+          0.59322
+        ],
+        "undefined_draws": 0
+      },
+      "ranking_minus_length": {
+        "estimate": 0.044444,
+        "interval": [
+          -0.155556,
+          0.244444
+        ],
+        "undefined_draws": 0
+      },
+      "accuracy_minus_length": {
+        "estimate": -0.044444,
+        "interval": [
+          -0.144444,
+          0.055556
+        ],
+        "undefined_draws": 0
+      }
+    }
+  },
+  "expanded_matched": {
+    "n": 22,
+    "groups": 9,
+    "actual_false": 11,
+    "always_true_hits": 11,
+    "models": {
+      "v3": {
+        "ranking": {
+          "pairs": 11,
+          "wins": 4,
+          "ties": 0,
+          "credit": 4.0,
+          "accuracy": 0.363636,
+          "comparable_speakers": 9,
+          "constant_decisions": 3,
+          "speaker_mean": 0.333333,
+          "omit_one_range": [
+            0.222222,
+            0.444444
+          ]
+        },
+        "forced": {
+          "calls": 22,
+          "hits": 9,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.409091,
+          "false_alarms": 6,
+          "true": {
+            "calls": 12,
+            "hits": 5,
+            "groups": 8,
+            "precision": 0.416667,
+            "recall": 0.454545
+          },
+          "false": {
+            "calls": 10,
+            "hits": 4,
+            "groups": 7,
+            "precision": 0.4,
+            "recall": 0.363636
+          }
+        },
+        "agreement": {
+          "calls": 1,
+          "hits": 1,
+          "abstain": 21,
+          "coverage": 0.045455,
+          "accuracy": 1.0,
+          "false_alarms": 0,
+          "true": {
+            "calls": 1,
+            "hits": 1,
+            "groups": 1,
+            "precision": 1.0,
+            "recall": 0.090909
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        }
+      },
+      "paired": {
+        "ranking": {
+          "pairs": 11,
+          "wins": 6,
+          "ties": 0,
+          "credit": 6.0,
+          "accuracy": 0.545455,
+          "comparable_speakers": 9,
+          "constant_decisions": 5,
+          "speaker_mean": 0.611111,
+          "omit_one_range": [
+            0.5,
+            0.666667
+          ]
+        },
+        "forced": {
+          "calls": 22,
+          "hits": 13,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.590909,
+          "false_alarms": 7,
+          "true": {
+            "calls": 6,
+            "hits": 4,
+            "groups": 5,
+            "precision": 0.666667,
+            "recall": 0.363636
+          },
+          "false": {
+            "calls": 16,
+            "hits": 9,
+            "groups": 8,
+            "precision": 0.5625,
+            "recall": 0.818182
+          }
+        },
+        "agreement": {
+          "calls": 4,
+          "hits": 3,
+          "abstain": 18,
+          "coverage": 0.181818,
+          "accuracy": 0.75,
+          "false_alarms": 1,
+          "true": {
+            "calls": 1,
+            "hits": 1,
+            "groups": 1,
+            "precision": 1.0,
+            "recall": 0.090909
+          },
+          "false": {
+            "calls": 3,
+            "hits": 2,
+            "groups": 3,
+            "precision": 0.666667,
+            "recall": 0.181818
+          }
+        }
+      },
+      "personal_direction": {
+        "ranking": {
+          "pairs": 11,
+          "wins": 6,
+          "ties": 0,
+          "credit": 6.0,
+          "accuracy": 0.545455,
+          "comparable_speakers": 9,
+          "constant_decisions": 6,
+          "speaker_mean": 0.666667,
+          "omit_one_range": [
+            0.5,
+            0.666667
+          ]
+        },
+        "forced": {
+          "calls": 22,
+          "hits": 9,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.409091,
+          "false_alarms": 4,
+          "true": {
+            "calls": 16,
+            "hits": 7,
+            "groups": 8,
+            "precision": 0.4375,
+            "recall": 0.636364
+          },
+          "false": {
+            "calls": 6,
+            "hits": 2,
+            "groups": 4,
+            "precision": 0.333333,
+            "recall": 0.181818
+          }
+        },
+        "agreement": {
+          "calls": 3,
+          "hits": 2,
+          "abstain": 19,
+          "coverage": 0.136364,
+          "accuracy": 0.666667,
+          "false_alarms": 1,
+          "true": {
+            "calls": 2,
+            "hits": 2,
+            "groups": 2,
+            "precision": 1.0,
+            "recall": 0.181818
+          },
+          "false": {
+            "calls": 1,
+            "hits": 0,
+            "groups": 1,
+            "precision": 0.0,
+            "recall": 0.0
+          }
+        }
+      },
+      "length": {
+        "ranking": {
+          "pairs": 11,
+          "wins": 4,
+          "ties": 0,
+          "credit": 4.0,
+          "accuracy": 0.363636,
+          "comparable_speakers": 9,
+          "constant_decisions": 8,
+          "speaker_mean": 0.388889,
+          "omit_one_range": [
+            0.3,
+            0.444444
+          ]
+        },
+        "forced": {
+          "calls": 22,
+          "hits": 10,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.454545,
+          "false_alarms": 3,
+          "true": {
+            "calls": 17,
+            "hits": 8,
+            "groups": 7,
+            "precision": 0.470588,
+            "recall": 0.727273
+          },
+          "false": {
+            "calls": 5,
+            "hits": 2,
+            "groups": 3,
+            "precision": 0.4,
+            "recall": 0.181818
+          }
+        },
+        "agreement": {
+          "calls": 22,
+          "hits": 10,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.454545,
+          "false_alarms": 3,
+          "true": {
+            "calls": 17,
+            "hits": 8,
+            "groups": 7,
+            "precision": 0.470588,
+            "recall": 0.727273
+          },
+          "false": {
+            "calls": 5,
+            "hits": 2,
+            "groups": 3,
+            "precision": 0.4,
+            "recall": 0.181818
+          }
+        }
+      }
+    },
+    "paired_intervals": {
+      "ranking": {
+        "estimate": 0.545455,
+        "interval": [
+          0.266667,
+          0.888889
+        ],
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "estimate": 0.590909,
+        "interval": [
+          0.428571,
+          0.8
+        ],
+        "undefined_draws": 0
+      },
+      "precision_true": {
+        "estimate": 0.666667,
+        "interval": [
+          0.333333,
+          1.0
+        ],
+        "undefined_draws": 16
+      },
+      "precision_false": {
+        "estimate": 0.5625,
+        "interval": [
+          0.454545,
+          0.75
+        ],
+        "undefined_draws": 0
+      },
+      "ranking_minus_length": {
+        "estimate": 0.181818,
+        "interval": [
+          -0.166667,
+          0.555556
+        ],
+        "undefined_draws": 0
+      },
+      "accuracy_minus_length": {
+        "estimate": 0.136364,
+        "interval": [
+          -0.038462,
+          0.35
+        ],
+        "undefined_draws": 0
+      }
+    }
+  }
+}
