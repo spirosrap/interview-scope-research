@@ -108,3 +108,10 @@
 !/astra_transfer.py
 !/test_astra_transfer.py
 !/astra_transfer.json
+!/ASTRA_CHANNELS_PLAN.md
+!/ASTRA_CHANNELS.md
+!/astra_channels.py
+!/test_astra_channels.py
+!/astra_channels.json
+!/astra_channels_prompts.json
+!/astra_tones.py
