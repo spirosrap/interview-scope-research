@@ -1,0 +1,21 @@
+# V4 · Within-speaker comparison plan
+
+Recorded before measuring the new models. The two Greek cohorts have already been studied. This is exploratory reuse. No change to the desktop app or its factual claim checker is planned.
+
+## Main question
+
+On the same 16 eligible statements in the later Greek paired games, how often does the model assign a higher score to a designated false statement than to a designated truth **from the same player**? V3 scored 7 of 17 such comparisons correctly. Include all later false–true pairs per eligible player, even across rounds. Award half a point for ties within 1e-10. Show the average across pairs, the average giving each eligible player equal weight, and the range when omitting one contributing player. These pairs share answers. Report how many players with both conditions get a constant decision.
+
+Use the same first-round reservation, tracked subset and two Greek tables as the prior replication. The earlier Greek cohort is a comparison. Also score all later answers without the tracking filter, and the expanded later sample with the extra formats. These views overlap. For complete eligible three-answer rounds separately count how often the highest score finds the game's one designated false statement, splitting credit for a tie. A random choice averages one in three.
+
+## Fixed approaches
+
+1. **V3 reference.** Reproduce the four-channel stack using an unlabelled personal reference, including the original probabilities, decisions and agreement votes. Require the stored results to reproduce. This already subtracts a personal mean, but the loss treats the training answers as separate examples.
+2. **V4 paired model, primary.** For each training speaker use the difference between the two responses to the same controlled item. Include both orientations and predict which response carries the false condition. Use the 44 V3 features without explicit duration and word count. Center each answer on its own unlabelled item 1 or first-round mean. A missing centered value contributes zero. Scale each column by the training root mean square of paired differences, ignoring constant columns. Fit one L2 logistic model without intercept, inverse regularization strength 0.1, with each orientation weighted one half. Score a test answer relative to the same player's unlabelled reference mean. This is a relative score, with no individual probability interpretation. Test log duration and word count alone as a shortcut control under the same procedure.
+3. **Player-specific direction, secondary.** In a separate test, allow the key for the reserved first round only. Take the direction from its designated true mean to its designated false mean. Score each later answer by its projection in that direction relative to the midpoint, equivalent to comparing squared distances to the two personal centers. Use the same training scales, average feature contributions within each channel, and average channels equally. Omit unavailable feature contributions by setting them to zero. This approach requires a known example from each condition. It cannot operate on an ordinary interview without those examples.
+
+## Additional checks
+
+* Report forced decisions at zero for V4, choosing true for a tie, and the always-true baseline. Give counts, accuracy, precision for each label, false alarms and recall. Also report abstentions when requiring every channel contribution to agree in sign with the final decision. For V3 use its existing agreement rule. Do not convert uncalibrated margins to confidence percentages or choose a cutoff on the test set. A handful of correct calls cannot establish the 90% precision goal.
+* Use the same controlled subsets, five outer speaker-disjoint folds and seed as V3. Evaluate the 92 four-channel answers and, separately, the 1,176 voice and language answers. For controlled rankings compare only same-person, same-item pairs. Recheck the existing subset within 20% duration without refitting. For Greek transfer train only on the controlled four-channel subset. No test answer or label is used for fitting, scaling or enrollment.
+* Independently verify the counts, the direction of differences, the reserved references and group splits. Preserve the earlier reports and only publish aggregates.

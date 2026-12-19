@@ -25,3 +25,9 @@
 !/replication.py
 !/test_replication.py
 !/replication.json
+!/WITHIN_PLAN.md
+!/WITHIN.md
+!/within.py
+!/test_within.py
+!/within_results.json
+!/verify_within.py
