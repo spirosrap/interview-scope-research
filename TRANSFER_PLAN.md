@@ -25,3 +25,9 @@ Add a separate comparison using the first true story as the single reference and
 ## Additional language
 
 Before scoring, add three candidate French-language videos from three other channels. Use exactly the English trio rules and report separately. Transcribe in the spoken language with the same local engine. Keep the original language features, including the original word lists. Those lists have limited coverage in French. No replacement if a candidate has no usable rounds.
+
+## Secondary retrospective comparison for single trios
+
+Source review found that several games give each player just one trio. This addition follows that finding and precedes any model scoring. Keep the chronological tests unchanged. In a separate exploratory analysis, take the first complete, resolved trio of every eligible English or French player from the same candidate videos, including players with no subsequent round. Uniformly draw one of its two true statements as the reference, using a fresh NumPy generator per language seeded 20261219 and processing players in fixed video and appearance order. Compare V5 truth-only with V6 on the remaining two answers. This creates balanced pairs and uses labels to choose a reference. It does not simulate prospective enrollment or test the personalized V5 term.
+
+Report all complete pairs as the main retrospective view, with tracked targets as a sensitivity check. Do not redraw a reference if tracking fails. Keep each language separate. This overlaps the chronological sample at the speaker level, but never uses the first trio for chronological scoring. Do not tune on either sample.
