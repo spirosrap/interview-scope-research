@@ -2,6 +2,8 @@
 
 Can agreement between face, movement, voice and language models make a behavioral label more reliable? This repository tests that question on held-out recordings. The code reports aggregate errors and how often it declines to classify an answer. It does not rate anyone's honesty.
 
+**V3 · Follow-up on later recordings.** The unchanged four-channel formula got 54/120 controlled answers right. Always choosing true scored higher on each of four additional game samples. A stricter agreement rule missed its target. [Results and limitations](V3_FOLLOWUP.md) · [Plan](V3_FOLLOWUP_PLAN.md) · [Evaluation](v3_followup.py).
+
 **V8 · Speech comparison on 19 new players.** V8 found the designated false statement in 4/26 English rounds and 8/28 Portuguese rounds. Speech V7 got 7/26 and 9/28. V8 reduced score error relative to V5, but uniform one-third shares had lower error in both languages. V8 remains experimental. [Results and limitations](V8.md) · [Plan](V8_PLAN.md) · [Formula](v8.py).
 
 **V7 · Comparing statements by the same speaker.** On new players, V7 picked the designated false statement in 12/40 English and 10/21 Portuguese rounds. V5 scored 15/40 and 9/21. V6 scored 9/40 and 8/21. All three abstained at 90%. A position rule solved both small Greek pair tests. [Results and limitations](V7.md) · [Plan](V7_PLAN.md) · [Formula](v7.py).

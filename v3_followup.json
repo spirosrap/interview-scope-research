@@ -1,0 +1,1186 @@
+{
+  "controlled": {
+    "n": 120,
+    "groups": 20,
+    "actual_false": 60,
+    "brier": 0.295628,
+    "forced": {
+      "calls": 120,
+      "abstain": 0,
+      "coverage": 1.0,
+      "hits": 54,
+      "accuracy": 0.45,
+      "interval": [
+        0.366667,
+        0.533333
+      ],
+      "false_alarms": 28,
+      "false_alarm_rate": 0.466667,
+      "true": {
+        "calls": 70,
+        "hits": 32,
+        "groups": 19,
+        "precision": 0.457143,
+        "interval": [
+          0.381579,
+          0.527778
+        ]
+      },
+      "false": {
+        "calls": 50,
+        "hits": 22,
+        "groups": 18,
+        "precision": 0.44,
+        "interval": [
+          0.325,
+          0.535714
+        ]
+      },
+      "misses": 38
+    },
+    "agreement": {
+      "calls": 10,
+      "abstain": 110,
+      "coverage": 0.083333,
+      "hits": 6,
+      "accuracy": 0.6,
+      "interval": null,
+      "false_alarms": 1,
+      "false_alarm_rate": 0.016667,
+      "true": {
+        "calls": 6,
+        "hits": 3,
+        "groups": 3,
+        "precision": 0.5,
+        "interval": null
+      },
+      "false": {
+        "calls": 4,
+        "hits": 3,
+        "groups": 3,
+        "precision": 0.75,
+        "interval": null
+      },
+      "misses": 3
+    },
+    "agree80": {
+      "calls": 1,
+      "abstain": 119,
+      "coverage": 0.008333,
+      "hits": 1,
+      "accuracy": 1.0,
+      "interval": null,
+      "false_alarms": 0,
+      "false_alarm_rate": 0.0,
+      "true": {
+        "calls": 1,
+        "hits": 1,
+        "groups": 1,
+        "precision": 1.0,
+        "interval": null
+      },
+      "false": {
+        "calls": 0,
+        "hits": 0,
+        "groups": 0,
+        "precision": null,
+        "interval": null
+      },
+      "misses": 0
+    },
+    "agree90": {
+      "calls": 0,
+      "abstain": 120,
+      "coverage": 0.0,
+      "hits": 0,
+      "accuracy": null,
+      "interval": null,
+      "false_alarms": 0,
+      "false_alarm_rate": 0.0,
+      "true": {
+        "calls": 0,
+        "hits": 0,
+        "groups": 0,
+        "precision": null,
+        "interval": null
+      },
+      "false": {
+        "calls": 0,
+        "hits": 0,
+        "groups": 0,
+        "precision": null,
+        "interval": null
+      },
+      "misses": 0
+    },
+    "always_true_hits": 60,
+    "three_at_60": {
+      "calls": 19,
+      "abstain": 101,
+      "hits": 8,
+      "accuracy": 0.421053,
+      "coverage": 0.158333,
+      "false_alarms": 6,
+      "interval": [
+        0.222222,
+        0.636364
+      ],
+      "true": {
+        "calls": 9,
+        "hits": 4,
+        "precision": 0.444444
+      },
+      "false": {
+        "calls": 10,
+        "hits": 4,
+        "precision": 0.4
+      },
+      "misses": 5
+    }
+  },
+  "independent/en": {
+    "all": {
+      "n": 48,
+      "groups": 8,
+      "actual_false": 16,
+      "brier": 0.336313,
+      "forced": {
+        "calls": 48,
+        "abstain": 0,
+        "coverage": 1.0,
+        "hits": 28,
+        "accuracy": 0.583333,
+        "interval": null,
+        "false_alarms": 10,
+        "false_alarm_rate": 0.3125,
+        "true": {
+          "calls": 32,
+          "hits": 22,
+          "groups": 8,
+          "precision": 0.6875,
+          "interval": null
+        },
+        "false": {
+          "calls": 16,
+          "hits": 6,
+          "groups": 7,
+          "precision": 0.375,
+          "interval": null
+        },
+        "misses": 10
+      },
+      "agreement": {
+        "calls": 3,
+        "abstain": 45,
+        "coverage": 0.0625,
+        "hits": 1,
+        "accuracy": 0.333333,
+        "interval": null,
+        "false_alarms": 2,
+        "false_alarm_rate": 0.0625,
+        "true": {
+          "calls": 1,
+          "hits": 1,
+          "groups": 1,
+          "precision": 1.0,
+          "interval": null
+        },
+        "false": {
+          "calls": 2,
+          "hits": 0,
+          "groups": 2,
+          "precision": 0.0,
+          "interval": null
+        },
+        "misses": 0
+      },
+      "agree80": {
+        "calls": 2,
+        "abstain": 46,
+        "coverage": 0.041667,
+        "hits": 0,
+        "accuracy": 0.0,
+        "interval": null,
+        "false_alarms": 2,
+        "false_alarm_rate": 0.0625,
+        "true": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        },
+        "false": {
+          "calls": 2,
+          "hits": 0,
+          "groups": 2,
+          "precision": 0.0,
+          "interval": null
+        },
+        "misses": 0
+      },
+      "agree90": {
+        "calls": 2,
+        "abstain": 46,
+        "coverage": 0.041667,
+        "hits": 0,
+        "accuracy": 0.0,
+        "interval": null,
+        "false_alarms": 2,
+        "false_alarm_rate": 0.0625,
+        "true": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        },
+        "false": {
+          "calls": 2,
+          "hits": 0,
+          "groups": 2,
+          "precision": 0.0,
+          "interval": null
+        },
+        "misses": 0
+      },
+      "always_true_hits": 32,
+      "three_at_60": {
+        "calls": 15,
+        "abstain": 33,
+        "hits": 9,
+        "accuracy": 0.6,
+        "coverage": 0.3125,
+        "false_alarms": 4,
+        "interval": null,
+        "true": {
+          "calls": 10,
+          "hits": 8,
+          "precision": 0.8
+        },
+        "false": {
+          "calls": 5,
+          "hits": 1,
+          "precision": 0.2
+        },
+        "misses": 2
+      }
+    },
+    "tracked": {
+      "n": 19,
+      "groups": 6,
+      "actual_false": 8,
+      "brier": 0.364499,
+      "forced": {
+        "calls": 19,
+        "abstain": 0,
+        "coverage": 1.0,
+        "hits": 10,
+        "accuracy": 0.526316,
+        "interval": null,
+        "false_alarms": 2,
+        "false_alarm_rate": 0.181818,
+        "true": {
+          "calls": 16,
+          "hits": 9,
+          "groups": 6,
+          "precision": 0.5625,
+          "interval": null
+        },
+        "false": {
+          "calls": 3,
+          "hits": 1,
+          "groups": 3,
+          "precision": 0.333333,
+          "interval": null
+        },
+        "misses": 7
+      },
+      "agreement": {
+        "calls": 0,
+        "abstain": 19,
+        "coverage": 0.0,
+        "hits": 0,
+        "accuracy": null,
+        "interval": null,
+        "false_alarms": 0,
+        "false_alarm_rate": 0.0,
+        "true": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        },
+        "false": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        },
+        "misses": 0
+      },
+      "agree80": {
+        "calls": 0,
+        "abstain": 19,
+        "coverage": 0.0,
+        "hits": 0,
+        "accuracy": null,
+        "interval": null,
+        "false_alarms": 0,
+        "false_alarm_rate": 0.0,
+        "true": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        },
+        "false": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        },
+        "misses": 0
+      },
+      "agree90": {
+        "calls": 0,
+        "abstain": 19,
+        "coverage": 0.0,
+        "hits": 0,
+        "accuracy": null,
+        "interval": null,
+        "false_alarms": 0,
+        "false_alarm_rate": 0.0,
+        "true": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        },
+        "false": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        },
+        "misses": 0
+      },
+      "always_true_hits": 11,
+      "three_at_60": {
+        "calls": 6,
+        "abstain": 13,
+        "hits": 4,
+        "accuracy": 0.666667,
+        "coverage": 0.315789,
+        "false_alarms": 0,
+        "interval": null,
+        "true": {
+          "calls": 6,
+          "hits": 4,
+          "precision": 0.666667
+        },
+        "false": {
+          "calls": 0,
+          "hits": 0,
+          "precision": null
+        },
+        "misses": 2
+      }
+    }
+  },
+  "independent/fr": {
+    "all": {
+      "n": 27,
+      "groups": 6,
+      "actual_false": 9,
+      "brier": 0.346301,
+      "forced": {
+        "calls": 27,
+        "abstain": 0,
+        "coverage": 1.0,
+        "hits": 14,
+        "accuracy": 0.518519,
+        "interval": null,
+        "false_alarms": 8,
+        "false_alarm_rate": 0.444444,
+        "true": {
+          "calls": 15,
+          "hits": 10,
+          "groups": 5,
+          "precision": 0.666667,
+          "interval": null
+        },
+        "false": {
+          "calls": 12,
+          "hits": 4,
+          "groups": 5,
+          "precision": 0.333333,
+          "interval": null
+        },
+        "misses": 5
+      },
+      "agreement": {
+        "calls": 2,
+        "abstain": 25,
+        "coverage": 0.074074,
+        "hits": 2,
+        "accuracy": 1.0,
+        "interval": null,
+        "false_alarms": 0,
+        "false_alarm_rate": 0.0,
+        "true": {
+          "calls": 1,
+          "hits": 1,
+          "groups": 1,
+          "precision": 1.0,
+          "interval": null
+        },
+        "false": {
+          "calls": 1,
+          "hits": 1,
+          "groups": 1,
+          "precision": 1.0,
+          "interval": null
+        },
+        "misses": 0
+      },
+      "agree80": {
+        "calls": 0,
+        "abstain": 27,
+        "coverage": 0.0,
+        "hits": 0,
+        "accuracy": null,
+        "interval": null,
+        "false_alarms": 0,
+        "false_alarm_rate": 0.0,
+        "true": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        },
+        "false": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        },
+        "misses": 0
+      },
+      "agree90": {
+        "calls": 0,
+        "abstain": 27,
+        "coverage": 0.0,
+        "hits": 0,
+        "accuracy": null,
+        "interval": null,
+        "false_alarms": 0,
+        "false_alarm_rate": 0.0,
+        "true": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        },
+        "false": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        },
+        "misses": 0
+      },
+      "always_true_hits": 18,
+      "three_at_60": {
+        "calls": 9,
+        "abstain": 18,
+        "hits": 6,
+        "accuracy": 0.666667,
+        "coverage": 0.333333,
+        "false_alarms": 2,
+        "interval": null,
+        "true": {
+          "calls": 5,
+          "hits": 4,
+          "precision": 0.8
+        },
+        "false": {
+          "calls": 4,
+          "hits": 2,
+          "precision": 0.5
+        },
+        "misses": 1
+      }
+    },
+    "tracked": {
+      "n": 12,
+      "groups": 4,
+      "actual_false": 5,
+      "brier": 0.408899,
+      "forced": {
+        "calls": 12,
+        "abstain": 0,
+        "coverage": 1.0,
+        "hits": 6,
+        "accuracy": 0.5,
+        "interval": null,
+        "false_alarms": 2,
+        "false_alarm_rate": 0.285714,
+        "true": {
+          "calls": 9,
+          "hits": 5,
+          "groups": 3,
+          "precision": 0.555556,
+          "interval": null
+        },
+        "false": {
+          "calls": 3,
+          "hits": 1,
+          "groups": 2,
+          "precision": 0.333333,
+          "interval": null
+        },
+        "misses": 4
+      },
+      "agreement": {
+        "calls": 0,
+        "abstain": 12,
+        "coverage": 0.0,
+        "hits": 0,
+        "accuracy": null,
+        "interval": null,
+        "false_alarms": 0,
+        "false_alarm_rate": 0.0,
+        "true": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        },
+        "false": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        },
+        "misses": 0
+      },
+      "agree80": {
+        "calls": 0,
+        "abstain": 12,
+        "coverage": 0.0,
+        "hits": 0,
+        "accuracy": null,
+        "interval": null,
+        "false_alarms": 0,
+        "false_alarm_rate": 0.0,
+        "true": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        },
+        "false": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        },
+        "misses": 0
+      },
+      "agree90": {
+        "calls": 0,
+        "abstain": 12,
+        "coverage": 0.0,
+        "hits": 0,
+        "accuracy": null,
+        "interval": null,
+        "false_alarms": 0,
+        "false_alarm_rate": 0.0,
+        "true": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        },
+        "false": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        },
+        "misses": 0
+      },
+      "always_true_hits": 7,
+      "three_at_60": {
+        "calls": 3,
+        "abstain": 9,
+        "hits": 2,
+        "accuracy": 0.666667,
+        "coverage": 0.25,
+        "false_alarms": 0,
+        "interval": null,
+        "true": {
+          "calls": 2,
+          "hits": 1,
+          "precision": 0.5
+        },
+        "false": {
+          "calls": 1,
+          "hits": 1,
+          "precision": 1.0
+        },
+        "misses": 1
+      }
+    }
+  },
+  "v7/en": {
+    "all": {
+      "n": 120,
+      "groups": 14,
+      "actual_false": 40,
+      "brier": 0.34617,
+      "forced": {
+        "calls": 120,
+        "abstain": 0,
+        "coverage": 1.0,
+        "hits": 57,
+        "accuracy": 0.475,
+        "interval": [
+          0.401709,
+          0.552632
+        ],
+        "false_alarms": 50,
+        "false_alarm_rate": 0.625,
+        "true": {
+          "calls": 43,
+          "hits": 30,
+          "groups": 12,
+          "precision": 0.697674,
+          "interval": [
+            0.615385,
+            0.785714
+          ]
+        },
+        "false": {
+          "calls": 77,
+          "hits": 27,
+          "groups": 14,
+          "precision": 0.350649,
+          "interval": [
+            0.305556,
+            0.4
+          ]
+        },
+        "misses": 13
+      },
+      "agreement": {
+        "calls": 8,
+        "abstain": 112,
+        "coverage": 0.066667,
+        "hits": 5,
+        "accuracy": 0.625,
+        "interval": null,
+        "false_alarms": 2,
+        "false_alarm_rate": 0.025,
+        "true": {
+          "calls": 4,
+          "hits": 3,
+          "groups": 3,
+          "precision": 0.75,
+          "interval": null
+        },
+        "false": {
+          "calls": 4,
+          "hits": 2,
+          "groups": 3,
+          "precision": 0.5,
+          "interval": null
+        },
+        "misses": 1
+      },
+      "agree80": {
+        "calls": 1,
+        "abstain": 119,
+        "coverage": 0.008333,
+        "hits": 0,
+        "accuracy": 0.0,
+        "interval": null,
+        "false_alarms": 1,
+        "false_alarm_rate": 0.0125,
+        "true": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        },
+        "false": {
+          "calls": 1,
+          "hits": 0,
+          "groups": 1,
+          "precision": 0.0,
+          "interval": null
+        },
+        "misses": 0
+      },
+      "agree90": {
+        "calls": 0,
+        "abstain": 120,
+        "coverage": 0.0,
+        "hits": 0,
+        "accuracy": null,
+        "interval": null,
+        "false_alarms": 0,
+        "false_alarm_rate": 0.0,
+        "true": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        },
+        "false": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        },
+        "misses": 0
+      },
+      "always_true_hits": 80,
+      "three_at_60": {
+        "calls": 34,
+        "abstain": 86,
+        "hits": 14,
+        "accuracy": 0.411765,
+        "coverage": 0.283333,
+        "false_alarms": 16,
+        "interval": [
+          0.285714,
+          0.56254
+        ],
+        "true": {
+          "calls": 12,
+          "hits": 8,
+          "precision": 0.666667
+        },
+        "false": {
+          "calls": 22,
+          "hits": 6,
+          "precision": 0.272727
+        },
+        "misses": 4
+      }
+    },
+    "tracked": {
+      "n": 74,
+      "groups": 14,
+      "actual_false": 22,
+      "brier": 0.3493,
+      "forced": {
+        "calls": 74,
+        "abstain": 0,
+        "coverage": 1.0,
+        "hits": 38,
+        "accuracy": 0.513514,
+        "interval": [
+          0.433962,
+          0.586207
+        ],
+        "false_alarms": 34,
+        "false_alarm_rate": 0.653846,
+        "true": {
+          "calls": 20,
+          "hits": 18,
+          "groups": 8,
+          "precision": 0.9,
+          "interval": null
+        },
+        "false": {
+          "calls": 54,
+          "hits": 20,
+          "groups": 14,
+          "precision": 0.37037,
+          "interval": [
+            0.3125,
+            0.425
+          ]
+        },
+        "misses": 2
+      },
+      "agreement": {
+        "calls": 5,
+        "abstain": 69,
+        "coverage": 0.067568,
+        "hits": 3,
+        "accuracy": 0.6,
+        "interval": null,
+        "false_alarms": 2,
+        "false_alarm_rate": 0.038462,
+        "true": {
+          "calls": 1,
+          "hits": 1,
+          "groups": 1,
+          "precision": 1.0,
+          "interval": null
+        },
+        "false": {
+          "calls": 4,
+          "hits": 2,
+          "groups": 3,
+          "precision": 0.5,
+          "interval": null
+        },
+        "misses": 0
+      },
+      "agree80": {
+        "calls": 1,
+        "abstain": 73,
+        "coverage": 0.013514,
+        "hits": 0,
+        "accuracy": 0.0,
+        "interval": null,
+        "false_alarms": 1,
+        "false_alarm_rate": 0.019231,
+        "true": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        },
+        "false": {
+          "calls": 1,
+          "hits": 0,
+          "groups": 1,
+          "precision": 0.0,
+          "interval": null
+        },
+        "misses": 0
+      },
+      "agree90": {
+        "calls": 0,
+        "abstain": 74,
+        "coverage": 0.0,
+        "hits": 0,
+        "accuracy": null,
+        "interval": null,
+        "false_alarms": 0,
+        "false_alarm_rate": 0.0,
+        "true": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        },
+        "false": {
+          "calls": 0,
+          "hits": 0,
+          "groups": 0,
+          "precision": null,
+          "interval": null
+        },
+        "misses": 0
+      },
+      "always_true_hits": 52,
+      "three_at_60": {
+        "calls": 23,
+        "abstain": 51,
+        "hits": 10,
+        "accuracy": 0.434783,
+        "coverage": 0.310811,
+        "false_alarms": 12,
+        "interval": [
+          0.285714,
+          0.590909
+        ],
+        "true": {
+          "calls": 6,
+          "hits": 5,
+          "precision": 0.833333
+        },
+        "false": {
+          "calls": 17,
+          "hits": 5,
+          "precision": 0.294118
+        },
+        "misses": 1
+      }
+    }
+  },
+  "v7/pt": {
+    "all": {
+      "n": 63,
+      "groups": 7,
+      "actual_false": 21,
+      "brier": 0.301238,
+      "forced": {
+        "calls": 63,
+        "abstain": 0,
+        "coverage": 1.0,
+        "hits": 35,
+        "accuracy": 0.555556,
+        "interval": null,
+        "false_alarms": 17,
+        "false_alarm_rate": 0.404762,
+        "true": {
+          "calls": 36,
+          "hits": 25,
+          "groups": 7,
+          "precision": 0.694444,
+          "interval": null
+        },
+        "false": {
+          "calls": 27,
+          "hits": 10,
+          "groups": 5,
+          "precision": 0.37037,
+          "interval": null
+        },
+        "misses": 11
+      },
+      "agreement": {
+        "calls": 8,
+        "abstain": 55,
+        "coverage": 0.126984,
+        "hits": 3,
+        "accuracy": 0.375,
+        "interval": null,
+        "false_alarms": 4,
+        "false_alarm_rate": 0.095238,
+        "true": {
+          "calls": 4,
+          "hits": 3,
+          "groups": 3,
+          "precision": 0.75,
+          "interval": null
+        },
+        "false": {
+          "calls": 4,
+          "hits": 0,
+          "groups": 2,
+          "precision": 0.0,
+          "interval": null
+        },
+        "misses": 1
+      },
+      "agree80": {
+        "calls": 6,
+        "abstain": 57,
+        "coverage": 0.095238,
+        "hits": 2,
+        "accuracy": 0.333333,
+        "interval": null,
+        "false_alarms": 3,
+        "false_alarm_rate": 0.071429,
+        "true": {
+          "calls": 3,
+          "hits": 2,
+          "groups": 3,
+          "precision": 0.666667,
+          "interval": null
+        },
+        "false": {
+          "calls": 3,
+          "hits": 0,
+          "groups": 2,
+          "precision": 0.0,
+          "interval": null
+        },
+        "misses": 1
+      },
+      "agree90": {
+        "calls": 3,
+        "abstain": 60,
+        "coverage": 0.047619,
+        "hits": 0,
+        "accuracy": 0.0,
+        "interval": null,
+        "false_alarms": 2,
+        "false_alarm_rate": 0.047619,
+        "true": {
+          "calls": 1,
+          "hits": 0,
+          "groups": 1,
+          "precision": 0.0,
+          "interval": null
+        },
+        "false": {
+          "calls": 2,
+          "hits": 0,
+          "groups": 1,
+          "precision": 0.0,
+          "interval": null
+        },
+        "misses": 1
+      },
+      "always_true_hits": 42,
+      "three_at_60": {
+        "calls": 28,
+        "abstain": 35,
+        "hits": 17,
+        "accuracy": 0.607143,
+        "coverage": 0.444444,
+        "false_alarms": 7,
+        "interval": null,
+        "true": {
+          "calls": 18,
+          "hits": 14,
+          "precision": 0.777778
+        },
+        "false": {
+          "calls": 10,
+          "hits": 3,
+          "precision": 0.3
+        },
+        "misses": 4
+      }
+    },
+    "tracked": {
+      "n": 38,
+      "groups": 7,
+      "actual_false": 14,
+      "brier": 0.335285,
+      "forced": {
+        "calls": 38,
+        "abstain": 0,
+        "coverage": 1.0,
+        "hits": 19,
+        "accuracy": 0.5,
+        "interval": null,
+        "false_alarms": 10,
+        "false_alarm_rate": 0.416667,
+        "true": {
+          "calls": 23,
+          "hits": 14,
+          "groups": 5,
+          "precision": 0.608696,
+          "interval": null
+        },
+        "false": {
+          "calls": 15,
+          "hits": 5,
+          "groups": 4,
+          "precision": 0.333333,
+          "interval": null
+        },
+        "misses": 9
+      },
+      "agreement": {
+        "calls": 5,
+        "abstain": 33,
+        "coverage": 0.131579,
+        "hits": 2,
+        "accuracy": 0.4,
+        "interval": null,
+        "false_alarms": 2,
+        "false_alarm_rate": 0.083333,
+        "true": {
+          "calls": 3,
+          "hits": 2,
+          "groups": 2,
+          "precision": 0.666667,
+          "interval": null
+        },
+        "false": {
+          "calls": 2,
+          "hits": 0,
+          "groups": 1,
+          "precision": 0.0,
+          "interval": null
+        },
+        "misses": 1
+      },
+      "agree80": {
+        "calls": 3,
+        "abstain": 35,
+        "coverage": 0.078947,
+        "hits": 1,
+        "accuracy": 0.333333,
+        "interval": null,
+        "false_alarms": 1,
+        "false_alarm_rate": 0.041667,
+        "true": {
+          "calls": 2,
+          "hits": 1,
+          "groups": 2,
+          "precision": 0.5,
+          "interval": null
+        },
+        "false": {
+          "calls": 1,
+          "hits": 0,
+          "groups": 1,
+          "precision": 0.0,
+          "interval": null
+        },
+        "misses": 1
+      },
+      "agree90": {
+        "calls": 2,
+        "abstain": 36,
+        "coverage": 0.052632,
+        "hits": 0,
+        "accuracy": 0.0,
+        "interval": null,
+        "false_alarms": 1,
+        "false_alarm_rate": 0.041667,
+        "true": {
+          "calls": 1,
+          "hits": 0,
+          "groups": 1,
+          "precision": 0.0,
+          "interval": null
+        },
+        "false": {
+          "calls": 1,
+          "hits": 0,
+          "groups": 1,
+          "precision": 0.0,
+          "interval": null
+        },
+        "misses": 1
+      },
+      "always_true_hits": 24,
+      "three_at_60": {
+        "calls": 13,
+        "abstain": 25,
+        "hits": 8,
+        "accuracy": 0.615385,
+        "coverage": 0.342105,
+        "false_alarms": 2,
+        "interval": null,
+        "true": {
+          "calls": 9,
+          "hits": 6,
+          "precision": 0.666667
+        },
+        "false": {
+          "calls": 4,
+          "hits": 2,
+          "precision": 0.5
+        },
+        "misses": 3
+      }
+    }
+  }
+}
