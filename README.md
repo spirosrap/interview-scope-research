@@ -2,6 +2,8 @@
 
 Can agreement between face, movement, voice and language models make a behavioral label more reliable? This repository tests that question on held-out recordings. The code reports aggregate errors and how often it declines to classify an answer. It does not rate anyone's honesty.
 
+**V6 · Same speakers, two formulas.** On 120 controlled answers from 20 speakers new to the four-channel test, V6 got **70 right (58.3%)** and V5 got **62 (51.7%)**. The gain came from one question where the assigned false answer was always longer. The fitted V6 model gave facial and eye movements zero weight. Neither version made any 90% calls. [Results and limitations](V6.md) · [Plan](V6_PLAN.md) · [Formula](v6.py).
+
 **V5 · External test on Box of Lies.** The personalized model matched 7/17 annotations from eight guests. Always choosing false matched 12/17. The separate speech-only model matched 19/36 from twelve guests. Neither personalized model issued a decision at 90% in the main tests. [Results, exclusions and interpretation](DIALOGUE.md).
 
 **V5 · Personalized calibration.** Revealing the first pair’s labels left accuracy at 28/60 in the controlled test and reduced it from 8/16 to 6/16 on the Greek games. Probability error did not improve. The 90% cutoff produced no calls. [Results and warm-up checks](CALIBRATION.md) · [Evaluation plan](CALIBRATION_PLAN.md).
@@ -56,4 +58,4 @@ With the browser test dependencies described in the [study guide](STUDY.md), run
 
 ## Scope
 
-This is the public research companion to a local customization of [Interview Scope](https://github.com/jimclydegm/LieDetectorAstra6.3). It contains the V3, V4 and V5 evaluations and reports. The application and the separate factual claim checker are outside this repository. No participant recordings, transcripts, individual outputs or model weights are distributed. Do not use these experiments to judge a person or make consequential decisions.
+This is the public research companion to a local customization of [Interview Scope](https://github.com/jimclydegm/LieDetectorAstra6.3). It contains the V3 through V6 evaluations and reports. The application and the separate factual claim checker are outside this repository. No participant recordings, transcripts, individual outputs or model weights are distributed. Do not use these experiments to judge a person or make consequential decisions.

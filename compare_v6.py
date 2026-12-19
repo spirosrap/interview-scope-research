@@ -38,6 +38,27 @@ def fit(train, refs, channels):
     return predict
 
 
+def durations(rows, refs):
+    """Descriptive timing check only. No timing counts are passed to either fit."""
+    pairs = {}
+    for r in rows + [a for pair in refs.values() for a in pair]:
+        pair = pairs.setdefault((r["item"], r["group"]), {})
+        require(r["y"] not in pair, "Duplicate condition")
+        pair[r["y"]] = r["q"]["duration"]
+    counts = {}
+    for (item, _), pair in pairs.items():
+        require(set(pair) == {0, 1}, "Missing comparison")
+        stats = counts.setdefault(
+            f"item_{item}",
+            {"pairs": 0, "false_longer": 0, "false_shorter": 0, "similar": 0},
+        )
+        stats["pairs"] += 1
+        stats["false_longer"] += int(pair[1] > pair[0])
+        stats["false_shorter"] += int(pair[1] < pair[0])
+        stats["similar"] += int(max(pair.values()) <= 1.2 * min(pair.values()))
+    return dict(sorted(counts.items()))
+
+
 def new_cohort(original, previous, additional):
     combined, _ = extension.merge(original, additional)
     seen = {r["group"] for r in original + previous if "face" in r["x"]}
@@ -193,6 +214,8 @@ def run(original, previous, additional, greek, english):
     np.testing.assert_allclose(
         scores["v6"], verify_v6.independent(train, base, rows, refs), atol=1e-6, rtol=0
     )
+    audit["training_duration"] = durations(train, base)
+    audit["new_duration"] = durations(rows, refs)
     result = {
         "selection": audit,
         "new": report(rows, scores),

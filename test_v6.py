@@ -97,6 +97,12 @@ class TestV6(unittest.TestCase):
         self.assertEqual(audit["previously_measured_speakers"], 22)
         self.assertEqual(len(rows), 12)
         self.assertEqual(matched.sum(), 8)
+        timing = compare.durations(rows[::-1], ctx)
+        self.assertEqual(timing["item_3"]["false_longer"], 2)
+        self.assertEqual(timing["item_3"]["similar"], 0)
+        self.assertEqual(timing["item_2"]["similar"], 2)
+        with self.assertRaisesRegex(ValueError, "Missing comparison"):
+            compare.durations(rows[:-1], ctx)
 
     def test_paired_resampling_and_abstention(self):
         rows = self.test[:6] + self.test[6:8]
