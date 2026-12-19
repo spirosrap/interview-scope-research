@@ -1,14 +1,9 @@
-"""Synthetic controls and a separate numerical implementation of V6."""
+"""Synthetic controls for the V6 formula and paired comparisons."""
 
 import copy
 import unittest
 
 import numpy as np
-from scipy.optimize import minimize
-from scipy.special import expit
-from sklearn.kernel_ridge import KernelRidge
-from sklearn.model_selection import GroupKFold
-from sklearn.preprocessing import RobustScaler
 
 import calibrate as c
 import compare_v6 as compare
@@ -16,72 +11,7 @@ import evaluate as v
 import test_extension
 import test_within
 import v6
-
-
-def independent(train, base, test, context):
-    """Unroll every equation with alternative solvers on a complete synthetic table."""
-
-    def inputs(rows, refs, ch):
-        def raw(r):
-            return np.array([r["x"][b][f] for b in ch for f in v.FIELDS[b].split()])
-
-        values = []
-        for r in rows:
-            x = raw(r)
-            diff = x - np.mean([raw(a) for a in refs[r["group"]]], axis=0)
-            values.append(np.r_[x, diff] if ch == ("size",) else diff)
-        return np.array(values)
-
-    y, g = v.labels(train)
-    columns = v.FULL + v.SIZE
-    xs = [inputs(train, base, ch) for ch in columns]
-    query = [inputs(test, context, ch) for ch in columns]
-
-    def compute(tr, targets):
-        predictions = []
-        for x, q in zip(xs, targets, strict=True):
-            scale = RobustScaler().fit(x[tr])
-            z = np.clip(scale.transform(x[tr]) * 1.349, -3, 3)
-            t = np.clip(scale.transform(q) * 1.349, -3, 3)
-            squared = ((z[None, :, :] - z[:, None, :]) ** 2).sum(axis=2)
-            gamma = 1 / np.median(squared[squared > 0])
-            for model in [
-                KernelRidge(alpha=10 * z.shape[1], kernel="linear"),
-                KernelRidge(alpha=10, kernel="rbf", gamma=gamma),
-            ]:
-                predictions.append(model.fit(z, 2 * y[tr] - 1).predict(t))
-        return np.array(predictions).T
-
-    oof = np.empty((len(y), 10))
-    splitter = GroupKFold(n_splits=5, shuffle=True, random_state=v.SEED)
-    for tr, te in splitter.split(y, groups=g):
-        if not set(g[tr]).isdisjoint(g[te]):
-            raise AssertionError("Overlapping folds")
-        oof[te] = compute(tr, [x[te] for x in xs])
-    test_margins = compute(np.arange(len(y)), query)
-
-    def transform(x):
-        return np.clip(
-            (x - oof.mean(axis=0)) / np.maximum(0.05, oof.std(axis=0)), -3, 3
-        )
-
-    z = transform(oof)
-
-    def objective(b):
-        return np.logaddexp(0, (1 - 2 * y) * (b[0] + z @ b[1:])).sum() + 5 * np.sum(
-            b[1:] ** 2
-        )
-
-    result = minimize(
-        objective,
-        np.zeros(11),
-        method="SLSQP",
-        bounds=[(None, None)] + [(0, None)] * 10,
-        options={"ftol": 1e-12},
-    )
-    if not result.success:
-        raise AssertionError(result.message)
-    return expit(result.x[0] + transform(test_margins) @ result.x[1:])
+from verify_v6 import independent
 
 
 class TestV6(unittest.TestCase):
@@ -99,6 +29,19 @@ class TestV6(unittest.TestCase):
         )
         for model in self.model.combiners.values():
             self.assertTrue((model.weights >= 0).all())
+
+    def test_independent_math_with_sparse_and_missing_features(self):
+        for i, r in enumerate(self.train + self.test):
+            r["x"]["voice"]["pitch"] = None if i % 3 else i
+            r["x"]["language"]["rate"] = float(i % 17 == 0)
+            for field in r["x"]["eyes"]:
+                r["x"]["eyes"][field] = None
+            for block in ("posture", "head"):
+                for field in r["x"][block]:
+                    r["x"][block][field] = None
+        direct = independent(self.train, self.base, self.test, self.ctx)
+        scores = v6.Formula(self.train, self.base).predict(self.test, self.ctx)
+        np.testing.assert_allclose(scores["v6"], direct, atol=1e-6)
 
     def test_no_answer_key_or_order(self):
         def blind(r):

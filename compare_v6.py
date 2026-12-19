@@ -12,6 +12,7 @@ import dialogue
 import evaluate as v
 import extension
 import v6
+import verify_v6
 import within as w
 from within import require
 
@@ -189,6 +190,9 @@ def run(original, previous, additional, greek, english):
     predict = fit(train, base, v.FULL)
     rows, refs, matched, audit = new_cohort(original, previous, additional)
     scores = predict(rows, refs)
+    np.testing.assert_allclose(
+        scores["v6"], verify_v6.independent(train, base, rows, refs), atol=1e-6, rtol=0
+    )
     result = {
         "selection": audit,
         "new": report(rows, scores),
