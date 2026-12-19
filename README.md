@@ -4,6 +4,8 @@
 
 Can agreement between face, movement, voice and language models make a behavioral label more reliable? This repository tests that question on held-out recordings. The code reports aggregate errors and how often it declines to classify an answer. It does not rate anyone's honesty.
 
+**Astra V3 · Did personal delivery measurements help?** The adjustment changed weights without changing any High decision. Both methods got seven of nine decisions right on ten newly tested English speakers. The new Greek sample was too small to publish. [Results](ASTRA_V3.md) · [Plan](ASTRA_V3_PLAN.md) · [Scorer](astra_v3.py).
+
 **Astra V2 · Two readings and a final review.** On 12 new game speakers the previous combined method at High got seven of ten decisions right. V2 got one of two right and tied on ten pairs, including both new Greek pairs. It also fell short on the returning sample. [Results](ASTRA_V2.md) · [Plan](ASTRA_V2_PLAN.md) · [Scorer](astra_v2.py).
 
 **Astra · Can stronger preferences reach 90% accuracy?** All four levels agreed in both orders on 20 of 36 public game pairs. They got 12 right and eight wrong. No rule reached 90% accuracy on more than two decisions. [Results](ASTRA_CONFIDENCE.md) · [Plan](ASTRA_CONFIDENCE_PLAN.md) · [Scorer](astra_confidence.py).
