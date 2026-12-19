@@ -2,6 +2,8 @@
 
 Can agreement between face, movement, voice and language models make a behavioral label more reliable? This repository tests that question on held-out recordings. The code reports aggregate errors and how often it declines to classify an answer. It does not rate anyone's honesty.
 
+**V8 · Speech comparison on 19 new players.** V8 found the designated false statement in 4/26 English rounds and 8/28 Portuguese rounds. Speech V7 got 7/26 and 9/28. V8 reduced score error relative to V5, but uniform one-third shares had lower error in both languages. V8 remains experimental. [Results and limitations](V8.md) · [Plan](V8_PLAN.md) · [Formula](v8.py).
+
 **V7 · Comparing statements by the same speaker.** On new players, V7 picked the designated false statement in 12/40 English and 10/21 Portuguese rounds. V5 scored 15/40 and 9/21. V6 scored 9/40 and 8/21. All three abstained at 90%. A position rule solved both small Greek pair tests. [Results and limitations](V7.md) · [Plan](V7_PLAN.md) · [Formula](v7.py).
 
 **V6 · New speakers in three languages.** On tracked later answers V6 got 12/19 in English and 6/12 in French. V5 got 8/19 and 6/12. On all later statements V6 matched always choosing true in both languages. The two Greek players had no false reference, so only a separate true-reference check was possible. [Results and errors by label](TRANSFER.md) · [Plan](TRANSFER_PLAN.md).
@@ -62,4 +64,4 @@ With the browser test dependencies described in the [study guide](STUDY.md), run
 
 ## Scope
 
-This is the public research companion to a local customization of [Interview Scope](https://github.com/jimclydegm/LieDetectorAstra6.3). It contains the V3 through V6 evaluations and reports. The application and the separate factual claim checker are outside this repository. No participant recordings, transcripts, individual outputs or model weights are distributed. Do not use these experiments to judge a person or make consequential decisions.
+This is the public research companion to a local customization of [Interview Scope](https://github.com/jimclydegm/LieDetectorAstra6.3). It contains the V3 through V8 evaluations and reports. The application and the separate factual claim checker are outside this repository. No participant recordings, transcripts, individual outputs or model weights are distributed. Do not use these experiments to judge a person or make consequential decisions.

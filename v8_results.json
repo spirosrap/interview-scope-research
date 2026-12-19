@@ -1,0 +1,750 @@
+{
+  "development": {
+    "rounds": 106,
+    "players": 43,
+    "productions": 19,
+    "selected_index": 0,
+    "candidate_losses": [
+      1.088943,
+      1.097175,
+      1.11889,
+      1.120643,
+      1.216125,
+      1.213649
+    ],
+    "nested": {
+      "v5": {
+        "hits": 46.0,
+        "pair_hits": 128.0,
+        "share_mse": 0.218067,
+        "production_log_loss": 1.07936
+      },
+      "v6": {
+        "hits": 36.0,
+        "pair_hits": 106.0,
+        "share_mse": 0.232032,
+        "production_log_loss": 1.137858
+      },
+      "v7": {
+        "hits": 38.0,
+        "pair_hits": 107.0,
+        "share_mse": 0.236875,
+        "production_log_loss": 1.169172
+      },
+      "v7_size": {
+        "hits": 33.0,
+        "pair_hits": 105.0,
+        "share_mse": 0.227974,
+        "production_log_loss": 1.113493
+      },
+      "v8": {
+        "hits": 42.0,
+        "pair_hits": 113.0,
+        "share_mse": 0.220699,
+        "production_log_loss": 1.088943
+      }
+    }
+  },
+  "en": {
+    "players": 9,
+    "videos": 5,
+    "rounds": 26,
+    "choices": 3,
+    "comparisons": 52,
+    "random_accuracy": 0.333333,
+    "position_hits": [
+      6,
+      9,
+      11
+    ],
+    "longest_hits": 6.833333,
+    "longest_pair_hits": 23.5,
+    "models": {
+      "v5": {
+        "accuracy": 0.153846,
+        "player_mean": 0.148148,
+        "pair_hits": 17.0,
+        "pair_accuracy": 0.326923,
+        "share_mse": 0.255395,
+        "forced": {
+          "rounds_called": 26,
+          "rounds_abstained": 0,
+          "coverage": 1.0,
+          "false_picks_correct": 4.0,
+          "false_alarms": 22.0,
+          "missed_false": 22.0,
+          "true_kept": 30.0
+        },
+        "at_90": {
+          "rounds_called": 0,
+          "rounds_abstained": 26,
+          "coverage": 0.0,
+          "false_picks_correct": 0.0,
+          "false_alarms": 0.0,
+          "missed_false": 0.0,
+          "true_kept": 0.0
+        },
+        "log_loss": 1.244433
+      },
+      "v6": {
+        "accuracy": 0.230769,
+        "player_mean": 0.222222,
+        "pair_hits": 20.0,
+        "pair_accuracy": 0.384615,
+        "share_mse": 0.252827,
+        "forced": {
+          "rounds_called": 26,
+          "rounds_abstained": 0,
+          "coverage": 1.0,
+          "false_picks_correct": 6.0,
+          "false_alarms": 20.0,
+          "missed_false": 20.0,
+          "true_kept": 32.0
+        },
+        "at_90": {
+          "rounds_called": 0,
+          "rounds_abstained": 26,
+          "coverage": 0.0,
+          "false_picks_correct": 0.0,
+          "false_alarms": 0.0,
+          "missed_false": 0.0,
+          "true_kept": 0.0
+        },
+        "log_loss": 1.250869
+      },
+      "v7_size": {
+        "accuracy": 0.307692,
+        "player_mean": 0.296296,
+        "pair_hits": 25.0,
+        "pair_accuracy": 0.480769,
+        "share_mse": 0.228115,
+        "forced": {
+          "rounds_called": 26,
+          "rounds_abstained": 0,
+          "coverage": 1.0,
+          "false_picks_correct": 8.0,
+          "false_alarms": 18.0,
+          "missed_false": 18.0,
+          "true_kept": 34.0
+        },
+        "at_90": {
+          "rounds_called": 0,
+          "rounds_abstained": 26,
+          "coverage": 0.0,
+          "false_picks_correct": 0.0,
+          "false_alarms": 0.0,
+          "missed_false": 0.0,
+          "true_kept": 0.0
+        },
+        "log_loss": 1.125134
+      },
+      "v8": {
+        "accuracy": 0.153846,
+        "player_mean": 0.166667,
+        "pair_hits": 19.0,
+        "pair_accuracy": 0.365385,
+        "share_mse": 0.240254,
+        "forced": {
+          "rounds_called": 26,
+          "rounds_abstained": 0,
+          "coverage": 1.0,
+          "false_picks_correct": 4.0,
+          "false_alarms": 22.0,
+          "missed_false": 22.0,
+          "true_kept": 30.0
+        },
+        "at_90": {
+          "rounds_called": 0,
+          "rounds_abstained": 26,
+          "coverage": 0.0,
+          "false_picks_correct": 0.0,
+          "false_alarms": 0.0,
+          "missed_false": 0.0,
+          "true_kept": 0.0
+        },
+        "log_loss": 1.176266
+      },
+      "v7": {
+        "accuracy": 0.269231,
+        "player_mean": 0.259259,
+        "pair_hits": 21.0,
+        "pair_accuracy": 0.403846,
+        "share_mse": 0.2586,
+        "forced": {
+          "rounds_called": 26,
+          "rounds_abstained": 0,
+          "coverage": 1.0,
+          "false_picks_correct": 7.0,
+          "false_alarms": 19.0,
+          "missed_false": 19.0,
+          "true_kept": 33.0
+        },
+        "at_90": {
+          "rounds_called": 0,
+          "rounds_abstained": 26,
+          "coverage": 0.0,
+          "false_picks_correct": 0.0,
+          "false_alarms": 0.0,
+          "missed_false": 0.0,
+          "true_kept": 0.0
+        },
+        "log_loss": 1.286899
+      },
+      "prior": {
+        "accuracy": 0.153846,
+        "player_mean": 0.148148,
+        "pair_hits": 17.0,
+        "pair_accuracy": 0.326923,
+        "share_mse": 0.24018,
+        "forced": {
+          "rounds_called": 26,
+          "rounds_abstained": 0,
+          "coverage": 1.0,
+          "false_picks_correct": 4.0,
+          "false_alarms": 22.0,
+          "missed_false": 22.0,
+          "true_kept": 30.0
+        },
+        "at_90": {
+          "rounds_called": 0,
+          "rounds_abstained": 26,
+          "coverage": 0.0,
+          "false_picks_correct": 0.0,
+          "false_alarms": 0.0,
+          "missed_false": 0.0,
+          "true_kept": 0.0
+        },
+        "log_loss": 1.176217
+      }
+    },
+    "v8_minus": {
+      "v5": {
+        "accuracy": {
+          "difference": 0.0,
+          "interval": [
+            -0.148148,
+            0.16
+          ],
+          "omit_video_range": [
+            -0.05,
+            0.05
+          ]
+        },
+        "pair_accuracy": {
+          "difference": 0.038462,
+          "interval": [
+            -0.055556,
+            0.16
+          ],
+          "omit_video_range": [
+            0.0,
+            0.075
+          ]
+        },
+        "share_mse": {
+          "difference": -0.015141,
+          "interval": [
+            -0.026998,
+            -0.004915
+          ],
+          "omit_video_range": [
+            -0.018524,
+            -0.007766
+          ]
+        }
+      },
+      "v6": {
+        "accuracy": {
+          "difference": -0.076923,
+          "interval": [
+            -0.230769,
+            0.12
+          ],
+          "omit_video_range": [
+            -0.15,
+            -0.043478
+          ]
+        },
+        "pair_accuracy": {
+          "difference": -0.019231,
+          "interval": [
+            -0.115385,
+            0.076923
+          ],
+          "omit_video_range": [
+            -0.075,
+            0.0
+          ]
+        },
+        "share_mse": {
+          "difference": -0.012572,
+          "interval": [
+            -0.030528,
+            0.008007
+          ],
+          "omit_video_range": [
+            -0.020897,
+            -0.007387
+          ]
+        }
+      },
+      "v7_size": {
+        "accuracy": {
+          "difference": -0.153846,
+          "interval": [
+            -0.384615,
+            0.08
+          ],
+          "omit_video_range": [
+            -0.25,
+            -0.05
+          ]
+        },
+        "pair_accuracy": {
+          "difference": -0.115385,
+          "interval": [
+            -0.22,
+            0.0
+          ],
+          "omit_video_range": [
+            -0.15,
+            -0.075
+          ]
+        },
+        "share_mse": {
+          "difference": 0.01214,
+          "interval": [
+            -0.002587,
+            0.028113
+          ],
+          "omit_video_range": [
+            0.001055,
+            0.018991
+          ]
+        }
+      },
+      "v7": {
+        "accuracy": {
+          "difference": -0.115385,
+          "interval": [
+            -0.269231,
+            0.08
+          ],
+          "omit_video_range": [
+            -0.2,
+            -0.05
+          ]
+        },
+        "pair_accuracy": {
+          "difference": -0.038462,
+          "interval": [
+            -0.12963,
+            0.065217
+          ],
+          "omit_video_range": [
+            -0.1,
+            0.0
+          ]
+        },
+        "share_mse": {
+          "difference": -0.018346,
+          "interval": [
+            -0.039984,
+            0.006323
+          ],
+          "omit_video_range": [
+            -0.027786,
+            -0.01083
+          ]
+        }
+      },
+      "prior": {
+        "accuracy": {
+          "difference": 0.0,
+          "interval": [
+            -0.148148,
+            0.16
+          ],
+          "omit_video_range": [
+            -0.05,
+            0.05
+          ]
+        },
+        "pair_accuracy": {
+          "difference": 0.038462,
+          "interval": [
+            -0.055556,
+            0.16
+          ],
+          "omit_video_range": [
+            0.0,
+            0.075
+          ]
+        },
+        "share_mse": {
+          "difference": 7.5e-05,
+          "interval": [
+            -0.007226,
+            0.006168
+          ],
+          "omit_video_range": [
+            -0.001881,
+            0.003001
+          ]
+        }
+      }
+    },
+    "clips": 105
+  },
+  "pt": {
+    "players": 10,
+    "videos": 5,
+    "rounds": 28,
+    "choices": 3,
+    "comparisons": 56,
+    "random_accuracy": 0.333333,
+    "position_hits": [
+      10,
+      11,
+      7
+    ],
+    "longest_hits": 11.0,
+    "longest_pair_hits": 30.0,
+    "models": {
+      "v5": {
+        "accuracy": 0.178571,
+        "player_mean": 0.166667,
+        "pair_hits": 24.0,
+        "pair_accuracy": 0.428571,
+        "share_mse": 0.255213,
+        "forced": {
+          "rounds_called": 28,
+          "rounds_abstained": 0,
+          "coverage": 1.0,
+          "false_picks_correct": 5.0,
+          "false_alarms": 23.0,
+          "missed_false": 23.0,
+          "true_kept": 33.0
+        },
+        "at_90": {
+          "rounds_called": 0,
+          "rounds_abstained": 28,
+          "coverage": 0.0,
+          "false_picks_correct": 0.0,
+          "false_alarms": 0.0,
+          "missed_false": 0.0,
+          "true_kept": 0.0
+        },
+        "log_loss": 1.245656
+      },
+      "v6": {
+        "accuracy": 0.357143,
+        "player_mean": 0.35,
+        "pair_hits": 29.0,
+        "pair_accuracy": 0.517857,
+        "share_mse": 0.236038,
+        "forced": {
+          "rounds_called": 28,
+          "rounds_abstained": 0,
+          "coverage": 1.0,
+          "false_picks_correct": 10.0,
+          "false_alarms": 18.0,
+          "missed_false": 18.0,
+          "true_kept": 38.0
+        },
+        "at_90": {
+          "rounds_called": 0,
+          "rounds_abstained": 28,
+          "coverage": 0.0,
+          "false_picks_correct": 0.0,
+          "false_alarms": 0.0,
+          "missed_false": 0.0,
+          "true_kept": 0.0
+        },
+        "log_loss": 1.169256
+      },
+      "v7_size": {
+        "accuracy": 0.392857,
+        "player_mean": 0.4,
+        "pair_hits": 30.0,
+        "pair_accuracy": 0.535714,
+        "share_mse": 0.225123,
+        "forced": {
+          "rounds_called": 28,
+          "rounds_abstained": 0,
+          "coverage": 1.0,
+          "false_picks_correct": 11.0,
+          "false_alarms": 17.0,
+          "missed_false": 17.0,
+          "true_kept": 39.0
+        },
+        "at_90": {
+          "rounds_called": 0,
+          "rounds_abstained": 28,
+          "coverage": 0.0,
+          "false_picks_correct": 0.0,
+          "false_alarms": 0.0,
+          "missed_false": 0.0,
+          "true_kept": 0.0
+        },
+        "log_loss": 1.113788
+      },
+      "v8": {
+        "accuracy": 0.285714,
+        "player_mean": 0.283333,
+        "pair_hits": 24.0,
+        "pair_accuracy": 0.428571,
+        "share_mse": 0.238134,
+        "forced": {
+          "rounds_called": 28,
+          "rounds_abstained": 0,
+          "coverage": 1.0,
+          "false_picks_correct": 8.0,
+          "false_alarms": 20.0,
+          "missed_false": 20.0,
+          "true_kept": 36.0
+        },
+        "at_90": {
+          "rounds_called": 0,
+          "rounds_abstained": 28,
+          "coverage": 0.0,
+          "false_picks_correct": 0.0,
+          "false_alarms": 0.0,
+          "missed_false": 0.0,
+          "true_kept": 0.0
+        },
+        "log_loss": 1.172089
+      },
+      "v7": {
+        "accuracy": 0.321429,
+        "player_mean": 0.316667,
+        "pair_hits": 28.0,
+        "pair_accuracy": 0.5,
+        "share_mse": 0.243551,
+        "forced": {
+          "rounds_called": 28,
+          "rounds_abstained": 0,
+          "coverage": 1.0,
+          "false_picks_correct": 9.0,
+          "false_alarms": 19.0,
+          "missed_false": 19.0,
+          "true_kept": 37.0
+        },
+        "at_90": {
+          "rounds_called": 0,
+          "rounds_abstained": 28,
+          "coverage": 0.0,
+          "false_picks_correct": 0.0,
+          "false_alarms": 0.0,
+          "missed_false": 0.0,
+          "true_kept": 0.0
+        },
+        "log_loss": 1.210619
+      },
+      "prior": {
+        "accuracy": 0.178571,
+        "player_mean": 0.166667,
+        "pair_hits": 24.0,
+        "pair_accuracy": 0.428571,
+        "share_mse": 0.2395,
+        "forced": {
+          "rounds_called": 28,
+          "rounds_abstained": 0,
+          "coverage": 1.0,
+          "false_picks_correct": 5.0,
+          "false_alarms": 23.0,
+          "missed_false": 23.0,
+          "true_kept": 33.0
+        },
+        "at_90": {
+          "rounds_called": 0,
+          "rounds_abstained": 28,
+          "coverage": 0.0,
+          "false_picks_correct": 0.0,
+          "false_alarms": 0.0,
+          "missed_false": 0.0,
+          "true_kept": 0.0
+        },
+        "log_loss": 1.174545
+      }
+    },
+    "v8_minus": {
+      "v5": {
+        "accuracy": {
+          "difference": 0.107143,
+          "interval": [
+            0.0,
+            0.269231
+          ],
+          "omit_video_range": [
+            0.045455,
+            0.136364
+          ]
+        },
+        "pair_accuracy": {
+          "difference": 0.0,
+          "interval": [
+            -0.086207,
+            0.107143
+          ],
+          "omit_video_range": [
+            -0.022727,
+            0.022727
+          ]
+        },
+        "share_mse": {
+          "difference": -0.017078,
+          "interval": [
+            -0.02875,
+            -0.00453
+          ],
+          "omit_video_range": [
+            -0.020898,
+            -0.013933
+          ]
+        }
+      },
+      "v6": {
+        "accuracy": {
+          "difference": -0.071429,
+          "interval": [
+            -0.233333,
+            0.107143
+          ],
+          "omit_video_range": [
+            -0.130435,
+            0.0
+          ]
+        },
+        "pair_accuracy": {
+          "difference": -0.089286,
+          "interval": [
+            -0.259259,
+            0.086207
+          ],
+          "omit_video_range": [
+            -0.113636,
+            -0.043478
+          ]
+        },
+        "share_mse": {
+          "difference": 0.002096,
+          "interval": [
+            -0.021717,
+            0.02613
+          ],
+          "omit_video_range": [
+            -0.005543,
+            0.011567
+          ]
+        }
+      },
+      "v7_size": {
+        "accuracy": {
+          "difference": -0.107143,
+          "interval": [
+            -0.344828,
+            0.142857
+          ],
+          "omit_video_range": [
+            -0.181818,
+            -0.043478
+          ]
+        },
+        "pair_accuracy": {
+          "difference": -0.107143,
+          "interval": [
+            -0.326923,
+            0.134615
+          ],
+          "omit_video_range": [
+            -0.181818,
+            -0.045455
+          ]
+        },
+        "share_mse": {
+          "difference": 0.013011,
+          "interval": [
+            -0.010406,
+            0.034955
+          ],
+          "omit_video_range": [
+            0.007661,
+            0.020438
+          ]
+        }
+      },
+      "v7": {
+        "accuracy": {
+          "difference": -0.035714,
+          "interval": [
+            -0.185185,
+            0.115385
+          ],
+          "omit_video_range": [
+            -0.086957,
+            0.043478
+          ]
+        },
+        "pair_accuracy": {
+          "difference": -0.071429,
+          "interval": [
+            -0.25,
+            0.12963
+          ],
+          "omit_video_range": [
+            -0.108696,
+            -0.021739
+          ]
+        },
+        "share_mse": {
+          "difference": -0.005417,
+          "interval": [
+            -0.034,
+            0.021998
+          ],
+          "omit_video_range": [
+            -0.015174,
+            0.00696
+          ]
+        }
+      },
+      "prior": {
+        "accuracy": {
+          "difference": 0.107143,
+          "interval": [
+            0.0,
+            0.269231
+          ],
+          "omit_video_range": [
+            0.045455,
+            0.136364
+          ]
+        },
+        "pair_accuracy": {
+          "difference": 0.0,
+          "interval": [
+            -0.086207,
+            0.107143
+          ],
+          "omit_video_range": [
+            -0.022727,
+            0.022727
+          ]
+        },
+        "share_mse": {
+          "difference": -0.001366,
+          "interval": [
+            -0.009255,
+            0.005775
+          ],
+          "omit_video_range": [
+            -0.0038,
+            0.001384
+          ]
+        }
+      }
+    },
+    "clips": 114
+  }
+}
