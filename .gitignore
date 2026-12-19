@@ -130,3 +130,8 @@
 !/astra_confidence.py
 !/test_astra_confidence.py
 !/astra_confidence.json
+!/ASTRA_V2_PLAN.md
+!/ASTRA_V2.md
+!/astra_v2.py
+!/test_astra_v2.py
+!/astra_v2.json
