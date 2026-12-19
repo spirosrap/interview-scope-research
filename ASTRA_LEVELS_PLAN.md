@@ -1,0 +1,15 @@
+# Four reasoning levels on the same combined videos
+
+Fixed before collecting High or XHigh responses. This extends the [Medium and Max study](ASTRA_COMBINED_MAX.md). All players and productions are returning examples. This compares settings on a pilot. Game labels and public-record contradictions cannot establish intent.
+
+## Protocol
+
+- Reuse the original 86 Medium and 86 Max responses and their frozen exclusions. Run High and XHigh once each for both orders of every pair, 172 new requests. Interleave settings and alternate the first setting. All four use GPT-6.3 Astra, the same combined prompt, structured response, video bytes, speaker cue, audio, timestamps, reference labels and hosted video reader. Check the actual effort and prompt and file hashes. No answer key, web tools, feedback or access to the other runs.
+- The 37 game participants have an earlier true and false reference and two targets. The six archive speakers have two targets only. Reverse the target order while keeping the references fixed. Keep the first response. Retry only an unfulfilled request. Give High and XHigh the same 16,384 output token ceiling as Max. Medium previously used 4,096. Count outputs above that ceiling and compare usage, elapsed time, frame reads and acknowledged deletions. Overlapping requests and different run times can affect latency.
+- Use the same [scoring rules](ASTRA_CHANNELS_PLAN.md) and review transcriptions without choices or weights. Incomplete responses, invalid weights and missing media are technical failures. Mark material mishearings or ambiguous targets separately. Show sensitivity including the questionable quotes. Exclude a singleton language from all public performance totals, including the pooled sample, and include every request in usage. Keep all recordings and individual responses private.
+
+## Ranking
+
+Rank the four settings by accuracy on stable decisions among all game attempts, the metric from the previous comparison. A decision requires the same option above 50% in both orders. Report ties for equal accuracy and treat zero decisions as undefined. Give the denominator, correct and wrong decisions, coverage, ties, reversals and unusable pairs. A stable error creates both a false alarm and a miss. Report forced picks separately, including guesses. Each speaker counts once.
+
+Compare all four on the common usable game pairs and separately on the subset where all four decided. Check mean squared error of the weights on the designated target against 1, averaged across orders. Equal weights score 0.25. Show results by language and keep the archive separate. Compare High and XHigh against both previous settings on pairwise shared cases. For a general improvement over either comparator, retain the earlier rule in English, Portuguese and French separately. Require more stable successes, no more stable errors, no higher weight error and a positive net gain after dropping each production. No app setting changes based on the winner of this reused pilot.

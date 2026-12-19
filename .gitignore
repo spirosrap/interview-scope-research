@@ -120,3 +120,8 @@
 !/astra_combined_max.py
 !/test_astra_combined_max.py
 !/astra_combined_max.json
+!/ASTRA_LEVELS_PLAN.md
+!/ASTRA_LEVELS.md
+!/astra_levels.py
+!/test_astra_levels.py
+!/astra_levels.json
