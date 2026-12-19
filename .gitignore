@@ -115,3 +115,8 @@
 !/astra_channels.json
 !/astra_channels_prompts.json
 !/astra_tones.py
+!/ASTRA_COMBINED_MAX_PLAN.md
+!/ASTRA_COMBINED_MAX.md
+!/astra_combined_max.py
+!/test_astra_combined_max.py
+!/astra_combined_max.json
