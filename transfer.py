@@ -148,6 +148,10 @@ def summary(rows, scores, mask):
     if len({r["group"] for r in chosen}) < 2:
         return None
     out = paired.report(rows, scores, mask, greek=True)
+    # With just two players the interval endpoints could expose their individual losses.
+    if out["speakers"] == 2:
+        for effect in out["v6_minus"].values():
+            effect["brier"]["interval"] = None
     y, g = v.labels(chosen)
     videos = np.array([r["production"] for r in chosen])
     out["productions"] = len(set(videos))

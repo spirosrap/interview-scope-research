@@ -1,0 +1,6191 @@
+{
+  "el": {
+    "players": 2,
+    "clips": 5,
+    "videos": 2,
+    "cards_later": null,
+    "cards_random": null,
+    "picture": {
+      "tracked": {
+        "speakers": 2,
+        "answers": 2,
+        "always_true_hits": 2,
+        "always_false_hits": 0,
+        "models": {
+          "v5_truth": {
+            "brier": 0.296458,
+            "forced": {
+              "calls": 2,
+              "hits": 1,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.5,
+              "false_alarms": 1,
+              "true": {
+                "calls": 1,
+                "hits": 1,
+                "groups": 1,
+                "precision": 1.0,
+                "recall": 0.5
+              },
+              "false": {
+                "calls": 1,
+                "hits": 0,
+                "groups": 1,
+                "precision": 0.0,
+                "recall": null
+              },
+              "missed_false": 0
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 2,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": null
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 0,
+              "wins": 0,
+              "ties": 0,
+              "credit": 0.0,
+              "accuracy": null,
+              "comparable_speakers": 0,
+              "constant_decisions": 0,
+              "speaker_mean": null,
+              "omit_one_range": null,
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.5
+          },
+          "v5_size": {
+            "brier": 0.294486,
+            "forced": {
+              "calls": 2,
+              "hits": 0,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.0,
+              "false_alarms": 2,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 2,
+                "hits": 0,
+                "groups": 2,
+                "precision": 0.0,
+                "recall": null
+              },
+              "missed_false": 0
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 2,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": null
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 0,
+              "wins": 0,
+              "ties": 0,
+              "credit": 0.0,
+              "accuracy": null,
+              "comparable_speakers": 0,
+              "constant_decisions": 0,
+              "speaker_mean": null,
+              "omit_one_range": null,
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.0
+          },
+          "v6": {
+            "brier": 0.356293,
+            "forced": {
+              "calls": 2,
+              "hits": 0,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.0,
+              "false_alarms": 2,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 2,
+                "hits": 0,
+                "groups": 2,
+                "precision": 0.0,
+                "recall": null
+              },
+              "missed_false": 0
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 2,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": null
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 0,
+              "wins": 0,
+              "ties": 0,
+              "credit": 0.0,
+              "accuracy": null,
+              "comparable_speakers": 0,
+              "constant_decisions": 0,
+              "speaker_mean": null,
+              "omit_one_range": null,
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.0
+          },
+          "v6_no_size": {
+            "brier": 0.305943,
+            "forced": {
+              "calls": 2,
+              "hits": 1,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.5,
+              "false_alarms": 1,
+              "true": {
+                "calls": 1,
+                "hits": 1,
+                "groups": 1,
+                "precision": 1.0,
+                "recall": 0.5
+              },
+              "false": {
+                "calls": 1,
+                "hits": 0,
+                "groups": 1,
+                "precision": 0.0,
+                "recall": null
+              },
+              "missed_false": 0
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 2,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": null
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 0,
+              "wins": 0,
+              "ties": 0,
+              "credit": 0.0,
+              "accuracy": null,
+              "comparable_speakers": 0,
+              "constant_decisions": 0,
+              "speaker_mean": null,
+              "omit_one_range": null,
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.5
+          },
+          "v6_size": {
+            "brier": 0.329638,
+            "forced": {
+              "calls": 2,
+              "hits": 0,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.0,
+              "false_alarms": 2,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 2,
+                "hits": 0,
+                "groups": 2,
+                "precision": 0.0,
+                "recall": null
+              },
+              "missed_false": 0
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 2,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": null
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 0,
+              "wins": 0,
+              "ties": 0,
+              "credit": 0.0,
+              "accuracy": null,
+              "comparable_speakers": 0,
+              "constant_decisions": 0,
+              "speaker_mean": null,
+              "omit_one_range": null,
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.0
+          }
+        },
+        "v6_minus": {
+          "v5_truth": {
+            "corrected": 0,
+            "regressed": 1,
+            "accuracy": {
+              "difference": -0.5,
+              "interval": [
+                -1.0,
+                0.0
+              ]
+            },
+            "brier": {
+              "difference": 0.059835,
+              "interval": null
+            }
+          },
+          "v5_size": {
+            "corrected": 0,
+            "regressed": 0,
+            "accuracy": {
+              "difference": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "brier": {
+              "difference": 0.061807,
+              "interval": null
+            }
+          },
+          "v6_no_size": {
+            "corrected": 0,
+            "regressed": 1,
+            "accuracy": {
+              "difference": -0.5,
+              "interval": [
+                -1.0,
+                0.0
+              ]
+            },
+            "brier": {
+              "difference": 0.05035,
+              "interval": null
+            }
+          },
+          "v6_size": {
+            "corrected": 0,
+            "regressed": 0,
+            "accuracy": {
+              "difference": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "brier": {
+              "difference": 0.026655,
+              "interval": null
+            }
+          }
+        },
+        "productions": 2,
+        "omit_video_accuracy_difference_range": null
+      },
+      "full": {
+        "speakers": 2,
+        "answers": 2,
+        "always_true_hits": 2,
+        "always_false_hits": 0,
+        "models": {
+          "v5_truth": {
+            "brier": 0.296458,
+            "forced": {
+              "calls": 2,
+              "hits": 1,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.5,
+              "false_alarms": 1,
+              "true": {
+                "calls": 1,
+                "hits": 1,
+                "groups": 1,
+                "precision": 1.0,
+                "recall": 0.5
+              },
+              "false": {
+                "calls": 1,
+                "hits": 0,
+                "groups": 1,
+                "precision": 0.0,
+                "recall": null
+              },
+              "missed_false": 0
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 2,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": null
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 0,
+              "wins": 0,
+              "ties": 0,
+              "credit": 0.0,
+              "accuracy": null,
+              "comparable_speakers": 0,
+              "constant_decisions": 0,
+              "speaker_mean": null,
+              "omit_one_range": null,
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.5
+          },
+          "v5_size": {
+            "brier": 0.294486,
+            "forced": {
+              "calls": 2,
+              "hits": 0,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.0,
+              "false_alarms": 2,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 2,
+                "hits": 0,
+                "groups": 2,
+                "precision": 0.0,
+                "recall": null
+              },
+              "missed_false": 0
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 2,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": null
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 0,
+              "wins": 0,
+              "ties": 0,
+              "credit": 0.0,
+              "accuracy": null,
+              "comparable_speakers": 0,
+              "constant_decisions": 0,
+              "speaker_mean": null,
+              "omit_one_range": null,
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.0
+          },
+          "v6": {
+            "brier": 0.356293,
+            "forced": {
+              "calls": 2,
+              "hits": 0,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.0,
+              "false_alarms": 2,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 2,
+                "hits": 0,
+                "groups": 2,
+                "precision": 0.0,
+                "recall": null
+              },
+              "missed_false": 0
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 2,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": null
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 0,
+              "wins": 0,
+              "ties": 0,
+              "credit": 0.0,
+              "accuracy": null,
+              "comparable_speakers": 0,
+              "constant_decisions": 0,
+              "speaker_mean": null,
+              "omit_one_range": null,
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.0
+          },
+          "v6_no_size": {
+            "brier": 0.305943,
+            "forced": {
+              "calls": 2,
+              "hits": 1,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.5,
+              "false_alarms": 1,
+              "true": {
+                "calls": 1,
+                "hits": 1,
+                "groups": 1,
+                "precision": 1.0,
+                "recall": 0.5
+              },
+              "false": {
+                "calls": 1,
+                "hits": 0,
+                "groups": 1,
+                "precision": 0.0,
+                "recall": null
+              },
+              "missed_false": 0
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 2,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": null
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 0,
+              "wins": 0,
+              "ties": 0,
+              "credit": 0.0,
+              "accuracy": null,
+              "comparable_speakers": 0,
+              "constant_decisions": 0,
+              "speaker_mean": null,
+              "omit_one_range": null,
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.5
+          },
+          "v6_size": {
+            "brier": 0.329638,
+            "forced": {
+              "calls": 2,
+              "hits": 0,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.0,
+              "false_alarms": 2,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 2,
+                "hits": 0,
+                "groups": 2,
+                "precision": 0.0,
+                "recall": null
+              },
+              "missed_false": 0
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 2,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": null
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 0,
+              "wins": 0,
+              "ties": 0,
+              "credit": 0.0,
+              "accuracy": null,
+              "comparable_speakers": 0,
+              "constant_decisions": 0,
+              "speaker_mean": null,
+              "omit_one_range": null,
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.0
+          }
+        },
+        "v6_minus": {
+          "v5_truth": {
+            "corrected": 0,
+            "regressed": 1,
+            "accuracy": {
+              "difference": -0.5,
+              "interval": [
+                -1.0,
+                0.0
+              ]
+            },
+            "brier": {
+              "difference": 0.059835,
+              "interval": null
+            }
+          },
+          "v5_size": {
+            "corrected": 0,
+            "regressed": 0,
+            "accuracy": {
+              "difference": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "brier": {
+              "difference": 0.061807,
+              "interval": null
+            }
+          },
+          "v6_no_size": {
+            "corrected": 0,
+            "regressed": 1,
+            "accuracy": {
+              "difference": -0.5,
+              "interval": [
+                -1.0,
+                0.0
+              ]
+            },
+            "brier": {
+              "difference": 0.05035,
+              "interval": null
+            }
+          },
+          "v6_size": {
+            "corrected": 0,
+            "regressed": 0,
+            "accuracy": {
+              "difference": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "brier": {
+              "difference": 0.026655,
+              "interval": null
+            }
+          }
+        },
+        "productions": 2,
+        "omit_video_accuracy_difference_range": null
+      },
+      "speech": {
+        "speakers": 2,
+        "answers": 2,
+        "always_true_hits": 2,
+        "always_false_hits": 0,
+        "models": {
+          "v5_truth": {
+            "brier": 0.287303,
+            "forced": {
+              "calls": 2,
+              "hits": 1,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.5,
+              "false_alarms": 1,
+              "true": {
+                "calls": 1,
+                "hits": 1,
+                "groups": 1,
+                "precision": 1.0,
+                "recall": 0.5
+              },
+              "false": {
+                "calls": 1,
+                "hits": 0,
+                "groups": 1,
+                "precision": 0.0,
+                "recall": null
+              },
+              "missed_false": 0
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 2,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": null
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 0,
+              "wins": 0,
+              "ties": 0,
+              "credit": 0.0,
+              "accuracy": null,
+              "comparable_speakers": 0,
+              "constant_decisions": 0,
+              "speaker_mean": null,
+              "omit_one_range": null,
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.5
+          },
+          "v5_size": {
+            "brier": 0.370354,
+            "forced": {
+              "calls": 2,
+              "hits": 0,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.0,
+              "false_alarms": 2,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 2,
+                "hits": 0,
+                "groups": 2,
+                "precision": 0.0,
+                "recall": null
+              },
+              "missed_false": 0
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 2,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": null
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 0,
+              "wins": 0,
+              "ties": 0,
+              "credit": 0.0,
+              "accuracy": null,
+              "comparable_speakers": 0,
+              "constant_decisions": 0,
+              "speaker_mean": null,
+              "omit_one_range": null,
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.0
+          },
+          "v6": {
+            "brier": 0.346208,
+            "forced": {
+              "calls": 2,
+              "hits": 0,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.0,
+              "false_alarms": 2,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 2,
+                "hits": 0,
+                "groups": 2,
+                "precision": 0.0,
+                "recall": null
+              },
+              "missed_false": 0
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 2,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": null
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 0,
+              "wins": 0,
+              "ties": 0,
+              "credit": 0.0,
+              "accuracy": null,
+              "comparable_speakers": 0,
+              "constant_decisions": 0,
+              "speaker_mean": null,
+              "omit_one_range": null,
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.0
+          },
+          "v6_no_size": {
+            "brier": 0.321173,
+            "forced": {
+              "calls": 2,
+              "hits": 1,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.5,
+              "false_alarms": 1,
+              "true": {
+                "calls": 1,
+                "hits": 1,
+                "groups": 1,
+                "precision": 1.0,
+                "recall": 0.5
+              },
+              "false": {
+                "calls": 1,
+                "hits": 0,
+                "groups": 1,
+                "precision": 0.0,
+                "recall": null
+              },
+              "missed_false": 0
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 2,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": null
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 0,
+              "wins": 0,
+              "ties": 0,
+              "credit": 0.0,
+              "accuracy": null,
+              "comparable_speakers": 0,
+              "constant_decisions": 0,
+              "speaker_mean": null,
+              "omit_one_range": null,
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.5
+          },
+          "v6_size": {
+            "brier": 0.329388,
+            "forced": {
+              "calls": 2,
+              "hits": 0,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.0,
+              "false_alarms": 2,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 2,
+                "hits": 0,
+                "groups": 2,
+                "precision": 0.0,
+                "recall": null
+              },
+              "missed_false": 0
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 2,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": null
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 0,
+              "wins": 0,
+              "ties": 0,
+              "credit": 0.0,
+              "accuracy": null,
+              "comparable_speakers": 0,
+              "constant_decisions": 0,
+              "speaker_mean": null,
+              "omit_one_range": null,
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.0
+          }
+        },
+        "v6_minus": {
+          "v5_truth": {
+            "corrected": 0,
+            "regressed": 1,
+            "accuracy": {
+              "difference": -0.5,
+              "interval": [
+                -1.0,
+                0.0
+              ]
+            },
+            "brier": {
+              "difference": 0.058906,
+              "interval": null
+            }
+          },
+          "v5_size": {
+            "corrected": 0,
+            "regressed": 0,
+            "accuracy": {
+              "difference": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "brier": {
+              "difference": -0.024145,
+              "interval": null
+            }
+          },
+          "v6_no_size": {
+            "corrected": 0,
+            "regressed": 1,
+            "accuracy": {
+              "difference": -0.5,
+              "interval": [
+                -1.0,
+                0.0
+              ]
+            },
+            "brier": {
+              "difference": 0.025035,
+              "interval": null
+            }
+          },
+          "v6_size": {
+            "corrected": 0,
+            "regressed": 0,
+            "accuracy": {
+              "difference": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "brier": {
+              "difference": 0.01682,
+              "interval": null
+            }
+          }
+        },
+        "productions": 2,
+        "omit_video_accuracy_difference_range": null
+      }
+    }
+  },
+  "en": {
+    "players": 10,
+    "clips": 78,
+    "videos": 5,
+    "later": {
+      "tracked": {
+        "speakers": 6,
+        "answers": 19,
+        "always_true_hits": 11,
+        "always_false_hits": 8,
+        "models": {
+          "v5": {
+            "brier": 0.2664,
+            "forced": {
+              "calls": 19,
+              "hits": 8,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.421053,
+              "false_alarms": 6,
+              "true": {
+                "calls": 10,
+                "hits": 5,
+                "groups": 5,
+                "precision": 0.5,
+                "recall": 0.454545
+              },
+              "false": {
+                "calls": 9,
+                "hits": 3,
+                "groups": 5,
+                "precision": 0.333333,
+                "recall": 0.375
+              },
+              "missed_false": 5
+            },
+            "at_90": {
+              "calls": 3,
+              "hits": 3,
+              "abstain": 16,
+              "coverage": 0.157895,
+              "accuracy": 1.0,
+              "false_alarms": 0,
+              "true": {
+                "calls": 2,
+                "hits": 2,
+                "groups": 1,
+                "precision": 1.0,
+                "recall": 0.181818
+              },
+              "false": {
+                "calls": 1,
+                "hits": 1,
+                "groups": 1,
+                "precision": 1.0,
+                "recall": 0.125
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 16,
+              "wins": 10,
+              "ties": 0,
+              "credit": 10.0,
+              "accuracy": 0.625,
+              "comparable_speakers": 5,
+              "constant_decisions": 1,
+              "speaker_mean": 0.5,
+              "omit_one_range": [
+                0.5,
+                0.769231
+              ],
+              "complete_rounds": 2,
+              "top_credit": 2.0
+            },
+            "player_mean": 0.333333
+          },
+          "v5_size": {
+            "brier": 0.243523,
+            "forced": {
+              "calls": 19,
+              "hits": 11,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.578947,
+              "false_alarms": 7,
+              "true": {
+                "calls": 5,
+                "hits": 4,
+                "groups": 4,
+                "precision": 0.8,
+                "recall": 0.363636
+              },
+              "false": {
+                "calls": 14,
+                "hits": 7,
+                "groups": 6,
+                "precision": 0.5,
+                "recall": 0.875
+              },
+              "missed_false": 1
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 19,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 16,
+              "wins": 11,
+              "ties": 0,
+              "credit": 11.0,
+              "accuracy": 0.6875,
+              "comparable_speakers": 5,
+              "constant_decisions": 1,
+              "speaker_mean": 0.6,
+              "omit_one_range": [
+                0.583333,
+                0.833333
+              ],
+              "complete_rounds": 2,
+              "top_credit": 2.0
+            },
+            "player_mean": 0.5
+          },
+          "v6": {
+            "brier": 0.230544,
+            "forced": {
+              "calls": 19,
+              "hits": 12,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.631579,
+              "false_alarms": 1,
+              "true": {
+                "calls": 16,
+                "hits": 10,
+                "groups": 6,
+                "precision": 0.625,
+                "recall": 0.909091
+              },
+              "false": {
+                "calls": 3,
+                "hits": 2,
+                "groups": 3,
+                "precision": 0.666667,
+                "recall": 0.25
+              },
+              "missed_false": 6
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 19,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 16,
+              "wins": 11,
+              "ties": 0,
+              "credit": 11.0,
+              "accuracy": 0.6875,
+              "comparable_speakers": 5,
+              "constant_decisions": 2,
+              "speaker_mean": 0.6,
+              "omit_one_range": [
+                0.615385,
+                0.75
+              ],
+              "complete_rounds": 2,
+              "top_credit": 0.0
+            },
+            "player_mean": 0.625
+          },
+          "v6_no_size": {
+            "brier": 0.250922,
+            "forced": {
+              "calls": 19,
+              "hits": 11,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.578947,
+              "false_alarms": 2,
+              "true": {
+                "calls": 15,
+                "hits": 9,
+                "groups": 6,
+                "precision": 0.6,
+                "recall": 0.818182
+              },
+              "false": {
+                "calls": 4,
+                "hits": 2,
+                "groups": 3,
+                "precision": 0.5,
+                "recall": 0.25
+              },
+              "missed_false": 6
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 19,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 16,
+              "wins": 12,
+              "ties": 0,
+              "credit": 12.0,
+              "accuracy": 0.75,
+              "comparable_speakers": 5,
+              "constant_decisions": 2,
+              "speaker_mean": 0.633333,
+              "omit_one_range": [
+                0.666667,
+                0.8
+              ],
+              "complete_rounds": 2,
+              "top_credit": 0.0
+            },
+            "player_mean": 0.583333
+          },
+          "v6_size": {
+            "brier": 0.22693,
+            "forced": {
+              "calls": 19,
+              "hits": 12,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.631579,
+              "false_alarms": 2,
+              "true": {
+                "calls": 14,
+                "hits": 9,
+                "groups": 6,
+                "precision": 0.642857,
+                "recall": 0.818182
+              },
+              "false": {
+                "calls": 5,
+                "hits": 3,
+                "groups": 3,
+                "precision": 0.6,
+                "recall": 0.375
+              },
+              "missed_false": 5
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 19,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 16,
+              "wins": 14,
+              "ties": 0,
+              "credit": 14.0,
+              "accuracy": 0.875,
+              "comparable_speakers": 5,
+              "constant_decisions": 2,
+              "speaker_mean": 0.9,
+              "omit_one_range": [
+                0.833333,
+                1.0
+              ],
+              "complete_rounds": 2,
+              "top_credit": 2.0
+            },
+            "player_mean": 0.708333
+          }
+        },
+        "v6_minus": {
+          "v5": {
+            "corrected": 6,
+            "regressed": 2,
+            "accuracy": {
+              "difference": 0.210526,
+              "interval": [
+                -0.105263,
+                0.681818
+              ]
+            },
+            "brier": {
+              "difference": -0.035857,
+              "interval": [
+                -0.09844,
+                0.021289
+              ]
+            }
+          },
+          "v5_size": {
+            "corrected": 6,
+            "regressed": 5,
+            "accuracy": {
+              "difference": 0.052632,
+              "interval": [
+                -0.176471,
+                0.285714
+              ]
+            },
+            "brier": {
+              "difference": -0.012979,
+              "interval": [
+                -0.05125,
+                0.027704
+              ]
+            }
+          },
+          "v6_no_size": {
+            "corrected": 1,
+            "regressed": 0,
+            "accuracy": {
+              "difference": 0.052632,
+              "interval": [
+                0.0,
+                0.157895
+              ]
+            },
+            "brier": {
+              "difference": -0.020378,
+              "interval": [
+                -0.054196,
+                0.009952
+              ]
+            }
+          },
+          "v6_size": {
+            "corrected": 4,
+            "regressed": 4,
+            "accuracy": {
+              "difference": 0.0,
+              "interval": [
+                -0.333333,
+                0.190476
+              ]
+            },
+            "brier": {
+              "difference": 0.003614,
+              "interval": [
+                -0.022288,
+                0.040189
+              ]
+            }
+          }
+        },
+        "productions": 4,
+        "omit_video_accuracy_difference_range": [
+          0.0,
+          0.333333
+        ]
+      },
+      "full": {
+        "speakers": 8,
+        "answers": 48,
+        "always_true_hits": 32,
+        "always_false_hits": 16,
+        "models": {
+          "v5": {
+            "brier": 0.256266,
+            "forced": {
+              "calls": 48,
+              "hits": 25,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.520833,
+              "false_alarms": 16,
+              "true": {
+                "calls": 23,
+                "hits": 16,
+                "groups": 8,
+                "precision": 0.695652,
+                "recall": 0.5
+              },
+              "false": {
+                "calls": 25,
+                "hits": 9,
+                "groups": 8,
+                "precision": 0.36,
+                "recall": 0.5625
+              },
+              "missed_false": 7
+            },
+            "at_90": {
+              "calls": 4,
+              "hits": 4,
+              "abstain": 44,
+              "coverage": 0.083333,
+              "accuracy": 1.0,
+              "false_alarms": 0,
+              "true": {
+                "calls": 3,
+                "hits": 3,
+                "groups": 1,
+                "precision": 1.0,
+                "recall": 0.09375
+              },
+              "false": {
+                "calls": 1,
+                "hits": 1,
+                "groups": 1,
+                "precision": 1.0,
+                "recall": 0.0625
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 64,
+              "wins": 36,
+              "ties": 0,
+              "credit": 36.0,
+              "accuracy": 0.5625,
+              "comparable_speakers": 8,
+              "constant_decisions": 0,
+              "speaker_mean": 0.5625,
+              "omit_one_range": [
+                0.5,
+                0.625
+              ],
+              "complete_rounds": 16,
+              "top_credit": 8.0
+            },
+            "player_mean": 0.520833
+          },
+          "v5_size": {
+            "brier": 0.238249,
+            "forced": {
+              "calls": 48,
+              "hits": 31,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.645833,
+              "false_alarms": 13,
+              "true": {
+                "calls": 23,
+                "hits": 19,
+                "groups": 8,
+                "precision": 0.826087,
+                "recall": 0.59375
+              },
+              "false": {
+                "calls": 25,
+                "hits": 12,
+                "groups": 8,
+                "precision": 0.48,
+                "recall": 0.75
+              },
+              "missed_false": 4
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 48,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 64,
+              "wins": 44,
+              "ties": 0,
+              "credit": 44.0,
+              "accuracy": 0.6875,
+              "comparable_speakers": 8,
+              "constant_decisions": 0,
+              "speaker_mean": 0.6875,
+              "omit_one_range": [
+                0.642857,
+                0.767857
+              ],
+              "complete_rounds": 16,
+              "top_credit": 8.0
+            },
+            "player_mean": 0.645833
+          },
+          "v6": {
+            "brier": 0.20916,
+            "forced": {
+              "calls": 48,
+              "hits": 32,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.666667,
+              "false_alarms": 3,
+              "true": {
+                "calls": 42,
+                "hits": 29,
+                "groups": 8,
+                "precision": 0.690476,
+                "recall": 0.90625
+              },
+              "false": {
+                "calls": 6,
+                "hits": 3,
+                "groups": 5,
+                "precision": 0.5,
+                "recall": 0.1875
+              },
+              "missed_false": 13
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 48,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 64,
+              "wins": 46,
+              "ties": 0,
+              "credit": 46.0,
+              "accuracy": 0.71875,
+              "comparable_speakers": 8,
+              "constant_decisions": 3,
+              "speaker_mean": 0.71875,
+              "omit_one_range": [
+                0.678571,
+                0.767857
+              ],
+              "complete_rounds": 16,
+              "top_credit": 7.0
+            },
+            "player_mean": 0.666667
+          },
+          "v6_no_size": {
+            "brier": 0.234522,
+            "forced": {
+              "calls": 48,
+              "hits": 31,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.645833,
+              "false_alarms": 9,
+              "true": {
+                "calls": 31,
+                "hits": 23,
+                "groups": 8,
+                "precision": 0.741935,
+                "recall": 0.71875
+              },
+              "false": {
+                "calls": 17,
+                "hits": 8,
+                "groups": 6,
+                "precision": 0.470588,
+                "recall": 0.5
+              },
+              "missed_false": 8
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 48,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 64,
+              "wins": 41,
+              "ties": 0,
+              "credit": 41.0,
+              "accuracy": 0.640625,
+              "comparable_speakers": 8,
+              "constant_decisions": 2,
+              "speaker_mean": 0.640625,
+              "omit_one_range": [
+                0.589286,
+                0.696429
+              ],
+              "complete_rounds": 16,
+              "top_credit": 7.0
+            },
+            "player_mean": 0.645833
+          },
+          "v6_size": {
+            "brier": 0.211075,
+            "forced": {
+              "calls": 48,
+              "hits": 32,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.666667,
+              "false_alarms": 3,
+              "true": {
+                "calls": 42,
+                "hits": 29,
+                "groups": 8,
+                "precision": 0.690476,
+                "recall": 0.90625
+              },
+              "false": {
+                "calls": 6,
+                "hits": 3,
+                "groups": 4,
+                "precision": 0.5,
+                "recall": 0.1875
+              },
+              "missed_false": 13
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 48,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 64,
+              "wins": 46,
+              "ties": 0,
+              "credit": 46.0,
+              "accuracy": 0.71875,
+              "comparable_speakers": 8,
+              "constant_decisions": 4,
+              "speaker_mean": 0.71875,
+              "omit_one_range": [
+                0.678571,
+                0.803571
+              ],
+              "complete_rounds": 16,
+              "top_credit": 10.0
+            },
+            "player_mean": 0.666667
+          }
+        },
+        "v6_minus": {
+          "v5": {
+            "corrected": 14,
+            "regressed": 7,
+            "accuracy": {
+              "difference": 0.145833,
+              "interval": [
+                0.0,
+                0.3125
+              ]
+            },
+            "brier": {
+              "difference": -0.047106,
+              "interval": [
+                -0.074471,
+                -0.019919
+              ]
+            }
+          },
+          "v5_size": {
+            "corrected": 10,
+            "regressed": 9,
+            "accuracy": {
+              "difference": 0.020833,
+              "interval": [
+                -0.104167,
+                0.145833
+              ]
+            },
+            "brier": {
+              "difference": -0.029089,
+              "interval": [
+                -0.042095,
+                -0.015696
+              ]
+            }
+          },
+          "v6_no_size": {
+            "corrected": 6,
+            "regressed": 5,
+            "accuracy": {
+              "difference": 0.020833,
+              "interval": [
+                -0.041667,
+                0.083333
+              ]
+            },
+            "brier": {
+              "difference": -0.025361,
+              "interval": [
+                -0.037446,
+                -0.012385
+              ]
+            }
+          },
+          "v6_size": {
+            "corrected": 5,
+            "regressed": 5,
+            "accuracy": {
+              "difference": 0.0,
+              "interval": [
+                -0.083333,
+                0.083333
+              ]
+            },
+            "brier": {
+              "difference": -0.001914,
+              "interval": [
+                -0.014541,
+                0.01032
+              ]
+            }
+          }
+        },
+        "productions": 4,
+        "omit_video_accuracy_difference_range": [
+          0.111111,
+          0.166667
+        ]
+      },
+      "speech": {
+        "speakers": 8,
+        "answers": 48,
+        "always_true_hits": 32,
+        "always_false_hits": 16,
+        "models": {
+          "v5": {
+            "brier": 0.256039,
+            "forced": {
+              "calls": 48,
+              "hits": 27,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.5625,
+              "false_alarms": 13,
+              "true": {
+                "calls": 27,
+                "hits": 19,
+                "groups": 7,
+                "precision": 0.703704,
+                "recall": 0.59375
+              },
+              "false": {
+                "calls": 21,
+                "hits": 8,
+                "groups": 7,
+                "precision": 0.380952,
+                "recall": 0.5
+              },
+              "missed_false": 8
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 48,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 64,
+              "wins": 34,
+              "ties": 0,
+              "credit": 34.0,
+              "accuracy": 0.53125,
+              "comparable_speakers": 8,
+              "constant_decisions": 2,
+              "speaker_mean": 0.53125,
+              "omit_one_range": [
+                0.5,
+                0.571429
+              ],
+              "complete_rounds": 16,
+              "top_credit": 5.0
+            },
+            "player_mean": 0.5625
+          },
+          "v5_size": {
+            "brier": 0.251962,
+            "forced": {
+              "calls": 48,
+              "hits": 29,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.604167,
+              "false_alarms": 18,
+              "true": {
+                "calls": 15,
+                "hits": 14,
+                "groups": 6,
+                "precision": 0.933333,
+                "recall": 0.4375
+              },
+              "false": {
+                "calls": 33,
+                "hits": 15,
+                "groups": 8,
+                "precision": 0.454545,
+                "recall": 0.9375
+              },
+              "missed_false": 1
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 48,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 64,
+              "wins": 39,
+              "ties": 0,
+              "credit": 39.0,
+              "accuracy": 0.609375,
+              "comparable_speakers": 8,
+              "constant_decisions": 2,
+              "speaker_mean": 0.609375,
+              "omit_one_range": [
+                0.553571,
+                0.696429
+              ],
+              "complete_rounds": 16,
+              "top_credit": 8.0
+            },
+            "player_mean": 0.604167
+          },
+          "v6": {
+            "brier": 0.246783,
+            "forced": {
+              "calls": 48,
+              "hits": 27,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.5625,
+              "false_alarms": 10,
+              "true": {
+                "calls": 33,
+                "hits": 22,
+                "groups": 8,
+                "precision": 0.666667,
+                "recall": 0.6875
+              },
+              "false": {
+                "calls": 15,
+                "hits": 5,
+                "groups": 5,
+                "precision": 0.333333,
+                "recall": 0.3125
+              },
+              "missed_false": 11
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 48,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 64,
+              "wins": 31,
+              "ties": 0,
+              "credit": 31.0,
+              "accuracy": 0.484375,
+              "comparable_speakers": 8,
+              "constant_decisions": 3,
+              "speaker_mean": 0.484375,
+              "omit_one_range": [
+                0.428571,
+                0.535714
+              ],
+              "complete_rounds": 16,
+              "top_credit": 7.0
+            },
+            "player_mean": 0.5625
+          },
+          "v6_no_size": {
+            "brier": 0.284647,
+            "forced": {
+              "calls": 48,
+              "hits": 20,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.416667,
+              "false_alarms": 19,
+              "true": {
+                "calls": 22,
+                "hits": 13,
+                "groups": 8,
+                "precision": 0.590909,
+                "recall": 0.40625
+              },
+              "false": {
+                "calls": 26,
+                "hits": 7,
+                "groups": 8,
+                "precision": 0.269231,
+                "recall": 0.4375
+              },
+              "missed_false": 9
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 48,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 64,
+              "wins": 28,
+              "ties": 0,
+              "credit": 28.0,
+              "accuracy": 0.4375,
+              "comparable_speakers": 8,
+              "constant_decisions": 0,
+              "speaker_mean": 0.4375,
+              "omit_one_range": [
+                0.410714,
+                0.464286
+              ],
+              "complete_rounds": 16,
+              "top_credit": 6.0
+            },
+            "player_mean": 0.416667
+          },
+          "v6_size": {
+            "brier": 0.222307,
+            "forced": {
+              "calls": 48,
+              "hits": 32,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.666667,
+              "false_alarms": 1,
+              "true": {
+                "calls": 46,
+                "hits": 31,
+                "groups": 8,
+                "precision": 0.673913,
+                "recall": 0.96875
+              },
+              "false": {
+                "calls": 2,
+                "hits": 1,
+                "groups": 2,
+                "precision": 0.5,
+                "recall": 0.0625
+              },
+              "missed_false": 15
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 48,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 64,
+              "wins": 35,
+              "ties": 0,
+              "credit": 35.0,
+              "accuracy": 0.546875,
+              "comparable_speakers": 8,
+              "constant_decisions": 6,
+              "speaker_mean": 0.546875,
+              "omit_one_range": [
+                0.482143,
+                0.625
+              ],
+              "complete_rounds": 16,
+              "top_credit": 7.0
+            },
+            "player_mean": 0.666667
+          }
+        },
+        "v6_minus": {
+          "v5": {
+            "corrected": 6,
+            "regressed": 6,
+            "accuracy": {
+              "difference": 0.0,
+              "interval": [
+                -0.083333,
+                0.083333
+              ]
+            },
+            "brier": {
+              "difference": -0.009256,
+              "interval": [
+                -0.037429,
+                0.01692
+              ]
+            }
+          },
+          "v5_size": {
+            "corrected": 9,
+            "regressed": 11,
+            "accuracy": {
+              "difference": -0.041667,
+              "interval": [
+                -0.1875,
+                0.083333
+              ]
+            },
+            "brier": {
+              "difference": -0.005179,
+              "interval": [
+                -0.021813,
+                0.007844
+              ]
+            }
+          },
+          "v6_no_size": {
+            "corrected": 9,
+            "regressed": 2,
+            "accuracy": {
+              "difference": 0.145833,
+              "interval": [
+                0.0,
+                0.291667
+              ]
+            },
+            "brier": {
+              "difference": -0.037864,
+              "interval": [
+                -0.053045,
+                -0.022404
+              ]
+            }
+          },
+          "v6_size": {
+            "corrected": 6,
+            "regressed": 11,
+            "accuracy": {
+              "difference": -0.104167,
+              "interval": [
+                -0.270833,
+                0.041667
+              ]
+            },
+            "brier": {
+              "difference": 0.024476,
+              "interval": [
+                0.009126,
+                0.0404
+              ]
+            }
+          }
+        },
+        "productions": 4,
+        "omit_video_accuracy_difference_range": [
+          -0.027778,
+          0.027778
+        ]
+      }
+    },
+    "single": {
+      "tracked": {
+        "speakers": 9,
+        "answers": 15,
+        "always_true_hits": 7,
+        "always_false_hits": 8,
+        "models": {
+          "v5_truth": {
+            "brier": 0.254216,
+            "forced": {
+              "calls": 15,
+              "hits": 10,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.666667,
+              "false_alarms": 2,
+              "true": {
+                "calls": 8,
+                "hits": 5,
+                "groups": 7,
+                "precision": 0.625,
+                "recall": 0.714286
+              },
+              "false": {
+                "calls": 7,
+                "hits": 5,
+                "groups": 6,
+                "precision": 0.714286,
+                "recall": 0.625
+              },
+              "missed_false": 3
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 15,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 6,
+              "wins": 3,
+              "ties": 0,
+              "credit": 3.0,
+              "accuracy": 0.5,
+              "comparable_speakers": 6,
+              "constant_decisions": 2,
+              "speaker_mean": 0.5,
+              "omit_one_range": [
+                0.4,
+                0.6
+              ],
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.666667
+          },
+          "v5_size": {
+            "brier": 0.238222,
+            "forced": {
+              "calls": 15,
+              "hits": 7,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.466667,
+              "false_alarms": 5,
+              "true": {
+                "calls": 5,
+                "hits": 2,
+                "groups": 4,
+                "precision": 0.4,
+                "recall": 0.285714
+              },
+              "false": {
+                "calls": 10,
+                "hits": 5,
+                "groups": 7,
+                "precision": 0.5,
+                "recall": 0.625
+              },
+              "missed_false": 3
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 15,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 6,
+              "wins": 3,
+              "ties": 0,
+              "credit": 3.0,
+              "accuracy": 0.5,
+              "comparable_speakers": 6,
+              "constant_decisions": 4,
+              "speaker_mean": 0.5,
+              "omit_one_range": [
+                0.4,
+                0.6
+              ],
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.555556
+          },
+          "v6": {
+            "brier": 0.23165,
+            "forced": {
+              "calls": 15,
+              "hits": 10,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.666667,
+              "false_alarms": 1,
+              "true": {
+                "calls": 10,
+                "hits": 6,
+                "groups": 7,
+                "precision": 0.6,
+                "recall": 0.857143
+              },
+              "false": {
+                "calls": 5,
+                "hits": 4,
+                "groups": 4,
+                "precision": 0.8,
+                "recall": 0.5
+              },
+              "missed_false": 4
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 15,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 6,
+              "wins": 3,
+              "ties": 0,
+              "credit": 3.0,
+              "accuracy": 0.5,
+              "comparable_speakers": 6,
+              "constant_decisions": 4,
+              "speaker_mean": 0.5,
+              "omit_one_range": [
+                0.4,
+                0.6
+              ],
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.666667
+          },
+          "v6_no_size": {
+            "brier": 0.216919,
+            "forced": {
+              "calls": 15,
+              "hits": 10,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.666667,
+              "false_alarms": 1,
+              "true": {
+                "calls": 10,
+                "hits": 6,
+                "groups": 8,
+                "precision": 0.6,
+                "recall": 0.857143
+              },
+              "false": {
+                "calls": 5,
+                "hits": 4,
+                "groups": 5,
+                "precision": 0.8,
+                "recall": 0.5
+              },
+              "missed_false": 4
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 15,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 6,
+              "wins": 4,
+              "ties": 0,
+              "credit": 4.0,
+              "accuracy": 0.666667,
+              "comparable_speakers": 6,
+              "constant_decisions": 2,
+              "speaker_mean": 0.666667,
+              "omit_one_range": [
+                0.6,
+                0.8
+              ],
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.666667
+          },
+          "v6_size": {
+            "brier": 0.254409,
+            "forced": {
+              "calls": 15,
+              "hits": 7,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.466667,
+              "false_alarms": 2,
+              "true": {
+                "calls": 11,
+                "hits": 5,
+                "groups": 8,
+                "precision": 0.454545,
+                "recall": 0.714286
+              },
+              "false": {
+                "calls": 4,
+                "hits": 2,
+                "groups": 3,
+                "precision": 0.5,
+                "recall": 0.25
+              },
+              "missed_false": 6
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 15,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 6,
+              "wins": 2,
+              "ties": 0,
+              "credit": 2.0,
+              "accuracy": 0.333333,
+              "comparable_speakers": 6,
+              "constant_decisions": 4,
+              "speaker_mean": 0.333333,
+              "omit_one_range": [
+                0.2,
+                0.4
+              ],
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.444444
+          }
+        },
+        "v6_minus": {
+          "v5_truth": {
+            "corrected": 2,
+            "regressed": 2,
+            "accuracy": {
+              "difference": 0.0,
+              "interval": [
+                -0.25,
+                0.25
+              ]
+            },
+            "brier": {
+              "difference": -0.022566,
+              "interval": [
+                -0.063782,
+                0.014693
+              ]
+            }
+          },
+          "v5_size": {
+            "corrected": 6,
+            "regressed": 3,
+            "accuracy": {
+              "difference": 0.2,
+              "interval": [
+                -0.133333,
+                0.5
+              ]
+            },
+            "brier": {
+              "difference": -0.006573,
+              "interval": [
+                -0.049438,
+                0.036704
+              ]
+            }
+          },
+          "v6_no_size": {
+            "corrected": 2,
+            "regressed": 2,
+            "accuracy": {
+              "difference": 0.0,
+              "interval": [
+                -0.266667,
+                0.352941
+              ]
+            },
+            "brier": {
+              "difference": 0.014731,
+              "interval": [
+                -0.010071,
+                0.035988
+              ]
+            }
+          },
+          "v6_size": {
+            "corrected": 3,
+            "regressed": 0,
+            "accuracy": {
+              "difference": 0.2,
+              "interval": [
+                0.0,
+                0.411765
+              ]
+            },
+            "brier": {
+              "difference": -0.022759,
+              "interval": [
+                -0.061018,
+                0.012163
+              ]
+            }
+          }
+        },
+        "productions": 5,
+        "omit_video_accuracy_difference_range": [
+          -0.090909,
+          0.090909
+        ]
+      },
+      "full": {
+        "speakers": 10,
+        "answers": 20,
+        "always_true_hits": 10,
+        "always_false_hits": 10,
+        "models": {
+          "v5_truth": {
+            "brier": 0.257275,
+            "forced": {
+              "calls": 20,
+              "hits": 13,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.65,
+              "false_alarms": 3,
+              "true": {
+                "calls": 11,
+                "hits": 7,
+                "groups": 8,
+                "precision": 0.636364,
+                "recall": 0.7
+              },
+              "false": {
+                "calls": 9,
+                "hits": 6,
+                "groups": 7,
+                "precision": 0.666667,
+                "recall": 0.6
+              },
+              "missed_false": 4
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 20,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 10,
+              "wins": 5,
+              "ties": 0,
+              "credit": 5.0,
+              "accuracy": 0.5,
+              "comparable_speakers": 10,
+              "constant_decisions": 5,
+              "speaker_mean": 0.5,
+              "omit_one_range": [
+                0.444444,
+                0.555556
+              ],
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.65
+          },
+          "v5_size": {
+            "brier": 0.245336,
+            "forced": {
+              "calls": 20,
+              "hits": 9,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.45,
+              "false_alarms": 7,
+              "true": {
+                "calls": 7,
+                "hits": 3,
+                "groups": 5,
+                "precision": 0.428571,
+                "recall": 0.3
+              },
+              "false": {
+                "calls": 13,
+                "hits": 6,
+                "groups": 8,
+                "precision": 0.461538,
+                "recall": 0.6
+              },
+              "missed_false": 4
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 20,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 10,
+              "wins": 6,
+              "ties": 0,
+              "credit": 6.0,
+              "accuracy": 0.6,
+              "comparable_speakers": 10,
+              "constant_decisions": 7,
+              "speaker_mean": 0.6,
+              "omit_one_range": [
+                0.555556,
+                0.666667
+              ],
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.45
+          },
+          "v6": {
+            "brier": 0.231782,
+            "forced": {
+              "calls": 20,
+              "hits": 14,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.7,
+              "false_alarms": 1,
+              "true": {
+                "calls": 14,
+                "hits": 9,
+                "groups": 9,
+                "precision": 0.642857,
+                "recall": 0.9
+              },
+              "false": {
+                "calls": 6,
+                "hits": 5,
+                "groups": 5,
+                "precision": 0.833333,
+                "recall": 0.5
+              },
+              "missed_false": 5
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 20,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 10,
+              "wins": 7,
+              "ties": 0,
+              "credit": 7.0,
+              "accuracy": 0.7,
+              "comparable_speakers": 10,
+              "constant_decisions": 6,
+              "speaker_mean": 0.7,
+              "omit_one_range": [
+                0.666667,
+                0.777778
+              ],
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.7
+          },
+          "v6_no_size": {
+            "brier": 0.222682,
+            "forced": {
+              "calls": 20,
+              "hits": 14,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.7,
+              "false_alarms": 1,
+              "true": {
+                "calls": 14,
+                "hits": 9,
+                "groups": 10,
+                "precision": 0.642857,
+                "recall": 0.9
+              },
+              "false": {
+                "calls": 6,
+                "hits": 5,
+                "groups": 6,
+                "precision": 0.833333,
+                "recall": 0.5
+              },
+              "missed_false": 5
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 20,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 10,
+              "wins": 8,
+              "ties": 0,
+              "credit": 8.0,
+              "accuracy": 0.8,
+              "comparable_speakers": 10,
+              "constant_decisions": 4,
+              "speaker_mean": 0.8,
+              "omit_one_range": [
+                0.777778,
+                0.888889
+              ],
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.7
+          },
+          "v6_size": {
+            "brier": 0.247394,
+            "forced": {
+              "calls": 20,
+              "hits": 10,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.5,
+              "false_alarms": 2,
+              "true": {
+                "calls": 16,
+                "hits": 8,
+                "groups": 9,
+                "precision": 0.5,
+                "recall": 0.8
+              },
+              "false": {
+                "calls": 4,
+                "hits": 2,
+                "groups": 3,
+                "precision": 0.5,
+                "recall": 0.2
+              },
+              "missed_false": 8
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 20,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 10,
+              "wins": 5,
+              "ties": 0,
+              "credit": 5.0,
+              "accuracy": 0.5,
+              "comparable_speakers": 10,
+              "constant_decisions": 8,
+              "speaker_mean": 0.5,
+              "omit_one_range": [
+                0.444444,
+                0.555556
+              ],
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.5
+          }
+        },
+        "v6_minus": {
+          "v5_truth": {
+            "corrected": 3,
+            "regressed": 2,
+            "accuracy": {
+              "difference": 0.05,
+              "interval": [
+                -0.15,
+                0.25
+              ]
+            },
+            "brier": {
+              "difference": -0.025493,
+              "interval": [
+                -0.070019,
+                0.016221
+              ]
+            }
+          },
+          "v5_size": {
+            "corrected": 8,
+            "regressed": 3,
+            "accuracy": {
+              "difference": 0.25,
+              "interval": [
+                0.0,
+                0.5
+              ]
+            },
+            "brier": {
+              "difference": -0.013553,
+              "interval": [
+                -0.042636,
+                0.011605
+              ]
+            }
+          },
+          "v6_no_size": {
+            "corrected": 2,
+            "regressed": 2,
+            "accuracy": {
+              "difference": 0.0,
+              "interval": [
+                -0.2,
+                0.25
+              ]
+            },
+            "brier": {
+              "difference": 0.0091,
+              "interval": [
+                -0.009378,
+                0.025536
+              ]
+            }
+          },
+          "v6_size": {
+            "corrected": 4,
+            "regressed": 0,
+            "accuracy": {
+              "difference": 0.2,
+              "interval": [
+                0.05,
+                0.35
+              ]
+            },
+            "brier": {
+              "difference": -0.015612,
+              "interval": [
+                -0.040479,
+                0.006979
+              ]
+            }
+          }
+        },
+        "productions": 5,
+        "omit_video_accuracy_difference_range": [
+          0.0,
+          0.125
+        ]
+      },
+      "speech": {
+        "speakers": 10,
+        "answers": 20,
+        "always_true_hits": 10,
+        "always_false_hits": 10,
+        "models": {
+          "v5_truth": {
+            "brier": 0.254509,
+            "forced": {
+              "calls": 20,
+              "hits": 10,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.5,
+              "false_alarms": 8,
+              "true": {
+                "calls": 4,
+                "hits": 2,
+                "groups": 4,
+                "precision": 0.5,
+                "recall": 0.2
+              },
+              "false": {
+                "calls": 16,
+                "hits": 8,
+                "groups": 10,
+                "precision": 0.5,
+                "recall": 0.8
+              },
+              "missed_false": 2
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 20,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 10,
+              "wins": 5,
+              "ties": 0,
+              "credit": 5.0,
+              "accuracy": 0.5,
+              "comparable_speakers": 10,
+              "constant_decisions": 6,
+              "speaker_mean": 0.5,
+              "omit_one_range": [
+                0.444444,
+                0.555556
+              ],
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.5
+          },
+          "v5_size": {
+            "brier": 0.247682,
+            "forced": {
+              "calls": 20,
+              "hits": 11,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.55,
+              "false_alarms": 6,
+              "true": {
+                "calls": 7,
+                "hits": 4,
+                "groups": 5,
+                "precision": 0.571429,
+                "recall": 0.4
+              },
+              "false": {
+                "calls": 13,
+                "hits": 7,
+                "groups": 8,
+                "precision": 0.538462,
+                "recall": 0.7
+              },
+              "missed_false": 3
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 20,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 10,
+              "wins": 6,
+              "ties": 0,
+              "credit": 6.0,
+              "accuracy": 0.6,
+              "comparable_speakers": 10,
+              "constant_decisions": 7,
+              "speaker_mean": 0.6,
+              "omit_one_range": [
+                0.555556,
+                0.666667
+              ],
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.55
+          },
+          "v6": {
+            "brier": 0.269059,
+            "forced": {
+              "calls": 20,
+              "hits": 11,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.55,
+              "false_alarms": 3,
+              "true": {
+                "calls": 13,
+                "hits": 7,
+                "groups": 8,
+                "precision": 0.538462,
+                "recall": 0.7
+              },
+              "false": {
+                "calls": 7,
+                "hits": 4,
+                "groups": 5,
+                "precision": 0.571429,
+                "recall": 0.4
+              },
+              "missed_false": 6
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 20,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 10,
+              "wins": 4,
+              "ties": 0,
+              "credit": 4.0,
+              "accuracy": 0.4,
+              "comparable_speakers": 10,
+              "constant_decisions": 7,
+              "speaker_mean": 0.4,
+              "omit_one_range": [
+                0.333333,
+                0.444444
+              ],
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.55
+          },
+          "v6_no_size": {
+            "brier": 0.269982,
+            "forced": {
+              "calls": 20,
+              "hits": 10,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.5,
+              "false_alarms": 5,
+              "true": {
+                "calls": 10,
+                "hits": 5,
+                "groups": 7,
+                "precision": 0.5,
+                "recall": 0.5
+              },
+              "false": {
+                "calls": 10,
+                "hits": 5,
+                "groups": 7,
+                "precision": 0.5,
+                "recall": 0.5
+              },
+              "missed_false": 5
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 20,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 10,
+              "wins": 5,
+              "ties": 0,
+              "credit": 5.0,
+              "accuracy": 0.5,
+              "comparable_speakers": 10,
+              "constant_decisions": 6,
+              "speaker_mean": 0.5,
+              "omit_one_range": [
+                0.444444,
+                0.555556
+              ],
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.5
+          },
+          "v6_size": {
+            "brier": 0.261871,
+            "forced": {
+              "calls": 20,
+              "hits": 9,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.45,
+              "false_alarms": 1,
+              "true": {
+                "calls": 19,
+                "hits": 9,
+                "groups": 10,
+                "precision": 0.473684,
+                "recall": 0.9
+              },
+              "false": {
+                "calls": 1,
+                "hits": 0,
+                "groups": 1,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "missed_false": 10
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 20,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 10,
+              "wins": 5,
+              "ties": 0,
+              "credit": 5.0,
+              "accuracy": 0.5,
+              "comparable_speakers": 10,
+              "constant_decisions": 9,
+              "speaker_mean": 0.5,
+              "omit_one_range": [
+                0.444444,
+                0.555556
+              ],
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.45
+          }
+        },
+        "v6_minus": {
+          "v5_truth": {
+            "corrected": 5,
+            "regressed": 4,
+            "accuracy": {
+              "difference": 0.05,
+              "interval": [
+                -0.2,
+                0.3
+              ]
+            },
+            "brier": {
+              "difference": 0.01455,
+              "interval": [
+                -0.033709,
+                0.06138
+              ]
+            }
+          },
+          "v5_size": {
+            "corrected": 5,
+            "regressed": 5,
+            "accuracy": {
+              "difference": 0.0,
+              "interval": [
+                -0.2,
+                0.2
+              ]
+            },
+            "brier": {
+              "difference": 0.021377,
+              "interval": [
+                -0.013567,
+                0.053106
+              ]
+            }
+          },
+          "v6_no_size": {
+            "corrected": 2,
+            "regressed": 1,
+            "accuracy": {
+              "difference": 0.05,
+              "interval": [
+                -0.1,
+                0.2
+              ]
+            },
+            "brier": {
+              "difference": -0.000923,
+              "interval": [
+                -0.016517,
+                0.013791
+              ]
+            }
+          },
+          "v6_size": {
+            "corrected": 4,
+            "regressed": 2,
+            "accuracy": {
+              "difference": 0.1,
+              "interval": [
+                -0.1,
+                0.3
+              ]
+            },
+            "brier": {
+              "difference": 0.007188,
+              "interval": [
+                -0.01799,
+                0.028408
+              ]
+            }
+          }
+        },
+        "productions": 5,
+        "omit_video_accuracy_difference_range": [
+          0.0,
+          0.125
+        ]
+      }
+    }
+  },
+  "fr": {
+    "players": 8,
+    "clips": 51,
+    "videos": 3,
+    "later": {
+      "tracked": {
+        "speakers": 4,
+        "answers": 12,
+        "always_true_hits": 7,
+        "always_false_hits": 5,
+        "models": {
+          "v5": {
+            "brier": 0.329859,
+            "forced": {
+              "calls": 12,
+              "hits": 6,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.5,
+              "false_alarms": 5,
+              "true": {
+                "calls": 3,
+                "hits": 2,
+                "groups": 3,
+                "precision": 0.666667,
+                "recall": 0.285714
+              },
+              "false": {
+                "calls": 9,
+                "hits": 4,
+                "groups": 3,
+                "precision": 0.444444,
+                "recall": 0.8
+              },
+              "missed_false": 1
+            },
+            "at_90": {
+              "calls": 1,
+              "hits": 0,
+              "abstain": 11,
+              "coverage": 0.083333,
+              "accuracy": 0.0,
+              "false_alarms": 1,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 1,
+                "hits": 0,
+                "groups": 1,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 11,
+              "wins": 4,
+              "ties": 0,
+              "credit": 4.0,
+              "accuracy": 0.363636,
+              "comparable_speakers": 3,
+              "constant_decisions": 1,
+              "speaker_mean": 0.291667,
+              "omit_one_range": [
+                0.333333,
+                0.4
+              ],
+              "complete_rounds": 3,
+              "top_credit": 0.0
+            },
+            "player_mean": 0.416667
+          },
+          "v5_size": {
+            "brier": 0.269477,
+            "forced": {
+              "calls": 12,
+              "hits": 5,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.416667,
+              "false_alarms": 6,
+              "true": {
+                "calls": 2,
+                "hits": 1,
+                "groups": 1,
+                "precision": 0.5,
+                "recall": 0.142857
+              },
+              "false": {
+                "calls": 10,
+                "hits": 4,
+                "groups": 3,
+                "precision": 0.4,
+                "recall": 0.8
+              },
+              "missed_false": 1
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 12,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 11,
+              "wins": 6,
+              "ties": 0,
+              "credit": 6.0,
+              "accuracy": 0.545455,
+              "comparable_speakers": 3,
+              "constant_decisions": 3,
+              "speaker_mean": 0.375,
+              "omit_one_range": [
+                0.333333,
+                0.6
+              ],
+              "complete_rounds": 3,
+              "top_credit": 0.0
+            },
+            "player_mean": 0.541667
+          },
+          "v6": {
+            "brier": 0.266097,
+            "forced": {
+              "calls": 12,
+              "hits": 6,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.5,
+              "false_alarms": 2,
+              "true": {
+                "calls": 9,
+                "hits": 5,
+                "groups": 4,
+                "precision": 0.555556,
+                "recall": 0.714286
+              },
+              "false": {
+                "calls": 3,
+                "hits": 1,
+                "groups": 2,
+                "precision": 0.333333,
+                "recall": 0.2
+              },
+              "missed_false": 4
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 12,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 11,
+              "wins": 7,
+              "ties": 0,
+              "credit": 7.0,
+              "accuracy": 0.636364,
+              "comparable_speakers": 3,
+              "constant_decisions": 1,
+              "speaker_mean": 0.416667,
+              "omit_one_range": [
+                0.333333,
+                0.7
+              ],
+              "complete_rounds": 3,
+              "top_credit": 1.0
+            },
+            "player_mean": 0.333333
+          },
+          "v6_no_size": {
+            "brier": 0.279699,
+            "forced": {
+              "calls": 12,
+              "hits": 6,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.5,
+              "false_alarms": 4,
+              "true": {
+                "calls": 5,
+                "hits": 3,
+                "groups": 2,
+                "precision": 0.6,
+                "recall": 0.428571
+              },
+              "false": {
+                "calls": 7,
+                "hits": 3,
+                "groups": 3,
+                "precision": 0.428571,
+                "recall": 0.6
+              },
+              "missed_false": 2
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 12,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 11,
+              "wins": 7,
+              "ties": 0,
+              "credit": 7.0,
+              "accuracy": 0.636364,
+              "comparable_speakers": 3,
+              "constant_decisions": 2,
+              "speaker_mean": 0.541667,
+              "omit_one_range": [
+                0.555556,
+                0.7
+              ],
+              "complete_rounds": 3,
+              "top_credit": 2.0
+            },
+            "player_mean": 0.375
+          },
+          "v6_size": {
+            "brier": 0.253786,
+            "forced": {
+              "calls": 12,
+              "hits": 7,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.583333,
+              "false_alarms": 0,
+              "true": {
+                "calls": 12,
+                "hits": 7,
+                "groups": 4,
+                "precision": 0.583333,
+                "recall": 1.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 5
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 12,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 11,
+              "wins": 7,
+              "ties": 0,
+              "credit": 7.0,
+              "accuracy": 0.636364,
+              "comparable_speakers": 3,
+              "constant_decisions": 3,
+              "speaker_mean": 0.541667,
+              "omit_one_range": [
+                0.555556,
+                0.7
+              ],
+              "complete_rounds": 3,
+              "top_credit": 2.0
+            },
+            "player_mean": 0.458333
+          }
+        },
+        "v6_minus": {
+          "v5": {
+            "corrected": 3,
+            "regressed": 3,
+            "accuracy": {
+              "difference": 0.0,
+              "interval": [
+                -0.333333,
+                0.142857
+              ]
+            },
+            "brier": {
+              "difference": -0.063762,
+              "interval": [
+                -0.09345,
+                -0.006612
+              ]
+            }
+          },
+          "v5_size": {
+            "corrected": 5,
+            "regressed": 4,
+            "accuracy": {
+              "difference": 0.083333,
+              "interval": [
+                -0.666667,
+                0.333333
+              ]
+            },
+            "brier": {
+              "difference": -0.00338,
+              "interval": [
+                -0.051507,
+                0.139025
+              ]
+            }
+          },
+          "v6_no_size": {
+            "corrected": 2,
+            "regressed": 2,
+            "accuracy": {
+              "difference": 0.0,
+              "interval": [
+                -0.333333,
+                0.25
+              ]
+            },
+            "brier": {
+              "difference": -0.013602,
+              "interval": [
+                -0.03342,
+                -0.002533
+              ]
+            }
+          },
+          "v6_size": {
+            "corrected": 1,
+            "regressed": 2,
+            "accuracy": {
+              "difference": -0.083333,
+              "interval": [
+                -0.333333,
+                0.0
+              ]
+            },
+            "brier": {
+              "difference": 0.012311,
+              "interval": [
+                -0.019734,
+                0.125195
+              ]
+            }
+          }
+        },
+        "productions": 2,
+        "omit_video_accuracy_difference_range": null
+      },
+      "full": {
+        "speakers": 6,
+        "answers": 27,
+        "always_true_hits": 18,
+        "always_false_hits": 9,
+        "models": {
+          "v5": {
+            "brier": 0.273882,
+            "forced": {
+              "calls": 27,
+              "hits": 16,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.592593,
+              "false_alarms": 9,
+              "true": {
+                "calls": 11,
+                "hits": 9,
+                "groups": 6,
+                "precision": 0.818182,
+                "recall": 0.5
+              },
+              "false": {
+                "calls": 16,
+                "hits": 7,
+                "groups": 6,
+                "precision": 0.4375,
+                "recall": 0.777778
+              },
+              "missed_false": 2
+            },
+            "at_90": {
+              "calls": 1,
+              "hits": 0,
+              "abstain": 26,
+              "coverage": 0.037037,
+              "accuracy": 0.0,
+              "false_alarms": 1,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 1,
+                "hits": 0,
+                "groups": 1,
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 30,
+              "wins": 14,
+              "ties": 0,
+              "credit": 14.0,
+              "accuracy": 0.466667,
+              "comparable_speakers": 6,
+              "constant_decisions": 0,
+              "speaker_mean": 0.541667,
+              "omit_one_range": [
+                0.428571,
+                0.5
+              ],
+              "complete_rounds": 9,
+              "top_credit": 3.0
+            },
+            "player_mean": 0.611111
+          },
+          "v5_size": {
+            "brier": 0.240884,
+            "forced": {
+              "calls": 27,
+              "hits": 17,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.62963,
+              "false_alarms": 6,
+              "true": {
+                "calls": 16,
+                "hits": 12,
+                "groups": 4,
+                "precision": 0.75,
+                "recall": 0.666667
+              },
+              "false": {
+                "calls": 11,
+                "hits": 5,
+                "groups": 4,
+                "precision": 0.454545,
+                "recall": 0.555556
+              },
+              "missed_false": 4
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 27,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 30,
+              "wins": 20,
+              "ties": 0,
+              "credit": 20.0,
+              "accuracy": 0.666667,
+              "comparable_speakers": 6,
+              "constant_decisions": 4,
+              "speaker_mean": 0.666667,
+              "omit_one_range": [
+                0.545455,
+                0.772727
+              ],
+              "complete_rounds": 9,
+              "top_credit": 3.0
+            },
+            "player_mean": 0.638889
+          },
+          "v6": {
+            "brier": 0.216363,
+            "forced": {
+              "calls": 27,
+              "hits": 18,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.666667,
+              "false_alarms": 3,
+              "true": {
+                "calls": 21,
+                "hits": 15,
+                "groups": 6,
+                "precision": 0.714286,
+                "recall": 0.833333
+              },
+              "false": {
+                "calls": 6,
+                "hits": 3,
+                "groups": 4,
+                "precision": 0.5,
+                "recall": 0.333333
+              },
+              "missed_false": 6
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 27,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 30,
+              "wins": 21,
+              "ties": 0,
+              "credit": 21.0,
+              "accuracy": 0.7,
+              "comparable_speakers": 6,
+              "constant_decisions": 2,
+              "speaker_mean": 0.6875,
+              "omit_one_range": [
+                0.636364,
+                0.772727
+              ],
+              "complete_rounds": 9,
+              "top_credit": 4.0
+            },
+            "player_mean": 0.694444
+          },
+          "v6_no_size": {
+            "brier": 0.24152,
+            "forced": {
+              "calls": 27,
+              "hits": 18,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.666667,
+              "false_alarms": 7,
+              "true": {
+                "calls": 13,
+                "hits": 11,
+                "groups": 5,
+                "precision": 0.846154,
+                "recall": 0.611111
+              },
+              "false": {
+                "calls": 14,
+                "hits": 7,
+                "groups": 6,
+                "precision": 0.5,
+                "recall": 0.777778
+              },
+              "missed_false": 2
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 27,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 30,
+              "wins": 17,
+              "ties": 0,
+              "credit": 17.0,
+              "accuracy": 0.566667,
+              "comparable_speakers": 6,
+              "constant_decisions": 1,
+              "speaker_mean": 0.604167,
+              "omit_one_range": [
+                0.535714,
+                0.590909
+              ],
+              "complete_rounds": 9,
+              "top_credit": 4.0
+            },
+            "player_mean": 0.638889
+          },
+          "v6_size": {
+            "brier": 0.221459,
+            "forced": {
+              "calls": 27,
+              "hits": 18,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.666667,
+              "false_alarms": 0,
+              "true": {
+                "calls": 27,
+                "hits": 18,
+                "groups": 6,
+                "precision": 0.666667,
+                "recall": 1.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 9
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 27,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 30,
+              "wins": 21,
+              "ties": 0,
+              "credit": 21.0,
+              "accuracy": 0.7,
+              "comparable_speakers": 6,
+              "constant_decisions": 6,
+              "speaker_mean": 0.75,
+              "omit_one_range": [
+                0.590909,
+                0.818182
+              ],
+              "complete_rounds": 9,
+              "top_credit": 5.0
+            },
+            "player_mean": 0.666667
+          }
+        },
+        "v6_minus": {
+          "v5": {
+            "corrected": 7,
+            "regressed": 5,
+            "accuracy": {
+              "difference": 0.074074,
+              "interval": [
+                -0.125,
+                0.291667
+              ]
+            },
+            "brier": {
+              "difference": -0.057519,
+              "interval": [
+                -0.124219,
+                0.004622
+              ]
+            }
+          },
+          "v5_size": {
+            "corrected": 6,
+            "regressed": 5,
+            "accuracy": {
+              "difference": 0.037037,
+              "interval": [
+                -0.166667,
+                0.25
+              ]
+            },
+            "brier": {
+              "difference": -0.024521,
+              "interval": [
+                -0.04656,
+                0.003539
+              ]
+            }
+          },
+          "v6_no_size": {
+            "corrected": 4,
+            "regressed": 4,
+            "accuracy": {
+              "difference": 0.0,
+              "interval": [
+                -0.166667,
+                0.190476
+              ]
+            },
+            "brier": {
+              "difference": -0.025157,
+              "interval": [
+                -0.038851,
+                -0.012675
+              ]
+            }
+          },
+          "v6_size": {
+            "corrected": 3,
+            "regressed": 3,
+            "accuracy": {
+              "difference": 0.0,
+              "interval": [
+                -0.166667,
+                0.166667
+              ]
+            },
+            "brier": {
+              "difference": -0.005096,
+              "interval": [
+                -0.016951,
+                0.011688
+              ]
+            }
+          }
+        },
+        "productions": 2,
+        "omit_video_accuracy_difference_range": [
+          0.055556,
+          0.111111
+        ]
+      },
+      "speech": {
+        "speakers": 6,
+        "answers": 27,
+        "always_true_hits": 18,
+        "always_false_hits": 9,
+        "models": {
+          "v5": {
+            "brier": 0.247269,
+            "forced": {
+              "calls": 27,
+              "hits": 14,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.518519,
+              "false_alarms": 9,
+              "true": {
+                "calls": 13,
+                "hits": 9,
+                "groups": 5,
+                "precision": 0.692308,
+                "recall": 0.5
+              },
+              "false": {
+                "calls": 14,
+                "hits": 5,
+                "groups": 6,
+                "precision": 0.357143,
+                "recall": 0.555556
+              },
+              "missed_false": 4
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 27,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 30,
+              "wins": 21,
+              "ties": 0,
+              "credit": 21.0,
+              "accuracy": 0.7,
+              "comparable_speakers": 6,
+              "constant_decisions": 1,
+              "speaker_mean": 0.6875,
+              "omit_one_range": [
+                0.590909,
+                0.772727
+              ],
+              "complete_rounds": 9,
+              "top_credit": 5.0
+            },
+            "player_mean": 0.555556
+          },
+          "v5_size": {
+            "brier": 0.242956,
+            "forced": {
+              "calls": 27,
+              "hits": 17,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.62963,
+              "false_alarms": 7,
+              "true": {
+                "calls": 14,
+                "hits": 11,
+                "groups": 4,
+                "precision": 0.785714,
+                "recall": 0.611111
+              },
+              "false": {
+                "calls": 13,
+                "hits": 6,
+                "groups": 5,
+                "precision": 0.461538,
+                "recall": 0.666667
+              },
+              "missed_false": 3
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 27,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 30,
+              "wins": 20,
+              "ties": 0,
+              "credit": 20.0,
+              "accuracy": 0.666667,
+              "comparable_speakers": 6,
+              "constant_decisions": 3,
+              "speaker_mean": 0.729167,
+              "omit_one_range": [
+                0.545455,
+                0.772727
+              ],
+              "complete_rounds": 9,
+              "top_credit": 5.0
+            },
+            "player_mean": 0.638889
+          },
+          "v6": {
+            "brier": 0.22907,
+            "forced": {
+              "calls": 27,
+              "hits": 16,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.592593,
+              "false_alarms": 3,
+              "true": {
+                "calls": 23,
+                "hits": 15,
+                "groups": 6,
+                "precision": 0.652174,
+                "recall": 0.833333
+              },
+              "false": {
+                "calls": 4,
+                "hits": 1,
+                "groups": 1,
+                "precision": 0.25,
+                "recall": 0.111111
+              },
+              "missed_false": 8
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 27,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 30,
+              "wins": 17,
+              "ties": 0,
+              "credit": 17.0,
+              "accuracy": 0.566667,
+              "comparable_speakers": 6,
+              "constant_decisions": 5,
+              "speaker_mean": 0.541667,
+              "omit_one_range": [
+                0.409091,
+                0.636364
+              ],
+              "complete_rounds": 9,
+              "top_credit": 4.0
+            },
+            "player_mean": 0.611111
+          },
+          "v6_no_size": {
+            "brier": 0.259298,
+            "forced": {
+              "calls": 27,
+              "hits": 16,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.592593,
+              "false_alarms": 8,
+              "true": {
+                "calls": 13,
+                "hits": 10,
+                "groups": 5,
+                "precision": 0.769231,
+                "recall": 0.555556
+              },
+              "false": {
+                "calls": 14,
+                "hits": 6,
+                "groups": 6,
+                "precision": 0.428571,
+                "recall": 0.666667
+              },
+              "missed_false": 3
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 27,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 30,
+              "wins": 17,
+              "ties": 0,
+              "credit": 17.0,
+              "accuracy": 0.566667,
+              "comparable_speakers": 6,
+              "constant_decisions": 1,
+              "speaker_mean": 0.604167,
+              "omit_one_range": [
+                0.409091,
+                0.681818
+              ],
+              "complete_rounds": 9,
+              "top_credit": 5.0
+            },
+            "player_mean": 0.611111
+          },
+          "v6_size": {
+            "brier": 0.217108,
+            "forced": {
+              "calls": 27,
+              "hits": 18,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.666667,
+              "false_alarms": 0,
+              "true": {
+                "calls": 27,
+                "hits": 18,
+                "groups": 6,
+                "precision": 0.666667,
+                "recall": 1.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 9
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 27,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 30,
+              "wins": 20,
+              "ties": 0,
+              "credit": 20.0,
+              "accuracy": 0.666667,
+              "comparable_speakers": 6,
+              "constant_decisions": 6,
+              "speaker_mean": 0.666667,
+              "omit_one_range": [
+                0.545455,
+                0.727273
+              ],
+              "complete_rounds": 9,
+              "top_credit": 4.0
+            },
+            "player_mean": 0.666667
+          }
+        },
+        "v6_minus": {
+          "v5": {
+            "corrected": 6,
+            "regressed": 4,
+            "accuracy": {
+              "difference": 0.074074,
+              "interval": [
+                -0.095238,
+                0.233333
+              ]
+            },
+            "brier": {
+              "difference": -0.0182,
+              "interval": [
+                -0.061027,
+                0.013637
+              ]
+            }
+          },
+          "v5_size": {
+            "corrected": 4,
+            "regressed": 5,
+            "accuracy": {
+              "difference": -0.037037,
+              "interval": [
+                -0.222222,
+                0.148148
+              ]
+            },
+            "brier": {
+              "difference": -0.013886,
+              "interval": [
+                -0.041999,
+                0.012382
+              ]
+            }
+          },
+          "v6_no_size": {
+            "corrected": 5,
+            "regressed": 5,
+            "accuracy": {
+              "difference": 0.0,
+              "interval": [
+                -0.222222,
+                0.222222
+              ]
+            },
+            "brier": {
+              "difference": -0.030228,
+              "interval": [
+                -0.042001,
+                -0.015903
+              ]
+            }
+          },
+          "v6_size": {
+            "corrected": 1,
+            "regressed": 3,
+            "accuracy": {
+              "difference": -0.074074,
+              "interval": [
+                -0.2,
+                0.0
+              ]
+            },
+            "brier": {
+              "difference": 0.011962,
+              "interval": [
+                -0.012939,
+                0.031137
+              ]
+            }
+          }
+        },
+        "productions": 2,
+        "omit_video_accuracy_difference_range": [
+          0.0,
+          0.111111
+        ]
+      }
+    },
+    "single": {
+      "tracked": {
+        "speakers": 6,
+        "answers": 11,
+        "always_true_hits": 6,
+        "always_false_hits": 5,
+        "models": {
+          "v5_truth": {
+            "brier": 0.258973,
+            "forced": {
+              "calls": 11,
+              "hits": 6,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.545455,
+              "false_alarms": 4,
+              "true": {
+                "calls": 3,
+                "hits": 2,
+                "groups": 2,
+                "precision": 0.666667,
+                "recall": 0.333333
+              },
+              "false": {
+                "calls": 8,
+                "hits": 4,
+                "groups": 5,
+                "precision": 0.5,
+                "recall": 0.8
+              },
+              "missed_false": 1
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 11,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 5,
+              "wins": 3,
+              "ties": 0,
+              "credit": 3.0,
+              "accuracy": 0.6,
+              "comparable_speakers": 5,
+              "constant_decisions": 4,
+              "speaker_mean": 0.6,
+              "omit_one_range": [
+                0.5,
+                0.75
+              ],
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.5
+          },
+          "v5_size": {
+            "brier": 0.251745,
+            "forced": {
+              "calls": 11,
+              "hits": 6,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.545455,
+              "false_alarms": 4,
+              "true": {
+                "calls": 3,
+                "hits": 2,
+                "groups": 2,
+                "precision": 0.666667,
+                "recall": 0.333333
+              },
+              "false": {
+                "calls": 8,
+                "hits": 4,
+                "groups": 5,
+                "precision": 0.5,
+                "recall": 0.8
+              },
+              "missed_false": 1
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 11,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 5,
+              "wins": 3,
+              "ties": 0,
+              "credit": 3.0,
+              "accuracy": 0.6,
+              "comparable_speakers": 5,
+              "constant_decisions": 4,
+              "speaker_mean": 0.6,
+              "omit_one_range": [
+                0.5,
+                0.75
+              ],
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.5
+          },
+          "v6": {
+            "brier": 0.249421,
+            "forced": {
+              "calls": 11,
+              "hits": 6,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.545455,
+              "false_alarms": 2,
+              "true": {
+                "calls": 7,
+                "hits": 4,
+                "groups": 5,
+                "precision": 0.571429,
+                "recall": 0.666667
+              },
+              "false": {
+                "calls": 4,
+                "hits": 2,
+                "groups": 3,
+                "precision": 0.5,
+                "recall": 0.4
+              },
+              "missed_false": 3
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 11,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 5,
+              "wins": 4,
+              "ties": 0,
+              "credit": 4.0,
+              "accuracy": 0.8,
+              "comparable_speakers": 5,
+              "constant_decisions": 3,
+              "speaker_mean": 0.8,
+              "omit_one_range": [
+                0.75,
+                1.0
+              ],
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.583333
+          },
+          "v6_no_size": {
+            "brier": 0.260153,
+            "forced": {
+              "calls": 11,
+              "hits": 6,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.545455,
+              "false_alarms": 2,
+              "true": {
+                "calls": 7,
+                "hits": 4,
+                "groups": 5,
+                "precision": 0.571429,
+                "recall": 0.666667
+              },
+              "false": {
+                "calls": 4,
+                "hits": 2,
+                "groups": 3,
+                "precision": 0.5,
+                "recall": 0.4
+              },
+              "missed_false": 3
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 11,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 5,
+              "wins": 3,
+              "ties": 0,
+              "credit": 3.0,
+              "accuracy": 0.6,
+              "comparable_speakers": 5,
+              "constant_decisions": 3,
+              "speaker_mean": 0.6,
+              "omit_one_range": [
+                0.5,
+                0.75
+              ],
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.583333
+          },
+          "v6_size": {
+            "brier": 0.245805,
+            "forced": {
+              "calls": 11,
+              "hits": 6,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.545455,
+              "false_alarms": 1,
+              "true": {
+                "calls": 9,
+                "hits": 5,
+                "groups": 5,
+                "precision": 0.555556,
+                "recall": 0.833333
+              },
+              "false": {
+                "calls": 2,
+                "hits": 1,
+                "groups": 1,
+                "precision": 0.5,
+                "recall": 0.2
+              },
+              "missed_false": 4
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 11,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 5,
+              "wins": 2,
+              "ties": 0,
+              "credit": 2.0,
+              "accuracy": 0.4,
+              "comparable_speakers": 5,
+              "constant_decisions": 5,
+              "speaker_mean": 0.4,
+              "omit_one_range": [
+                0.25,
+                0.5
+              ],
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.583333
+          }
+        },
+        "v6_minus": {
+          "v5_truth": {
+            "corrected": 2,
+            "regressed": 2,
+            "accuracy": {
+              "difference": 0.0,
+              "interval": [
+                -0.25,
+                0.333333
+              ]
+            },
+            "brier": {
+              "difference": -0.009552,
+              "interval": [
+                -0.056726,
+                0.026083
+              ]
+            }
+          },
+          "v5_size": {
+            "corrected": 4,
+            "regressed": 4,
+            "accuracy": {
+              "difference": 0.0,
+              "interval": [
+                -0.333333,
+                0.4
+              ]
+            },
+            "brier": {
+              "difference": -0.002324,
+              "interval": [
+                -0.057193,
+                0.055345
+              ]
+            }
+          },
+          "v6_no_size": {
+            "corrected": 0,
+            "regressed": 0,
+            "accuracy": {
+              "difference": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "brier": {
+              "difference": -0.010732,
+              "interval": [
+                -0.024019,
+                0.002555
+              ]
+            }
+          },
+          "v6_size": {
+            "corrected": 2,
+            "regressed": 2,
+            "accuracy": {
+              "difference": 0.0,
+              "interval": [
+                -0.25,
+                0.25
+              ]
+            },
+            "brier": {
+              "difference": 0.003616,
+              "interval": [
+                -0.047266,
+                0.064807
+              ]
+            }
+          }
+        },
+        "productions": 3,
+        "omit_video_accuracy_difference_range": [
+          -0.166667,
+          0.111111
+        ]
+      },
+      "full": {
+        "speakers": 8,
+        "answers": 16,
+        "always_true_hits": 8,
+        "always_false_hits": 8,
+        "models": {
+          "v5_truth": {
+            "brier": 0.282863,
+            "forced": {
+              "calls": 16,
+              "hits": 8,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.5,
+              "false_alarms": 5,
+              "true": {
+                "calls": 6,
+                "hits": 3,
+                "groups": 4,
+                "precision": 0.5,
+                "recall": 0.375
+              },
+              "false": {
+                "calls": 10,
+                "hits": 5,
+                "groups": 6,
+                "precision": 0.5,
+                "recall": 0.625
+              },
+              "missed_false": 3
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 16,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 8,
+              "wins": 4,
+              "ties": 0,
+              "credit": 4.0,
+              "accuracy": 0.5,
+              "comparable_speakers": 8,
+              "constant_decisions": 6,
+              "speaker_mean": 0.5,
+              "omit_one_range": [
+                0.428571,
+                0.571429
+              ],
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.5
+          },
+          "v5_size": {
+            "brier": 0.251602,
+            "forced": {
+              "calls": 16,
+              "hits": 8,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.5,
+              "false_alarms": 5,
+              "true": {
+                "calls": 6,
+                "hits": 3,
+                "groups": 4,
+                "precision": 0.5,
+                "recall": 0.375
+              },
+              "false": {
+                "calls": 10,
+                "hits": 5,
+                "groups": 6,
+                "precision": 0.5,
+                "recall": 0.625
+              },
+              "missed_false": 3
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 16,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 8,
+              "wins": 4,
+              "ties": 0,
+              "credit": 4.0,
+              "accuracy": 0.5,
+              "comparable_speakers": 8,
+              "constant_decisions": 6,
+              "speaker_mean": 0.5,
+              "omit_one_range": [
+                0.428571,
+                0.571429
+              ],
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.5
+          },
+          "v6": {
+            "brier": 0.276076,
+            "forced": {
+              "calls": 16,
+              "hits": 9,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.5625,
+              "false_alarms": 2,
+              "true": {
+                "calls": 11,
+                "hits": 6,
+                "groups": 7,
+                "precision": 0.545455,
+                "recall": 0.75
+              },
+              "false": {
+                "calls": 5,
+                "hits": 3,
+                "groups": 4,
+                "precision": 0.6,
+                "recall": 0.375
+              },
+              "missed_false": 5
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 16,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 8,
+              "wins": 5,
+              "ties": 0,
+              "credit": 5.0,
+              "accuracy": 0.625,
+              "comparable_speakers": 8,
+              "constant_decisions": 5,
+              "speaker_mean": 0.625,
+              "omit_one_range": [
+                0.571429,
+                0.714286
+              ],
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.5625
+          },
+          "v6_no_size": {
+            "brier": 0.281041,
+            "forced": {
+              "calls": 16,
+              "hits": 9,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.5625,
+              "false_alarms": 2,
+              "true": {
+                "calls": 11,
+                "hits": 6,
+                "groups": 7,
+                "precision": 0.545455,
+                "recall": 0.75
+              },
+              "false": {
+                "calls": 5,
+                "hits": 3,
+                "groups": 4,
+                "precision": 0.6,
+                "recall": 0.375
+              },
+              "missed_false": 5
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 16,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 8,
+              "wins": 4,
+              "ties": 0,
+              "credit": 4.0,
+              "accuracy": 0.5,
+              "comparable_speakers": 8,
+              "constant_decisions": 5,
+              "speaker_mean": 0.5,
+              "omit_one_range": [
+                0.428571,
+                0.571429
+              ],
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.5625
+          },
+          "v6_size": {
+            "brier": 0.25966,
+            "forced": {
+              "calls": 16,
+              "hits": 8,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.5,
+              "false_alarms": 1,
+              "true": {
+                "calls": 14,
+                "hits": 7,
+                "groups": 7,
+                "precision": 0.5,
+                "recall": 0.875
+              },
+              "false": {
+                "calls": 2,
+                "hits": 1,
+                "groups": 1,
+                "precision": 0.5,
+                "recall": 0.125
+              },
+              "missed_false": 7
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 16,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 8,
+              "wins": 3,
+              "ties": 0,
+              "credit": 3.0,
+              "accuracy": 0.375,
+              "comparable_speakers": 8,
+              "constant_decisions": 8,
+              "speaker_mean": 0.375,
+              "omit_one_range": [
+                0.285714,
+                0.428571
+              ],
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.5
+          }
+        },
+        "v6_minus": {
+          "v5_truth": {
+            "corrected": 3,
+            "regressed": 2,
+            "accuracy": {
+              "difference": 0.0625,
+              "interval": [
+                -0.125,
+                0.25
+              ]
+            },
+            "brier": {
+              "difference": -0.006787,
+              "interval": [
+                -0.053148,
+                0.033173
+              ]
+            }
+          },
+          "v5_size": {
+            "corrected": 6,
+            "regressed": 5,
+            "accuracy": {
+              "difference": 0.0625,
+              "interval": [
+                -0.25,
+                0.375
+              ]
+            },
+            "brier": {
+              "difference": 0.024474,
+              "interval": [
+                -0.028427,
+                0.080748
+              ]
+            }
+          },
+          "v6_no_size": {
+            "corrected": 0,
+            "regressed": 0,
+            "accuracy": {
+              "difference": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "brier": {
+              "difference": -0.004965,
+              "interval": [
+                -0.017611,
+                0.009653
+              ]
+            }
+          },
+          "v6_size": {
+            "corrected": 3,
+            "regressed": 2,
+            "accuracy": {
+              "difference": 0.0625,
+              "interval": [
+                -0.125,
+                0.25
+              ]
+            },
+            "brier": {
+              "difference": 0.016416,
+              "interval": [
+                -0.037307,
+                0.071402
+              ]
+            }
+          }
+        },
+        "productions": 3,
+        "omit_video_accuracy_difference_range": [
+          0.0,
+          0.1
+        ]
+      },
+      "speech": {
+        "speakers": 8,
+        "answers": 16,
+        "always_true_hits": 8,
+        "always_false_hits": 8,
+        "models": {
+          "v5_truth": {
+            "brier": 0.269151,
+            "forced": {
+              "calls": 16,
+              "hits": 6,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.375,
+              "false_alarms": 6,
+              "true": {
+                "calls": 6,
+                "hits": 2,
+                "groups": 4,
+                "precision": 0.333333,
+                "recall": 0.25
+              },
+              "false": {
+                "calls": 10,
+                "hits": 4,
+                "groups": 6,
+                "precision": 0.4,
+                "recall": 0.5
+              },
+              "missed_false": 4
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 16,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 8,
+              "wins": 5,
+              "ties": 0,
+              "credit": 5.0,
+              "accuracy": 0.625,
+              "comparable_speakers": 8,
+              "constant_decisions": 6,
+              "speaker_mean": 0.625,
+              "omit_one_range": [
+                0.571429,
+                0.714286
+              ],
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.375
+          },
+          "v5_size": {
+            "brier": 0.250998,
+            "forced": {
+              "calls": 16,
+              "hits": 8,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.5,
+              "false_alarms": 5,
+              "true": {
+                "calls": 6,
+                "hits": 3,
+                "groups": 4,
+                "precision": 0.5,
+                "recall": 0.375
+              },
+              "false": {
+                "calls": 10,
+                "hits": 5,
+                "groups": 6,
+                "precision": 0.5,
+                "recall": 0.625
+              },
+              "missed_false": 3
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 16,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 8,
+              "wins": 4,
+              "ties": 0,
+              "credit": 4.0,
+              "accuracy": 0.5,
+              "comparable_speakers": 8,
+              "constant_decisions": 6,
+              "speaker_mean": 0.5,
+              "omit_one_range": [
+                0.428571,
+                0.571429
+              ],
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.5
+          },
+          "v6": {
+            "brier": 0.266693,
+            "forced": {
+              "calls": 16,
+              "hits": 8,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.5,
+              "false_alarms": 1,
+              "true": {
+                "calls": 14,
+                "hits": 7,
+                "groups": 7,
+                "precision": 0.5,
+                "recall": 0.875
+              },
+              "false": {
+                "calls": 2,
+                "hits": 1,
+                "groups": 1,
+                "precision": 0.5,
+                "recall": 0.125
+              },
+              "missed_false": 7
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 16,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 8,
+              "wins": 6,
+              "ties": 0,
+              "credit": 6.0,
+              "accuracy": 0.75,
+              "comparable_speakers": 8,
+              "constant_decisions": 8,
+              "speaker_mean": 0.75,
+              "omit_one_range": [
+                0.714286,
+                0.857143
+              ],
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.5
+          },
+          "v6_no_size": {
+            "brier": 0.23599,
+            "forced": {
+              "calls": 16,
+              "hits": 8,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.5,
+              "false_alarms": 3,
+              "true": {
+                "calls": 10,
+                "hits": 5,
+                "groups": 7,
+                "precision": 0.5,
+                "recall": 0.625
+              },
+              "false": {
+                "calls": 6,
+                "hits": 3,
+                "groups": 5,
+                "precision": 0.5,
+                "recall": 0.375
+              },
+              "missed_false": 5
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 16,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 8,
+              "wins": 6,
+              "ties": 0,
+              "credit": 6.0,
+              "accuracy": 0.75,
+              "comparable_speakers": 8,
+              "constant_decisions": 4,
+              "speaker_mean": 0.75,
+              "omit_one_range": [
+                0.714286,
+                0.857143
+              ],
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.5
+          },
+          "v6_size": {
+            "brier": 0.283921,
+            "forced": {
+              "calls": 16,
+              "hits": 8,
+              "abstain": 0,
+              "coverage": 1.0,
+              "accuracy": 0.5,
+              "false_alarms": 1,
+              "true": {
+                "calls": 14,
+                "hits": 7,
+                "groups": 7,
+                "precision": 0.5,
+                "recall": 0.875
+              },
+              "false": {
+                "calls": 2,
+                "hits": 1,
+                "groups": 1,
+                "precision": 0.5,
+                "recall": 0.125
+              },
+              "missed_false": 7
+            },
+            "at_90": {
+              "calls": 0,
+              "hits": 0,
+              "abstain": 16,
+              "coverage": 0.0,
+              "accuracy": null,
+              "false_alarms": 0,
+              "true": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "false": {
+                "calls": 0,
+                "hits": 0,
+                "groups": 0,
+                "precision": null,
+                "recall": 0.0
+              },
+              "missed_false": 0
+            },
+            "ranking": {
+              "pairs": 8,
+              "wins": 4,
+              "ties": 0,
+              "credit": 4.0,
+              "accuracy": 0.5,
+              "comparable_speakers": 8,
+              "constant_decisions": 8,
+              "speaker_mean": 0.5,
+              "omit_one_range": [
+                0.428571,
+                0.571429
+              ],
+              "complete_rounds": 0,
+              "top_credit": 0
+            },
+            "player_mean": 0.5
+          }
+        },
+        "v6_minus": {
+          "v5_truth": {
+            "corrected": 5,
+            "regressed": 3,
+            "accuracy": {
+              "difference": 0.125,
+              "interval": [
+                0.0,
+                0.3125
+              ]
+            },
+            "brier": {
+              "difference": -0.002459,
+              "interval": [
+                -0.042795,
+                0.033393
+              ]
+            }
+          },
+          "v5_size": {
+            "corrected": 4,
+            "regressed": 4,
+            "accuracy": {
+              "difference": 0.0,
+              "interval": [
+                -0.1875,
+                0.1875
+              ]
+            },
+            "brier": {
+              "difference": 0.015695,
+              "interval": [
+                -0.026002,
+                0.071919
+              ]
+            }
+          },
+          "v6_no_size": {
+            "corrected": 3,
+            "regressed": 3,
+            "accuracy": {
+              "difference": 0.0,
+              "interval": [
+                -0.25,
+                0.25
+              ]
+            },
+            "brier": {
+              "difference": 0.030703,
+              "interval": [
+                0.012225,
+                0.051695
+              ]
+            }
+          },
+          "v6_size": {
+            "corrected": 0,
+            "regressed": 0,
+            "accuracy": {
+              "difference": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "brier": {
+              "difference": -0.017228,
+              "interval": [
+                -0.044626,
+                0.016055
+              ]
+            }
+          }
+        },
+        "productions": 3,
+        "omit_video_accuracy_difference_range": [
+          0.0,
+          0.2
+        ]
+      }
+    }
+  }
+}

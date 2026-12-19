@@ -115,6 +115,8 @@ class TestTransfer(unittest.TestCase):
         mask = np.ones(len(rows), bool)
         mask[:2] = False
         report = t.summary(rows, out, mask)
+        small = t.summary(rows, out, np.arange(len(rows)) < 6)
+        self.assertIsNone(small["v6_minus"]["v5"]["brier"]["interval"])
         self.assertEqual(report["answers"], 10)
         self.assertEqual(report["productions"], 2)
         self.assertEqual(len(report["omit_video_accuracy_difference_range"]), 2)
