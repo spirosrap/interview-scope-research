@@ -1,0 +1,20 @@
+{
+  "supported": {
+    "items": 6,
+    "below_50": 5,
+    "above_50": 0,
+    "neutral": 1,
+    "missing": 0
+  },
+  "contradicted": {
+    "items": 6,
+    "below_50": 1,
+    "above_50": 0,
+    "neutral": 5,
+    "missing": 0
+  },
+  "estimates": 12,
+  "decisions": 6,
+  "coverage": 0.5,
+  "agreement_on_decisions": 0.8333333333333334
+}

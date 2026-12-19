@@ -94,3 +94,7 @@
 !/ASTRA_EFFORT.md
 !/astra_effort.json
 !/ASTRA_ESTIMATE_PLAN.md
+!/ASTRA_ESTIMATE.md
+!/astra_estimate.json
+!/astra_estimate.py
+!/test_astra_estimate.py
