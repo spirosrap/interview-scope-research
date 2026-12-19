@@ -21,3 +21,7 @@ The primary measure per language is the paired accuracy difference on tracked la
 Before extracting features or computing any new scores, the spoken reveals showed that all four opening stories were marked true. Other rounds involve tasting candy or guessing how something was made, which supply no label for a spoken description. With so few eligible descriptions, the two-reference comparisons may have no remaining targets.
 
 Add a separate comparison using the first true story as the single reference and the later picture description as the target. Apply the existing V5 truth-only mapping fitted at depth one and the existing V6 formula with that same single reference. Keep the V5 length and V6 diagnostic controls. This tests V5's known-true reference option. It cannot estimate personalized V5 accuracy. Keep the same tracking, small-sample suppression and reporting rules. Exclude rounds lacking an explicitly resolved spoken claim.
+
+## Additional language
+
+Before scoring, add three candidate French-language videos from three other channels. Use exactly the English trio rules and report separately. Transcribe in the spoken language with the same local engine. Keep the original language features, including the original word lists. Those lists have limited coverage in French. No replacement if a candidate has no usable rounds.
