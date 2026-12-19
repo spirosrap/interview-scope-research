@@ -1,0 +1,64 @@
+{
+  "pairs": 12,
+  "labels": {
+    "supported": 6,
+    "contradicted": 6
+  },
+  "medium": {
+    "usable": 12,
+    "failed": 0,
+    "decisions": 0,
+    "correct": 0,
+    "coverage": 0.0,
+    "accuracy": null,
+    "abstentions": {
+      "supported": 6,
+      "contradicted": 6
+    },
+    "false_alarms": 0,
+    "misses": 0,
+    "tokens": {
+      "input": 52445,
+      "output": 7077,
+      "reasoning": 104,
+      "cached": 0,
+      "total": 59522
+    },
+    "deleted": 12,
+    "median_response_seconds": 16.93,
+    "median_reasoning_tokens": 0.0,
+    "median_frames": 27.0
+  },
+  "max": {
+    "usable": 12,
+    "failed": 0,
+    "decisions": 0,
+    "correct": 0,
+    "coverage": 0.0,
+    "accuracy": null,
+    "abstentions": {
+      "supported": 6,
+      "contradicted": 6
+    },
+    "false_alarms": 0,
+    "misses": 0,
+    "tokens": {
+      "input": 257903,
+      "output": 50785,
+      "reasoning": 30705,
+      "cached": 0,
+      "total": 308688
+    },
+    "deleted": 12,
+    "median_response_seconds": 84.58,
+    "median_reasoning_tokens": 2825.0,
+    "median_frames": 101.0
+  },
+  "paired": {
+    "both_decided": 0,
+    "max_gains": 0,
+    "max_losses": 0,
+    "medium_accuracy": null,
+    "max_accuracy": null
+  }
+}

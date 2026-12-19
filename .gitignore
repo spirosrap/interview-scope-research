@@ -89,3 +89,7 @@
 !/test_astra_greek.py
 !/astra_greek.json
 !/ASTRA_EFFORT_PLAN.md
+!/astra_effort.py
+!/test_astra_effort.py
+!/ASTRA_EFFORT.md
+!/astra_effort.json
