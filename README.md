@@ -2,6 +2,8 @@
 
 Can agreement between face, movement, voice and language models make a behavioral label more reliable? This repository tests that question on held-out recordings. The code reports aggregate errors and how often it declines to classify an answer. It does not rate anyone's honesty.
 
+**V5 · Personalized calibration.** Revealing the first pair’s labels left accuracy at 28/60 in the controlled test and reduced it from 8/16 to 6/16 on the Greek games. Probability error did not improve. The 90% cutoff produced no calls. [Results and warm-up checks](CALIBRATION.md) · [Evaluation plan](CALIBRATION_PLAN.md).
+
 **V4 · Additional controlled speakers.** On ten speakers with entirely new movement data, V4 got **29/60 labels** and **15/30 pairs** right. Of 41 false calls, 21 were errors. Requiring agreement left 13 calls, seven correct. This extends an Indonesian study previously used for speech analysis. [Results and uncertainty](EXTENSION.md) · [Existing recordings and access requirements](RECORDINGS.md).
 
 **V4 · Within-speaker results.** Training on pairs of answers from the same person improved the ranking on the later Greek games from 7/17 to 9/17. Individual labels fell from 9/16 correct to 7/16. Even with the first round's answer key, the alternative method got only 8/16 right. [See the V4 comparison and its limits](WITHIN.md).
@@ -52,4 +54,4 @@ With the browser test dependencies described in the [study guide](STUDY.md), run
 
 ## Scope
 
-This is the public research companion to a local customization of [Interview Scope](https://github.com/jimclydegm/LieDetectorAstra6.3). It contains the V3 and V4 evaluations and reports. The application and the separate factual claim checker are outside this repository. No participant recordings, transcripts, individual outputs or model weights are distributed. Do not use these experiments to judge a person or make consequential decisions.
+This is the public research companion to a local customization of [Interview Scope](https://github.com/jimclydegm/LieDetectorAstra6.3). It contains the V3, V4 and V5 evaluations and reports. The application and the separate factual claim checker are outside this repository. No participant recordings, transcripts, individual outputs or model weights are distributed. Do not use these experiments to judge a person or make consequential decisions.

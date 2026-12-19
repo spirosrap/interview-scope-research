@@ -1,0 +1,4525 @@
+{
+  "primary": {
+    "answers": 60,
+    "speakers": 10,
+    "false_answers": 30,
+    "always_true_hits": 30,
+    "models": {
+      "unlabelled": {
+        "brier": 0.263237,
+        "ranking": {
+          "pairs": 30,
+          "wins": 15,
+          "ties": 0,
+          "credit": 15.0,
+          "accuracy": 0.5,
+          "comparable_speakers": 10,
+          "constant_decisions": 4,
+          "speaker_mean": 0.5,
+          "omit_one_range": [
+            0.444444,
+            0.555556
+          ]
+        },
+        "forced": {
+          "calls": 60,
+          "hits": 28,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.466667,
+          "false_alarms": 20,
+          "true": {
+            "calls": 22,
+            "hits": 10,
+            "groups": 7,
+            "precision": 0.454545,
+            "recall": 0.333333
+          },
+          "false": {
+            "calls": 38,
+            "hits": 18,
+            "groups": 9,
+            "precision": 0.473684,
+            "recall": 0.6
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 60,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          null,
+          {
+            "answers": 7,
+            "mean_score": 0.37805,
+            "observed": 0.428571
+          },
+          {
+            "answers": 43,
+            "mean_score": 0.511974,
+            "observed": 0.488372
+          },
+          {
+            "answers": 10,
+            "mean_score": 0.621792,
+            "observed": 0.6
+          },
+          null
+        ]
+      },
+      "personalized": {
+        "brier": 0.263515,
+        "ranking": {
+          "pairs": 30,
+          "wins": 17,
+          "ties": 0,
+          "credit": 17.0,
+          "accuracy": 0.566667,
+          "comparable_speakers": 10,
+          "constant_decisions": 6,
+          "speaker_mean": 0.566667,
+          "omit_one_range": [
+            0.518519,
+            0.62963
+          ]
+        },
+        "forced": {
+          "calls": 60,
+          "hits": 28,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.466667,
+          "false_alarms": 23,
+          "true": {
+            "calls": 16,
+            "hits": 7,
+            "groups": 5,
+            "precision": 0.4375,
+            "recall": 0.233333
+          },
+          "false": {
+            "calls": 44,
+            "hits": 21,
+            "groups": 9,
+            "precision": 0.477273,
+            "recall": 0.7
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 60,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          {
+            "answers": 6,
+            "mean_score": 0.154507,
+            "observed": 0.5
+          },
+          null,
+          {
+            "answers": 45,
+            "mean_score": 0.530807,
+            "observed": 0.511111
+          },
+          {
+            "answers": 9,
+            "mean_score": 0.651137,
+            "observed": 0.444444
+          },
+          null
+        ]
+      },
+      "direction_only": {
+        "brier": 0.252927,
+        "ranking": {
+          "pairs": 30,
+          "wins": 20,
+          "ties": 0,
+          "credit": 20.0,
+          "accuracy": 0.666667,
+          "comparable_speakers": 10,
+          "constant_decisions": 6,
+          "speaker_mean": 0.666667,
+          "omit_one_range": [
+            0.62963,
+            0.740741
+          ]
+        },
+        "forced": {
+          "calls": 60,
+          "hits": 34,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.566667,
+          "false_alarms": 19,
+          "true": {
+            "calls": 18,
+            "hits": 11,
+            "groups": 5,
+            "precision": 0.611111,
+            "recall": 0.366667
+          },
+          "false": {
+            "calls": 42,
+            "hits": 23,
+            "groups": 9,
+            "precision": 0.547619,
+            "recall": 0.766667
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 60,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          {
+            "answers": 6,
+            "mean_score": 0.169335,
+            "observed": 0.5
+          },
+          null,
+          {
+            "answers": 47,
+            "mean_score": 0.519017,
+            "observed": 0.468085
+          },
+          {
+            "answers": 7,
+            "mean_score": 0.628296,
+            "observed": 0.714286
+          },
+          null
+        ]
+      },
+      "truth_only": {
+        "brier": 0.260482,
+        "ranking": {
+          "pairs": 30,
+          "wins": 15,
+          "ties": 0,
+          "credit": 15.0,
+          "accuracy": 0.5,
+          "comparable_speakers": 10,
+          "constant_decisions": 1,
+          "speaker_mean": 0.5,
+          "omit_one_range": [
+            0.444444,
+            0.555556
+          ]
+        },
+        "forced": {
+          "calls": 60,
+          "hits": 27,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.45,
+          "false_alarms": 19,
+          "true": {
+            "calls": 25,
+            "hits": 11,
+            "groups": 9,
+            "precision": 0.44,
+            "recall": 0.366667
+          },
+          "false": {
+            "calls": 35,
+            "hits": 16,
+            "groups": 10,
+            "precision": 0.457143,
+            "recall": 0.533333
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 60,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          null,
+          {
+            "answers": 4,
+            "mean_score": 0.358031,
+            "observed": 0.75
+          },
+          {
+            "answers": 45,
+            "mean_score": 0.503784,
+            "observed": 0.488889
+          },
+          {
+            "answers": 11,
+            "mean_score": 0.618982,
+            "observed": 0.454545
+          },
+          null
+        ]
+      },
+      "length": {
+        "brier": 0.243781,
+        "ranking": {
+          "pairs": 30,
+          "wins": 15,
+          "ties": 0,
+          "credit": 15.0,
+          "accuracy": 0.5,
+          "comparable_speakers": 10,
+          "constant_decisions": 1,
+          "speaker_mean": 0.5,
+          "omit_one_range": [
+            0.444444,
+            0.518519
+          ]
+        },
+        "forced": {
+          "calls": 60,
+          "hits": 35,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.583333,
+          "false_alarms": 12,
+          "true": {
+            "calls": 31,
+            "hits": 18,
+            "groups": 10,
+            "precision": 0.580645,
+            "recall": 0.6
+          },
+          "false": {
+            "calls": 29,
+            "hits": 17,
+            "groups": 9,
+            "precision": 0.586207,
+            "recall": 0.566667
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 60,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          null,
+          {
+            "answers": 6,
+            "mean_score": 0.371509,
+            "observed": 0.5
+          },
+          {
+            "answers": 48,
+            "mean_score": 0.504154,
+            "observed": 0.479167
+          },
+          {
+            "answers": 6,
+            "mean_score": 0.644302,
+            "observed": 0.666667
+          },
+          null
+        ]
+      },
+      "constant": {
+        "brier": 0.25,
+        "ranking": {
+          "pairs": 30,
+          "wins": 0,
+          "ties": 30,
+          "credit": 15.0,
+          "accuracy": 0.5,
+          "comparable_speakers": 10,
+          "constant_decisions": 10,
+          "speaker_mean": 0.5,
+          "omit_one_range": [
+            0.5,
+            0.5
+          ]
+        },
+        "forced": {
+          "calls": 60,
+          "hits": 30,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.5,
+          "false_alarms": 0,
+          "true": {
+            "calls": 60,
+            "hits": 30,
+            "groups": 10,
+            "precision": 0.5,
+            "recall": 1.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 60,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          null,
+          null,
+          {
+            "answers": 60,
+            "mean_score": 0.5,
+            "observed": 0.5
+          },
+          null,
+          null
+        ]
+      }
+    },
+    "personalized_minus": {
+      "unlabelled": {
+        "difference": 0.000278,
+        "speaker_interval": [
+          -0.025973,
+          0.031147
+        ]
+      },
+      "constant": {
+        "difference": 0.013515,
+        "speaker_interval": [
+          -0.004089,
+          0.038114
+        ]
+      },
+      "length": {
+        "difference": 0.019734,
+        "speaker_interval": [
+          -0.008789,
+          0.0528
+        ]
+      }
+    }
+  },
+  "expanded": {
+    "answers": 90,
+    "speakers": 15,
+    "false_answers": 45,
+    "always_true_hits": 45,
+    "models": {
+      "unlabelled": {
+        "brier": 0.253472,
+        "ranking": {
+          "pairs": 45,
+          "wins": 25,
+          "ties": 0,
+          "credit": 25.0,
+          "accuracy": 0.555556,
+          "comparable_speakers": 15,
+          "constant_decisions": 4,
+          "speaker_mean": 0.555556,
+          "omit_one_range": [
+            0.52381,
+            0.595238
+          ]
+        },
+        "forced": {
+          "calls": 90,
+          "hits": 46,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.511111,
+          "false_alarms": 27,
+          "true": {
+            "calls": 35,
+            "hits": 18,
+            "groups": 12,
+            "precision": 0.514286,
+            "recall": 0.4
+          },
+          "false": {
+            "calls": 55,
+            "hits": 28,
+            "groups": 14,
+            "precision": 0.509091,
+            "recall": 0.622222
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 90,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          null,
+          {
+            "answers": 14,
+            "mean_score": 0.376474,
+            "observed": 0.357143
+          },
+          {
+            "answers": 61,
+            "mean_score": 0.510883,
+            "observed": 0.508197
+          },
+          {
+            "answers": 15,
+            "mean_score": 0.623538,
+            "observed": 0.6
+          },
+          null
+        ]
+      },
+      "personalized": {
+        "brier": 0.252983,
+        "ranking": {
+          "pairs": 45,
+          "wins": 26,
+          "ties": 0,
+          "credit": 26.0,
+          "accuracy": 0.577778,
+          "comparable_speakers": 15,
+          "constant_decisions": 6,
+          "speaker_mean": 0.577778,
+          "omit_one_range": [
+            0.547619,
+            0.619048
+          ]
+        },
+        "forced": {
+          "calls": 90,
+          "hits": 44,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.488889,
+          "false_alarms": 31,
+          "true": {
+            "calls": 29,
+            "hits": 14,
+            "groups": 10,
+            "precision": 0.482759,
+            "recall": 0.311111
+          },
+          "false": {
+            "calls": 61,
+            "hits": 30,
+            "groups": 14,
+            "precision": 0.491803,
+            "recall": 0.666667
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 90,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          {
+            "answers": 6,
+            "mean_score": 0.154507,
+            "observed": 0.5
+          },
+          {
+            "answers": 1,
+            "mean_score": 0.37288,
+            "observed": 0.0
+          },
+          {
+            "answers": 70,
+            "mean_score": 0.520966,
+            "observed": 0.5
+          },
+          {
+            "answers": 13,
+            "mean_score": 0.655905,
+            "observed": 0.538462
+          },
+          null
+        ]
+      },
+      "direction_only": {
+        "brier": 0.251663,
+        "ranking": {
+          "pairs": 45,
+          "wins": 27,
+          "ties": 0,
+          "credit": 27.0,
+          "accuracy": 0.6,
+          "comparable_speakers": 15,
+          "constant_decisions": 9,
+          "speaker_mean": 0.6,
+          "omit_one_range": [
+            0.571429,
+            0.642857
+          ]
+        },
+        "forced": {
+          "calls": 90,
+          "hits": 51,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.566667,
+          "false_alarms": 29,
+          "true": {
+            "calls": 26,
+            "hits": 16,
+            "groups": 7,
+            "precision": 0.615385,
+            "recall": 0.355556
+          },
+          "false": {
+            "calls": 64,
+            "hits": 35,
+            "groups": 14,
+            "precision": 0.546875,
+            "recall": 0.777778
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 90,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          {
+            "answers": 6,
+            "mean_score": 0.169335,
+            "observed": 0.5
+          },
+          null,
+          {
+            "answers": 75,
+            "mean_score": 0.520044,
+            "observed": 0.466667
+          },
+          {
+            "answers": 9,
+            "mean_score": 0.625406,
+            "observed": 0.777778
+          },
+          null
+        ]
+      },
+      "truth_only": {
+        "brier": 0.25531,
+        "ranking": {
+          "pairs": 45,
+          "wins": 25,
+          "ties": 0,
+          "credit": 25.0,
+          "accuracy": 0.555556,
+          "comparable_speakers": 15,
+          "constant_decisions": 2,
+          "speaker_mean": 0.555556,
+          "omit_one_range": [
+            0.52381,
+            0.595238
+          ]
+        },
+        "forced": {
+          "calls": 90,
+          "hits": 44,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.488889,
+          "false_alarms": 25,
+          "true": {
+            "calls": 41,
+            "hits": 20,
+            "groups": 14,
+            "precision": 0.487805,
+            "recall": 0.444444
+          },
+          "false": {
+            "calls": 49,
+            "hits": 24,
+            "groups": 14,
+            "precision": 0.489796,
+            "recall": 0.533333
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 90,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          null,
+          {
+            "answers": 8,
+            "mean_score": 0.3592,
+            "observed": 0.5
+          },
+          {
+            "answers": 62,
+            "mean_score": 0.493531,
+            "observed": 0.483871
+          },
+          {
+            "answers": 20,
+            "mean_score": 0.632266,
+            "observed": 0.55
+          },
+          null
+        ]
+      },
+      "length": {
+        "brier": 0.246179,
+        "ranking": {
+          "pairs": 45,
+          "wins": 23,
+          "ties": 0,
+          "credit": 23.0,
+          "accuracy": 0.511111,
+          "comparable_speakers": 15,
+          "constant_decisions": 1,
+          "speaker_mean": 0.511111,
+          "omit_one_range": [
+            0.47619,
+            0.52381
+          ]
+        },
+        "forced": {
+          "calls": 90,
+          "hits": 51,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.566667,
+          "false_alarms": 16,
+          "true": {
+            "calls": 52,
+            "hits": 29,
+            "groups": 15,
+            "precision": 0.557692,
+            "recall": 0.644444
+          },
+          "false": {
+            "calls": 38,
+            "hits": 22,
+            "groups": 14,
+            "precision": 0.578947,
+            "recall": 0.488889
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 90,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          null,
+          {
+            "answers": 15,
+            "mean_score": 0.3514,
+            "observed": 0.466667
+          },
+          {
+            "answers": 69,
+            "mean_score": 0.501386,
+            "observed": 0.492754
+          },
+          {
+            "answers": 6,
+            "mean_score": 0.644302,
+            "observed": 0.666667
+          },
+          null
+        ]
+      },
+      "constant": {
+        "brier": 0.25,
+        "ranking": {
+          "pairs": 45,
+          "wins": 0,
+          "ties": 45,
+          "credit": 22.5,
+          "accuracy": 0.5,
+          "comparable_speakers": 15,
+          "constant_decisions": 15,
+          "speaker_mean": 0.5,
+          "omit_one_range": [
+            0.5,
+            0.5
+          ]
+        },
+        "forced": {
+          "calls": 90,
+          "hits": 45,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.5,
+          "false_alarms": 0,
+          "true": {
+            "calls": 90,
+            "hits": 45,
+            "groups": 15,
+            "precision": 0.5,
+            "recall": 1.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 90,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          null,
+          null,
+          {
+            "answers": 90,
+            "mean_score": 0.5,
+            "observed": 0.5
+          },
+          null,
+          null
+        ]
+      }
+    },
+    "personalized_minus": {
+      "unlabelled": {
+        "difference": -0.00049,
+        "speaker_interval": [
+          -0.019671,
+          0.021222
+        ]
+      },
+      "constant": {
+        "difference": 0.002983,
+        "speaker_interval": [
+          -0.01896,
+          0.024951
+        ]
+      },
+      "length": {
+        "difference": 0.006803,
+        "speaker_interval": [
+          -0.022014,
+          0.036051
+        ]
+      }
+    }
+  },
+  "primary_matched": {
+    "answers": 14,
+    "speakers": 6,
+    "false_answers": 7,
+    "always_true_hits": 7,
+    "models": {
+      "unlabelled": {
+        "brier": 0.261511,
+        "ranking": {
+          "pairs": 7,
+          "wins": 3,
+          "ties": 0,
+          "credit": 3.0,
+          "accuracy": 0.428571,
+          "comparable_speakers": 6,
+          "constant_decisions": 6,
+          "speaker_mean": 0.5,
+          "omit_one_range": [
+            0.333333,
+            0.6
+          ]
+        },
+        "forced": {
+          "calls": 14,
+          "hits": 7,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.5,
+          "false_alarms": 5,
+          "true": {
+            "calls": 4,
+            "hits": 2,
+            "groups": 2,
+            "precision": 0.5,
+            "recall": 0.285714
+          },
+          "false": {
+            "calls": 10,
+            "hits": 5,
+            "groups": 4,
+            "precision": 0.5,
+            "recall": 0.714286
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 14,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          null,
+          {
+            "answers": 2,
+            "mean_score": 0.384485,
+            "observed": 0.5
+          },
+          {
+            "answers": 10,
+            "mean_score": 0.526562,
+            "observed": 0.5
+          },
+          {
+            "answers": 2,
+            "mean_score": 0.642585,
+            "observed": 0.5
+          },
+          null
+        ]
+      },
+      "personalized": {
+        "brier": 0.270141,
+        "ranking": {
+          "pairs": 7,
+          "wins": 3,
+          "ties": 0,
+          "credit": 3.0,
+          "accuracy": 0.428571,
+          "comparable_speakers": 6,
+          "constant_decisions": 5,
+          "speaker_mean": 0.5,
+          "omit_one_range": [
+            0.333333,
+            0.6
+          ]
+        },
+        "forced": {
+          "calls": 14,
+          "hits": 8,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.571429,
+          "false_alarms": 5,
+          "true": {
+            "calls": 3,
+            "hits": 2,
+            "groups": 2,
+            "precision": 0.666667,
+            "recall": 0.285714
+          },
+          "false": {
+            "calls": 11,
+            "hits": 6,
+            "groups": 5,
+            "precision": 0.545455,
+            "recall": 0.857143
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 14,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          {
+            "answers": 2,
+            "mean_score": 0.145487,
+            "observed": 0.5
+          },
+          null,
+          {
+            "answers": 9,
+            "mean_score": 0.535415,
+            "observed": 0.555556
+          },
+          {
+            "answers": 3,
+            "mean_score": 0.656592,
+            "observed": 0.333333
+          },
+          null
+        ]
+      },
+      "direction_only": {
+        "brier": 0.260228,
+        "ranking": {
+          "pairs": 7,
+          "wins": 5,
+          "ties": 0,
+          "credit": 5.0,
+          "accuracy": 0.714286,
+          "comparable_speakers": 6,
+          "constant_decisions": 6,
+          "speaker_mean": 0.833333,
+          "omit_one_range": [
+            0.666667,
+            1.0
+          ]
+        },
+        "forced": {
+          "calls": 14,
+          "hits": 7,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.5,
+          "false_alarms": 5,
+          "true": {
+            "calls": 4,
+            "hits": 2,
+            "groups": 2,
+            "precision": 0.5,
+            "recall": 0.285714
+          },
+          "false": {
+            "calls": 10,
+            "hits": 5,
+            "groups": 4,
+            "precision": 0.5,
+            "recall": 0.714286
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 14,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          {
+            "answers": 2,
+            "mean_score": 0.166843,
+            "observed": 0.5
+          },
+          null,
+          {
+            "answers": 10,
+            "mean_score": 0.51566,
+            "observed": 0.4
+          },
+          {
+            "answers": 2,
+            "mean_score": 0.620366,
+            "observed": 1.0
+          },
+          null
+        ]
+      },
+      "truth_only": {
+        "brier": 0.264863,
+        "ranking": {
+          "pairs": 7,
+          "wins": 3,
+          "ties": 0,
+          "credit": 3.0,
+          "accuracy": 0.428571,
+          "comparable_speakers": 6,
+          "constant_decisions": 3,
+          "speaker_mean": 0.5,
+          "omit_one_range": [
+            0.333333,
+            0.6
+          ]
+        },
+        "forced": {
+          "calls": 14,
+          "hits": 5,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.357143,
+          "false_alarms": 6,
+          "true": {
+            "calls": 4,
+            "hits": 1,
+            "groups": 3,
+            "precision": 0.25,
+            "recall": 0.142857
+          },
+          "false": {
+            "calls": 10,
+            "hits": 4,
+            "groups": 6,
+            "precision": 0.4,
+            "recall": 0.571429
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 14,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          null,
+          null,
+          {
+            "answers": 11,
+            "mean_score": 0.501065,
+            "observed": 0.545455
+          },
+          {
+            "answers": 3,
+            "mean_score": 0.629448,
+            "observed": 0.333333
+          },
+          null
+        ]
+      },
+      "length": {
+        "brier": 0.254486,
+        "ranking": {
+          "pairs": 7,
+          "wins": 2,
+          "ties": 0,
+          "credit": 2.0,
+          "accuracy": 0.285714,
+          "comparable_speakers": 6,
+          "constant_decisions": 5,
+          "speaker_mean": 0.333333,
+          "omit_one_range": [
+            0.166667,
+            0.4
+          ]
+        },
+        "forced": {
+          "calls": 14,
+          "hits": 6,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.428571,
+          "false_alarms": 3,
+          "true": {
+            "calls": 9,
+            "hits": 4,
+            "groups": 4,
+            "precision": 0.444444,
+            "recall": 0.571429
+          },
+          "false": {
+            "calls": 5,
+            "hits": 2,
+            "groups": 3,
+            "precision": 0.4,
+            "recall": 0.285714
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 14,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          null,
+          null,
+          {
+            "answers": 14,
+            "mean_score": 0.493173,
+            "observed": 0.5
+          },
+          null,
+          null
+        ]
+      },
+      "constant": {
+        "brier": 0.25,
+        "ranking": {
+          "pairs": 7,
+          "wins": 0,
+          "ties": 7,
+          "credit": 3.5,
+          "accuracy": 0.5,
+          "comparable_speakers": 6,
+          "constant_decisions": 6,
+          "speaker_mean": 0.5,
+          "omit_one_range": [
+            0.5,
+            0.5
+          ]
+        },
+        "forced": {
+          "calls": 14,
+          "hits": 7,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.5,
+          "false_alarms": 0,
+          "true": {
+            "calls": 14,
+            "hits": 7,
+            "groups": 6,
+            "precision": 0.5,
+            "recall": 1.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 14,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          null,
+          null,
+          {
+            "answers": 14,
+            "mean_score": 0.5,
+            "observed": 0.5
+          },
+          null,
+          null
+        ]
+      }
+    },
+    "personalized_minus": {
+      "unlabelled": {
+        "difference": 0.00863,
+        "speaker_interval": [
+          -0.013194,
+          0.043386
+        ]
+      },
+      "constant": {
+        "difference": 0.020141,
+        "speaker_interval": [
+          -0.020429,
+          0.068294
+        ]
+      },
+      "length": {
+        "difference": 0.015655,
+        "speaker_interval": [
+          -0.020232,
+          0.066842
+        ]
+      }
+    }
+  },
+  "greek": {
+    "answers": 16,
+    "speakers": 4,
+    "false_answers": 6,
+    "always_true_hits": 10,
+    "models": {
+      "unlabelled": {
+        "brier": 0.269789,
+        "ranking": {
+          "pairs": 17,
+          "wins": 9,
+          "ties": 0,
+          "credit": 9.0,
+          "accuracy": 0.529412,
+          "comparable_speakers": 3,
+          "constant_decisions": 2,
+          "speaker_mean": 0.402778,
+          "omit_one_range": [
+            0.222222,
+            0.642857
+          ],
+          "complete_rounds": 3,
+          "top_credit": 2.0
+        },
+        "forced": {
+          "calls": 16,
+          "hits": 8,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.5,
+          "false_alarms": 5,
+          "true": {
+            "calls": 8,
+            "hits": 5,
+            "groups": 3,
+            "precision": 0.625,
+            "recall": 0.5
+          },
+          "false": {
+            "calls": 8,
+            "hits": 3,
+            "groups": 2,
+            "precision": 0.375,
+            "recall": 0.5
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 16,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          null,
+          {
+            "answers": 1,
+            "mean_score": 0.390473,
+            "observed": 1.0
+          },
+          {
+            "answers": 9,
+            "mean_score": 0.471174,
+            "observed": 0.333333
+          },
+          {
+            "answers": 6,
+            "mean_score": 0.632722,
+            "observed": 0.333333
+          },
+          null
+        ]
+      },
+      "personalized": {
+        "brier": 0.280159,
+        "ranking": {
+          "pairs": 17,
+          "wins": 10,
+          "ties": 0,
+          "credit": 10.0,
+          "accuracy": 0.588235,
+          "comparable_speakers": 3,
+          "constant_decisions": 1,
+          "speaker_mean": 0.458333,
+          "omit_one_range": [
+            0.333333,
+            0.714286
+          ],
+          "complete_rounds": 3,
+          "top_credit": 3.0
+        },
+        "forced": {
+          "calls": 16,
+          "hits": 6,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.375,
+          "false_alarms": 7,
+          "true": {
+            "calls": 6,
+            "hits": 3,
+            "groups": 3,
+            "precision": 0.5,
+            "recall": 0.3
+          },
+          "false": {
+            "calls": 10,
+            "hits": 3,
+            "groups": 3,
+            "precision": 0.3,
+            "recall": 0.5
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 16,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          null,
+          null,
+          {
+            "answers": 11,
+            "mean_score": 0.513142,
+            "observed": 0.272727
+          },
+          {
+            "answers": 5,
+            "mean_score": 0.68852,
+            "observed": 0.6
+          },
+          null
+        ]
+      },
+      "direction_only": {
+        "brier": 0.265176,
+        "ranking": {
+          "pairs": 17,
+          "wins": 10,
+          "ties": 0,
+          "credit": 10.0,
+          "accuracy": 0.588235,
+          "comparable_speakers": 3,
+          "constant_decisions": 2,
+          "speaker_mean": 0.541667,
+          "omit_one_range": [
+            0.545455,
+            0.642857
+          ],
+          "complete_rounds": 3,
+          "top_credit": 2.0
+        },
+        "forced": {
+          "calls": 16,
+          "hits": 7,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.4375,
+          "false_alarms": 7,
+          "true": {
+            "calls": 5,
+            "hits": 3,
+            "groups": 2,
+            "precision": 0.6,
+            "recall": 0.3
+          },
+          "false": {
+            "calls": 11,
+            "hits": 4,
+            "groups": 3,
+            "precision": 0.363636,
+            "recall": 0.666667
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 16,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          null,
+          null,
+          {
+            "answers": 12,
+            "mean_score": 0.527358,
+            "observed": 0.25
+          },
+          {
+            "answers": 4,
+            "mean_score": 0.631148,
+            "observed": 0.75
+          },
+          null
+        ]
+      },
+      "truth_only": {
+        "brier": 0.288477,
+        "ranking": {
+          "pairs": 17,
+          "wins": 9,
+          "ties": 0,
+          "credit": 9.0,
+          "accuracy": 0.529412,
+          "comparable_speakers": 3,
+          "constant_decisions": 1,
+          "speaker_mean": 0.402778,
+          "omit_one_range": [
+            0.222222,
+            0.642857
+          ],
+          "complete_rounds": 3,
+          "top_credit": 2.0
+        },
+        "forced": {
+          "calls": 16,
+          "hits": 6,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.375,
+          "false_alarms": 8,
+          "true": {
+            "calls": 4,
+            "hits": 2,
+            "groups": 2,
+            "precision": 0.5,
+            "recall": 0.2
+          },
+          "false": {
+            "calls": 12,
+            "hits": 4,
+            "groups": 4,
+            "precision": 0.333333,
+            "recall": 0.666667
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 16,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          null,
+          null,
+          {
+            "answers": 8,
+            "mean_score": 0.496692,
+            "observed": 0.375
+          },
+          {
+            "answers": 8,
+            "mean_score": 0.660325,
+            "observed": 0.375
+          },
+          null
+        ]
+      },
+      "length": {
+        "brier": 0.25399,
+        "ranking": {
+          "pairs": 17,
+          "wins": 6,
+          "ties": 0,
+          "credit": 6.0,
+          "accuracy": 0.352941,
+          "comparable_speakers": 3,
+          "constant_decisions": 1,
+          "speaker_mean": 0.277778,
+          "omit_one_range": [
+            0.222222,
+            0.428571
+          ],
+          "complete_rounds": 3,
+          "top_credit": 1.0
+        },
+        "forced": {
+          "calls": 16,
+          "hits": 10,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.625,
+          "false_alarms": 3,
+          "true": {
+            "calls": 10,
+            "hits": 7,
+            "groups": 3,
+            "precision": 0.7,
+            "recall": 0.7
+          },
+          "false": {
+            "calls": 6,
+            "hits": 3,
+            "groups": 3,
+            "precision": 0.5,
+            "recall": 0.5
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 16,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          null,
+          null,
+          {
+            "answers": 16,
+            "mean_score": 0.504223,
+            "observed": 0.375
+          },
+          null,
+          null
+        ]
+      },
+      "constant": {
+        "brier": 0.236111,
+        "ranking": {
+          "pairs": 17,
+          "wins": 0,
+          "ties": 17,
+          "credit": 8.5,
+          "accuracy": 0.5,
+          "comparable_speakers": 3,
+          "constant_decisions": 3,
+          "speaker_mean": 0.5,
+          "omit_one_range": [
+            0.5,
+            0.5
+          ],
+          "complete_rounds": 3,
+          "top_credit": 1.0
+        },
+        "forced": {
+          "calls": 16,
+          "hits": 10,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.625,
+          "false_alarms": 0,
+          "true": {
+            "calls": 16,
+            "hits": 10,
+            "groups": 4,
+            "precision": 0.625,
+            "recall": 1.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 16,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          null,
+          {
+            "answers": 16,
+            "mean_score": 0.333333,
+            "observed": 0.375
+          },
+          null,
+          null,
+          null
+        ]
+      }
+    },
+    "personalized_minus": {
+      "unlabelled": {
+        "difference": 0.01037,
+        "speaker_interval": [
+          -0.005456,
+          0.034344
+        ]
+      },
+      "constant": {
+        "difference": 0.044047,
+        "speaker_interval": [
+          -0.009689,
+          0.062169
+        ]
+      },
+      "length": {
+        "difference": 0.026169,
+        "speaker_interval": [
+          0.008734,
+          0.065813
+        ]
+      }
+    }
+  },
+  "greek_all": {
+    "answers": 30,
+    "speakers": 4,
+    "false_answers": 10,
+    "always_true_hits": 20,
+    "models": {
+      "unlabelled": {
+        "brier": 0.248736,
+        "ranking": {
+          "pairs": 52,
+          "wins": 32,
+          "ties": 0,
+          "credit": 32.0,
+          "accuracy": 0.615385,
+          "comparable_speakers": 4,
+          "constant_decisions": 1,
+          "speaker_mean": 0.635417,
+          "omit_one_range": [
+            0.568182,
+            0.676471
+          ],
+          "complete_rounds": 10,
+          "top_credit": 5.0
+        },
+        "forced": {
+          "calls": 30,
+          "hits": 17,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.566667,
+          "false_alarms": 8,
+          "true": {
+            "calls": 17,
+            "hits": 12,
+            "groups": 3,
+            "precision": 0.705882,
+            "recall": 0.6
+          },
+          "false": {
+            "calls": 13,
+            "hits": 5,
+            "groups": 4,
+            "precision": 0.384615,
+            "recall": 0.5
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 30,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          null,
+          {
+            "answers": 6,
+            "mean_score": 0.366156,
+            "observed": 0.333333
+          },
+          {
+            "answers": 18,
+            "mean_score": 0.488224,
+            "observed": 0.333333
+          },
+          {
+            "answers": 6,
+            "mean_score": 0.632722,
+            "observed": 0.333333
+          },
+          null
+        ]
+      },
+      "personalized": {
+        "brier": 0.260017,
+        "ranking": {
+          "pairs": 52,
+          "wins": 29,
+          "ties": 0,
+          "credit": 29.0,
+          "accuracy": 0.557692,
+          "comparable_speakers": 4,
+          "constant_decisions": 1,
+          "speaker_mean": 0.59375,
+          "omit_one_range": [
+            0.5,
+            0.617647
+          ],
+          "complete_rounds": 10,
+          "top_credit": 5.0
+        },
+        "forced": {
+          "calls": 30,
+          "hits": 15,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.5,
+          "false_alarms": 10,
+          "true": {
+            "calls": 15,
+            "hits": 10,
+            "groups": 3,
+            "precision": 0.666667,
+            "recall": 0.5
+          },
+          "false": {
+            "calls": 15,
+            "hits": 5,
+            "groups": 4,
+            "precision": 0.333333,
+            "recall": 0.5
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 30,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          null,
+          {
+            "answers": 3,
+            "mean_score": 0.338375,
+            "observed": 0.333333
+          },
+          {
+            "answers": 21,
+            "mean_score": 0.506627,
+            "observed": 0.238095
+          },
+          {
+            "answers": 6,
+            "mean_score": 0.677893,
+            "observed": 0.666667
+          },
+          null
+        ]
+      },
+      "direction_only": {
+        "brier": 0.264789,
+        "ranking": {
+          "pairs": 52,
+          "wins": 25,
+          "ties": 0,
+          "credit": 25.0,
+          "accuracy": 0.480769,
+          "comparable_speakers": 4,
+          "constant_decisions": 2,
+          "speaker_mean": 0.503472,
+          "omit_one_range": [
+            0.454545,
+            0.529412
+          ],
+          "complete_rounds": 10,
+          "top_credit": 5.0
+        },
+        "forced": {
+          "calls": 30,
+          "hits": 13,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.433333,
+          "false_alarms": 14,
+          "true": {
+            "calls": 9,
+            "hits": 6,
+            "groups": 2,
+            "precision": 0.666667,
+            "recall": 0.3
+          },
+          "false": {
+            "calls": 21,
+            "hits": 7,
+            "groups": 4,
+            "precision": 0.333333,
+            "recall": 0.7
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 30,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          null,
+          null,
+          {
+            "answers": 24,
+            "mean_score": 0.512736,
+            "observed": 0.25
+          },
+          {
+            "answers": 6,
+            "mean_score": 0.627822,
+            "observed": 0.666667
+          },
+          null
+        ]
+      },
+      "truth_only": {
+        "brier": 0.269367,
+        "ranking": {
+          "pairs": 52,
+          "wins": 32,
+          "ties": 0,
+          "credit": 32.0,
+          "accuracy": 0.615385,
+          "comparable_speakers": 4,
+          "constant_decisions": 1,
+          "speaker_mean": 0.635417,
+          "omit_one_range": [
+            0.568182,
+            0.676471
+          ],
+          "complete_rounds": 10,
+          "top_credit": 5.0
+        },
+        "forced": {
+          "calls": 30,
+          "hits": 15,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.5,
+          "false_alarms": 12,
+          "true": {
+            "calls": 11,
+            "hits": 8,
+            "groups": 3,
+            "precision": 0.727273,
+            "recall": 0.4
+          },
+          "false": {
+            "calls": 19,
+            "hits": 7,
+            "groups": 4,
+            "precision": 0.368421,
+            "recall": 0.7
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 30,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          null,
+          {
+            "answers": 1,
+            "mean_score": 0.369576,
+            "observed": 1.0
+          },
+          {
+            "answers": 19,
+            "mean_score": 0.498845,
+            "observed": 0.263158
+          },
+          {
+            "answers": 10,
+            "mean_score": 0.652351,
+            "observed": 0.4
+          },
+          null
+        ]
+      },
+      "length": {
+        "brier": 0.248735,
+        "ranking": {
+          "pairs": 52,
+          "wins": 21,
+          "ties": 1,
+          "credit": 21.5,
+          "accuracy": 0.413462,
+          "comparable_speakers": 4,
+          "constant_decisions": 1,
+          "speaker_mean": 0.4375,
+          "omit_one_range": [
+            0.294118,
+            0.573529
+          ],
+          "complete_rounds": 10,
+          "top_credit": 2.0
+        },
+        "forced": {
+          "calls": 30,
+          "hits": 19,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.633333,
+          "false_alarms": 4,
+          "true": {
+            "calls": 23,
+            "hits": 16,
+            "groups": 4,
+            "precision": 0.695652,
+            "recall": 0.8
+          },
+          "false": {
+            "calls": 7,
+            "hits": 3,
+            "groups": 3,
+            "precision": 0.428571,
+            "recall": 0.3
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 30,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          null,
+          {
+            "answers": 1,
+            "mean_score": 0.385262,
+            "observed": 1.0
+          },
+          {
+            "answers": 29,
+            "mean_score": 0.484825,
+            "observed": 0.310345
+          },
+          null,
+          null
+        ]
+      },
+      "constant": {
+        "brier": 0.222222,
+        "ranking": {
+          "pairs": 52,
+          "wins": 0,
+          "ties": 52,
+          "credit": 26.0,
+          "accuracy": 0.5,
+          "comparable_speakers": 4,
+          "constant_decisions": 4,
+          "speaker_mean": 0.5,
+          "omit_one_range": [
+            0.5,
+            0.5
+          ],
+          "complete_rounds": 10,
+          "top_credit": 3.333333
+        },
+        "forced": {
+          "calls": 30,
+          "hits": 20,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.666667,
+          "false_alarms": 0,
+          "true": {
+            "calls": 30,
+            "hits": 20,
+            "groups": 4,
+            "precision": 0.666667,
+            "recall": 1.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 30,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          null,
+          {
+            "answers": 30,
+            "mean_score": 0.333333,
+            "observed": 0.333333
+          },
+          null,
+          null,
+          null
+        ]
+      }
+    },
+    "personalized_minus": {
+      "unlabelled": {
+        "difference": 0.011281,
+        "speaker_interval": [
+          -0.000638,
+          0.0232
+        ]
+      },
+      "constant": {
+        "difference": 0.037795,
+        "speaker_interval": [
+          0.023603,
+          0.059082
+        ]
+      },
+      "length": {
+        "difference": 0.011282,
+        "speaker_interval": [
+          -0.006614,
+          0.030521
+        ]
+      }
+    }
+  },
+  "item4_depth_1": {
+    "answers": 20,
+    "speakers": 10,
+    "false_answers": 10,
+    "always_true_hits": 10,
+    "models": {
+      "unlabelled": {
+        "brier": 0.243046,
+        "ranking": {
+          "pairs": 10,
+          "wins": 7,
+          "ties": 0,
+          "credit": 7.0,
+          "accuracy": 0.7,
+          "comparable_speakers": 10,
+          "constant_decisions": 7,
+          "speaker_mean": 0.7,
+          "omit_one_range": [
+            0.666667,
+            0.777778
+          ]
+        },
+        "forced": {
+          "calls": 20,
+          "hits": 11,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.55,
+          "false_alarms": 5,
+          "true": {
+            "calls": 9,
+            "hits": 5,
+            "groups": 6,
+            "precision": 0.555556,
+            "recall": 0.5
+          },
+          "false": {
+            "calls": 11,
+            "hits": 6,
+            "groups": 7,
+            "precision": 0.545455,
+            "recall": 0.6
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 20,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          null,
+          {
+            "answers": 2,
+            "mean_score": 0.374379,
+            "observed": 0.0
+          },
+          {
+            "answers": 15,
+            "mean_score": 0.493561,
+            "observed": 0.466667
+          },
+          {
+            "answers": 3,
+            "mean_score": 0.615209,
+            "observed": 1.0
+          },
+          null
+        ]
+      },
+      "personalized": {
+        "brier": 0.264832,
+        "ranking": {
+          "pairs": 10,
+          "wins": 6,
+          "ties": 0,
+          "credit": 6.0,
+          "accuracy": 0.6,
+          "comparable_speakers": 10,
+          "constant_decisions": 9,
+          "speaker_mean": 0.6,
+          "omit_one_range": [
+            0.555556,
+            0.666667
+          ]
+        },
+        "forced": {
+          "calls": 20,
+          "hits": 9,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.45,
+          "false_alarms": 8,
+          "true": {
+            "calls": 5,
+            "hits": 2,
+            "groups": 3,
+            "precision": 0.4,
+            "recall": 0.2
+          },
+          "false": {
+            "calls": 15,
+            "hits": 7,
+            "groups": 8,
+            "precision": 0.466667,
+            "recall": 0.7
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 20,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          {
+            "answers": 2,
+            "mean_score": 0.149132,
+            "observed": 0.5
+          },
+          null,
+          {
+            "answers": 16,
+            "mean_score": 0.534184,
+            "observed": 0.5
+          },
+          {
+            "answers": 2,
+            "mean_score": 0.662215,
+            "observed": 0.5
+          },
+          null
+        ]
+      },
+      "direction_only": {
+        "brier": 0.274205,
+        "ranking": {
+          "pairs": 10,
+          "wins": 3,
+          "ties": 0,
+          "credit": 3.0,
+          "accuracy": 0.3,
+          "comparable_speakers": 10,
+          "constant_decisions": 7,
+          "speaker_mean": 0.3,
+          "omit_one_range": [
+            0.222222,
+            0.333333
+          ]
+        },
+        "forced": {
+          "calls": 20,
+          "hits": 9,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.45,
+          "false_alarms": 8,
+          "true": {
+            "calls": 5,
+            "hits": 2,
+            "groups": 4,
+            "precision": 0.4,
+            "recall": 0.2
+          },
+          "false": {
+            "calls": 15,
+            "hits": 7,
+            "groups": 9,
+            "precision": 0.466667,
+            "recall": 0.7
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 20,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          {
+            "answers": 2,
+            "mean_score": 0.172725,
+            "observed": 0.5
+          },
+          null,
+          {
+            "answers": 15,
+            "mean_score": 0.52736,
+            "observed": 0.533333
+          },
+          {
+            "answers": 3,
+            "mean_score": 0.630791,
+            "observed": 0.333333
+          },
+          null
+        ]
+      },
+      "truth_only": {
+        "brier": 0.239954,
+        "ranking": {
+          "pairs": 10,
+          "wins": 7,
+          "ties": 0,
+          "credit": 7.0,
+          "accuracy": 0.7,
+          "comparable_speakers": 10,
+          "constant_decisions": 4,
+          "speaker_mean": 0.7,
+          "omit_one_range": [
+            0.666667,
+            0.777778
+          ]
+        },
+        "forced": {
+          "calls": 20,
+          "hits": 12,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.6,
+          "false_alarms": 4,
+          "true": {
+            "calls": 10,
+            "hits": 6,
+            "groups": 8,
+            "precision": 0.6,
+            "recall": 0.6
+          },
+          "false": {
+            "calls": 10,
+            "hits": 6,
+            "groups": 8,
+            "precision": 0.6,
+            "recall": 0.6
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 20,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          null,
+          {
+            "answers": 2,
+            "mean_score": 0.359989,
+            "observed": 0.5
+          },
+          {
+            "answers": 17,
+            "mean_score": 0.51158,
+            "observed": 0.470588
+          },
+          {
+            "answers": 1,
+            "mean_score": 0.63152,
+            "observed": 1.0
+          },
+          null
+        ]
+      },
+      "length": {
+        "brier": 0.183729,
+        "ranking": {
+          "pairs": 10,
+          "wins": 9,
+          "ties": 0,
+          "credit": 9.0,
+          "accuracy": 0.9,
+          "comparable_speakers": 10,
+          "constant_decisions": 2,
+          "speaker_mean": 0.9,
+          "omit_one_range": [
+            0.888889,
+            1.0
+          ]
+        },
+        "forced": {
+          "calls": 20,
+          "hits": 18,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.9,
+          "false_alarms": 1,
+          "true": {
+            "calls": 10,
+            "hits": 9,
+            "groups": 9,
+            "precision": 0.9,
+            "recall": 0.9
+          },
+          "false": {
+            "calls": 10,
+            "hits": 9,
+            "groups": 9,
+            "precision": 0.9,
+            "recall": 0.9
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 20,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          null,
+          {
+            "answers": 4,
+            "mean_score": 0.383473,
+            "observed": 0.25
+          },
+          {
+            "answers": 12,
+            "mean_score": 0.511424,
+            "observed": 0.416667
+          },
+          {
+            "answers": 4,
+            "mean_score": 0.646076,
+            "observed": 1.0
+          },
+          null
+        ]
+      },
+      "constant": {
+        "brier": 0.25,
+        "ranking": {
+          "pairs": 10,
+          "wins": 0,
+          "ties": 10,
+          "credit": 5.0,
+          "accuracy": 0.5,
+          "comparable_speakers": 10,
+          "constant_decisions": 10,
+          "speaker_mean": 0.5,
+          "omit_one_range": [
+            0.5,
+            0.5
+          ]
+        },
+        "forced": {
+          "calls": 20,
+          "hits": 10,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.5,
+          "false_alarms": 0,
+          "true": {
+            "calls": 20,
+            "hits": 10,
+            "groups": 10,
+            "precision": 0.5,
+            "recall": 1.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 20,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          null,
+          null,
+          {
+            "answers": 20,
+            "mean_score": 0.5,
+            "observed": 0.5
+          },
+          null,
+          null
+        ]
+      }
+    },
+    "personalized_minus": {
+      "unlabelled": {
+        "difference": 0.021786,
+        "speaker_interval": [
+          0.002882,
+          0.046894
+        ]
+      },
+      "constant": {
+        "difference": 0.014832,
+        "speaker_interval": [
+          -0.00467,
+          0.039941
+        ]
+      },
+      "length": {
+        "difference": 0.081103,
+        "speaker_interval": [
+          0.053511,
+          0.110223
+        ]
+      }
+    }
+  },
+  "item4_depth_2": {
+    "answers": 20,
+    "speakers": 10,
+    "false_answers": 10,
+    "always_true_hits": 10,
+    "models": {
+      "unlabelled": {
+        "brier": 0.233495,
+        "ranking": {
+          "pairs": 10,
+          "wins": 7,
+          "ties": 0,
+          "credit": 7.0,
+          "accuracy": 0.7,
+          "comparable_speakers": 10,
+          "constant_decisions": 7,
+          "speaker_mean": 0.7,
+          "omit_one_range": [
+            0.666667,
+            0.777778
+          ]
+        },
+        "forced": {
+          "calls": 20,
+          "hits": 11,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.55,
+          "false_alarms": 4,
+          "true": {
+            "calls": 11,
+            "hits": 6,
+            "groups": 7,
+            "precision": 0.545455,
+            "recall": 0.6
+          },
+          "false": {
+            "calls": 9,
+            "hits": 5,
+            "groups": 6,
+            "precision": 0.555556,
+            "recall": 0.5
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 20,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          null,
+          {
+            "answers": 6,
+            "mean_score": 0.368669,
+            "observed": 0.5
+          },
+          {
+            "answers": 12,
+            "mean_score": 0.502832,
+            "observed": 0.416667
+          },
+          {
+            "answers": 2,
+            "mean_score": 0.630786,
+            "observed": 1.0
+          },
+          null
+        ]
+      },
+      "personalized": {
+        "brier": 0.252567,
+        "ranking": {
+          "pairs": 10,
+          "wins": 7,
+          "ties": 0,
+          "credit": 7.0,
+          "accuracy": 0.7,
+          "comparable_speakers": 10,
+          "constant_decisions": 6,
+          "speaker_mean": 0.7,
+          "omit_one_range": [
+            0.666667,
+            0.777778
+          ]
+        },
+        "forced": {
+          "calls": 20,
+          "hits": 12,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.6,
+          "false_alarms": 5,
+          "true": {
+            "calls": 8,
+            "hits": 5,
+            "groups": 6,
+            "precision": 0.625,
+            "recall": 0.5
+          },
+          "false": {
+            "calls": 12,
+            "hits": 7,
+            "groups": 8,
+            "precision": 0.583333,
+            "recall": 0.7
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 20,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          {
+            "answers": 2,
+            "mean_score": 0.147796,
+            "observed": 0.5
+          },
+          null,
+          {
+            "answers": 15,
+            "mean_score": 0.514321,
+            "observed": 0.466667
+          },
+          {
+            "answers": 3,
+            "mean_score": 0.632137,
+            "observed": 0.666667
+          },
+          null
+        ]
+      },
+      "direction_only": {
+        "brier": 0.271002,
+        "ranking": {
+          "pairs": 10,
+          "wins": 4,
+          "ties": 0,
+          "credit": 4.0,
+          "accuracy": 0.4,
+          "comparable_speakers": 10,
+          "constant_decisions": 9,
+          "speaker_mean": 0.4,
+          "omit_one_range": [
+            0.333333,
+            0.444444
+          ]
+        },
+        "forced": {
+          "calls": 20,
+          "hits": 9,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.45,
+          "false_alarms": 9,
+          "true": {
+            "calls": 3,
+            "hits": 1,
+            "groups": 2,
+            "precision": 0.333333,
+            "recall": 0.1
+          },
+          "false": {
+            "calls": 17,
+            "hits": 8,
+            "groups": 9,
+            "precision": 0.470588,
+            "recall": 0.8
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 20,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          {
+            "answers": 1,
+            "mean_score": 0.167861,
+            "observed": 0.0
+          },
+          {
+            "answers": 1,
+            "mean_score": 0.222558,
+            "observed": 1.0
+          },
+          {
+            "answers": 16,
+            "mean_score": 0.536897,
+            "observed": 0.5
+          },
+          {
+            "answers": 2,
+            "mean_score": 0.679568,
+            "observed": 0.5
+          },
+          null
+        ]
+      },
+      "truth_only": {
+        "brier": 0.234925,
+        "ranking": {
+          "pairs": 10,
+          "wins": 7,
+          "ties": 0,
+          "credit": 7.0,
+          "accuracy": 0.7,
+          "comparable_speakers": 10,
+          "constant_decisions": 6,
+          "speaker_mean": 0.7,
+          "omit_one_range": [
+            0.666667,
+            0.777778
+          ]
+        },
+        "forced": {
+          "calls": 20,
+          "hits": 12,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.6,
+          "false_alarms": 3,
+          "true": {
+            "calls": 12,
+            "hits": 7,
+            "groups": 8,
+            "precision": 0.583333,
+            "recall": 0.7
+          },
+          "false": {
+            "calls": 8,
+            "hits": 5,
+            "groups": 6,
+            "precision": 0.625,
+            "recall": 0.5
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 20,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          null,
+          {
+            "answers": 5,
+            "mean_score": 0.327593,
+            "observed": 0.4
+          },
+          {
+            "answers": 13,
+            "mean_score": 0.495914,
+            "observed": 0.461538
+          },
+          {
+            "answers": 2,
+            "mean_score": 0.650198,
+            "observed": 1.0
+          },
+          null
+        ]
+      },
+      "length": {
+        "brier": 0.151445,
+        "ranking": {
+          "pairs": 10,
+          "wins": 9,
+          "ties": 0,
+          "credit": 9.0,
+          "accuracy": 0.9,
+          "comparable_speakers": 10,
+          "constant_decisions": 1,
+          "speaker_mean": 0.9,
+          "omit_one_range": [
+            0.888889,
+            1.0
+          ]
+        },
+        "forced": {
+          "calls": 20,
+          "hits": 19,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.95,
+          "false_alarms": 0,
+          "true": {
+            "calls": 11,
+            "hits": 10,
+            "groups": 10,
+            "precision": 0.909091,
+            "recall": 1.0
+          },
+          "false": {
+            "calls": 9,
+            "hits": 9,
+            "groups": 9,
+            "precision": 1.0,
+            "recall": 0.9
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 20,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          null,
+          {
+            "answers": 6,
+            "mean_score": 0.302479,
+            "observed": 0.166667
+          },
+          {
+            "answers": 7,
+            "mean_score": 0.474942,
+            "observed": 0.285714
+          },
+          {
+            "answers": 7,
+            "mean_score": 0.675883,
+            "observed": 1.0
+          },
+          null
+        ]
+      },
+      "constant": {
+        "brier": 0.25,
+        "ranking": {
+          "pairs": 10,
+          "wins": 0,
+          "ties": 10,
+          "credit": 5.0,
+          "accuracy": 0.5,
+          "comparable_speakers": 10,
+          "constant_decisions": 10,
+          "speaker_mean": 0.5,
+          "omit_one_range": [
+            0.5,
+            0.5
+          ]
+        },
+        "forced": {
+          "calls": 20,
+          "hits": 10,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.5,
+          "false_alarms": 0,
+          "true": {
+            "calls": 20,
+            "hits": 10,
+            "groups": 10,
+            "precision": 0.5,
+            "recall": 1.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 20,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          null,
+          null,
+          {
+            "answers": 20,
+            "mean_score": 0.5,
+            "observed": 0.5
+          },
+          null,
+          null
+        ]
+      }
+    },
+    "personalized_minus": {
+      "unlabelled": {
+        "difference": 0.019072,
+        "speaker_interval": [
+          0.002353,
+          0.041599
+        ]
+      },
+      "constant": {
+        "difference": 0.002567,
+        "speaker_interval": [
+          -0.024717,
+          0.031168
+        ]
+      },
+      "length": {
+        "difference": 0.101122,
+        "speaker_interval": [
+          0.06406,
+          0.138189
+        ]
+      }
+    }
+  },
+  "item4_depth_3": {
+    "answers": 20,
+    "speakers": 10,
+    "false_answers": 10,
+    "always_true_hits": 10,
+    "models": {
+      "unlabelled": {
+        "brier": 0.231839,
+        "ranking": {
+          "pairs": 10,
+          "wins": 7,
+          "ties": 0,
+          "credit": 7.0,
+          "accuracy": 0.7,
+          "comparable_speakers": 10,
+          "constant_decisions": 6,
+          "speaker_mean": 0.7,
+          "omit_one_range": [
+            0.666667,
+            0.777778
+          ]
+        },
+        "forced": {
+          "calls": 20,
+          "hits": 12,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.6,
+          "false_alarms": 3,
+          "true": {
+            "calls": 12,
+            "hits": 7,
+            "groups": 8,
+            "precision": 0.583333,
+            "recall": 0.7
+          },
+          "false": {
+            "calls": 8,
+            "hits": 5,
+            "groups": 6,
+            "precision": 0.625,
+            "recall": 0.5
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 20,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          null,
+          {
+            "answers": 6,
+            "mean_score": 0.369444,
+            "observed": 0.333333
+          },
+          {
+            "answers": 13,
+            "mean_score": 0.509399,
+            "observed": 0.538462
+          },
+          {
+            "answers": 1,
+            "mean_score": 0.666789,
+            "observed": 1.0
+          },
+          null
+        ]
+      },
+      "personalized": {
+        "brier": 0.23135,
+        "ranking": {
+          "pairs": 10,
+          "wins": 7,
+          "ties": 0,
+          "credit": 7.0,
+          "accuracy": 0.7,
+          "comparable_speakers": 10,
+          "constant_decisions": 6,
+          "speaker_mean": 0.7,
+          "omit_one_range": [
+            0.666667,
+            0.777778
+          ]
+        },
+        "forced": {
+          "calls": 20,
+          "hits": 12,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.6,
+          "false_alarms": 3,
+          "true": {
+            "calls": 12,
+            "hits": 7,
+            "groups": 8,
+            "precision": 0.583333,
+            "recall": 0.7
+          },
+          "false": {
+            "calls": 8,
+            "hits": 5,
+            "groups": 6,
+            "precision": 0.625,
+            "recall": 0.5
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 20,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          null,
+          {
+            "answers": 3,
+            "mean_score": 0.359051,
+            "observed": 0.333333
+          },
+          {
+            "answers": 16,
+            "mean_score": 0.48291,
+            "observed": 0.5
+          },
+          {
+            "answers": 1,
+            "mean_score": 0.648299,
+            "observed": 1.0
+          },
+          null
+        ]
+      },
+      "direction_only": {
+        "brier": 0.252268,
+        "ranking": {
+          "pairs": 10,
+          "wins": 3,
+          "ties": 0,
+          "credit": 3.0,
+          "accuracy": 0.3,
+          "comparable_speakers": 10,
+          "constant_decisions": 7,
+          "speaker_mean": 0.3,
+          "omit_one_range": [
+            0.222222,
+            0.333333
+          ]
+        },
+        "forced": {
+          "calls": 20,
+          "hits": 9,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.45,
+          "false_alarms": 4,
+          "true": {
+            "calls": 13,
+            "hits": 6,
+            "groups": 8,
+            "precision": 0.461538,
+            "recall": 0.6
+          },
+          "false": {
+            "calls": 7,
+            "hits": 3,
+            "groups": 5,
+            "precision": 0.428571,
+            "recall": 0.3
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 20,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          null,
+          null,
+          {
+            "answers": 20,
+            "mean_score": 0.494118,
+            "observed": 0.5
+          },
+          null,
+          null
+        ]
+      },
+      "truth_only": {
+        "brier": 0.237552,
+        "ranking": {
+          "pairs": 10,
+          "wins": 7,
+          "ties": 0,
+          "credit": 7.0,
+          "accuracy": 0.7,
+          "comparable_speakers": 10,
+          "constant_decisions": 6,
+          "speaker_mean": 0.7,
+          "omit_one_range": [
+            0.666667,
+            0.777778
+          ]
+        },
+        "forced": {
+          "calls": 20,
+          "hits": 10,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.5,
+          "false_alarms": 4,
+          "true": {
+            "calls": 12,
+            "hits": 6,
+            "groups": 8,
+            "precision": 0.5,
+            "recall": 0.6
+          },
+          "false": {
+            "calls": 8,
+            "hits": 4,
+            "groups": 6,
+            "precision": 0.5,
+            "recall": 0.4
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 20,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          null,
+          {
+            "answers": 5,
+            "mean_score": 0.299201,
+            "observed": 0.4
+          },
+          {
+            "answers": 12,
+            "mean_score": 0.479128,
+            "observed": 0.5
+          },
+          {
+            "answers": 3,
+            "mean_score": 0.631844,
+            "observed": 0.666667
+          },
+          null
+        ]
+      },
+      "length": {
+        "brier": 0.149237,
+        "ranking": {
+          "pairs": 10,
+          "wins": 9,
+          "ties": 0,
+          "credit": 9.0,
+          "accuracy": 0.9,
+          "comparable_speakers": 10,
+          "constant_decisions": 1,
+          "speaker_mean": 0.9,
+          "omit_one_range": [
+            0.888889,
+            1.0
+          ]
+        },
+        "forced": {
+          "calls": 20,
+          "hits": 19,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.95,
+          "false_alarms": 0,
+          "true": {
+            "calls": 11,
+            "hits": 10,
+            "groups": 10,
+            "precision": 0.909091,
+            "recall": 1.0
+          },
+          "false": {
+            "calls": 9,
+            "hits": 9,
+            "groups": 9,
+            "precision": 1.0,
+            "recall": 0.9
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 20,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          null,
+          {
+            "answers": 6,
+            "mean_score": 0.322576,
+            "observed": 0.166667
+          },
+          {
+            "answers": 6,
+            "mean_score": 0.472984,
+            "observed": 0.166667
+          },
+          {
+            "answers": 8,
+            "mean_score": 0.676012,
+            "observed": 1.0
+          },
+          null
+        ]
+      },
+      "constant": {
+        "brier": 0.25,
+        "ranking": {
+          "pairs": 10,
+          "wins": 0,
+          "ties": 10,
+          "credit": 5.0,
+          "accuracy": 0.5,
+          "comparable_speakers": 10,
+          "constant_decisions": 10,
+          "speaker_mean": 0.5,
+          "omit_one_range": [
+            0.5,
+            0.5
+          ]
+        },
+        "forced": {
+          "calls": 20,
+          "hits": 10,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.5,
+          "false_alarms": 0,
+          "true": {
+            "calls": 20,
+            "hits": 10,
+            "groups": 10,
+            "precision": 0.5,
+            "recall": 1.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 20,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          null,
+          null,
+          {
+            "answers": 20,
+            "mean_score": 0.5,
+            "observed": 0.5
+          },
+          null,
+          null
+        ]
+      }
+    },
+    "personalized_minus": {
+      "unlabelled": {
+        "difference": -0.000489,
+        "speaker_interval": [
+          -0.003845,
+          0.002694
+        ]
+      },
+      "constant": {
+        "difference": -0.01865,
+        "speaker_interval": [
+          -0.041883,
+          0.006177
+        ]
+      },
+      "length": {
+        "difference": 0.082113,
+        "speaker_interval": [
+          0.052227,
+          0.111567
+        ]
+      }
+    }
+  },
+  "speech": {
+    "answers": 1176,
+    "speakers": 196,
+    "false_answers": 588,
+    "always_true_hits": 588,
+    "models": {
+      "unlabelled": {
+        "brier": 0.243763,
+        "ranking": {
+          "pairs": 588,
+          "wins": 357,
+          "ties": 3,
+          "credit": 358.5,
+          "accuracy": 0.609694,
+          "comparable_speakers": 196,
+          "constant_decisions": 23,
+          "speaker_mean": 0.609694,
+          "omit_one_range": [
+            0.607692,
+            0.612821
+          ]
+        },
+        "forced": {
+          "calls": 1176,
+          "hits": 677,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.57568,
+          "false_alarms": 247,
+          "true": {
+            "calls": 593,
+            "hits": 341,
+            "groups": 184,
+            "precision": 0.575042,
+            "recall": 0.579932
+          },
+          "false": {
+            "calls": 583,
+            "hits": 336,
+            "groups": 185,
+            "precision": 0.576329,
+            "recall": 0.571429
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 1176,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          {
+            "answers": 1,
+            "mean_score": 0.174339,
+            "observed": 1.0
+          },
+          {
+            "answers": 108,
+            "mean_score": 0.368938,
+            "observed": 0.407407
+          },
+          {
+            "answers": 966,
+            "mean_score": 0.500506,
+            "observed": 0.498965
+          },
+          {
+            "answers": 101,
+            "mean_score": 0.635217,
+            "observed": 0.60396
+          },
+          null
+        ]
+      },
+      "personalized": {
+        "brier": 0.244232,
+        "ranking": {
+          "pairs": 588,
+          "wins": 357,
+          "ties": 3,
+          "credit": 358.5,
+          "accuracy": 0.609694,
+          "comparable_speakers": 196,
+          "constant_decisions": 24,
+          "speaker_mean": 0.609694,
+          "omit_one_range": [
+            0.607692,
+            0.612821
+          ]
+        },
+        "forced": {
+          "calls": 1176,
+          "hits": 686,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.583333,
+          "false_alarms": 249,
+          "true": {
+            "calls": 580,
+            "hits": 339,
+            "groups": 184,
+            "precision": 0.584483,
+            "recall": 0.576531
+          },
+          "false": {
+            "calls": 596,
+            "hits": 347,
+            "groups": 184,
+            "precision": 0.582215,
+            "recall": 0.590136
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 1176,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          {
+            "answers": 1,
+            "mean_score": 0.151958,
+            "observed": 1.0
+          },
+          {
+            "answers": 113,
+            "mean_score": 0.364096,
+            "observed": 0.415929
+          },
+          {
+            "answers": 954,
+            "mean_score": 0.50111,
+            "observed": 0.498952
+          },
+          {
+            "answers": 108,
+            "mean_score": 0.63818,
+            "observed": 0.592593
+          },
+          null
+        ]
+      },
+      "direction_only": {
+        "brier": 0.250086,
+        "ranking": {
+          "pairs": 588,
+          "wins": 297,
+          "ties": 3,
+          "credit": 298.5,
+          "accuracy": 0.507653,
+          "comparable_speakers": 196,
+          "constant_decisions": 69,
+          "speaker_mean": 0.507653,
+          "omit_one_range": [
+            0.505128,
+            0.510256
+          ]
+        },
+        "forced": {
+          "calls": 1176,
+          "hits": 618,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.52551,
+          "false_alarms": 228,
+          "true": {
+            "calls": 690,
+            "hits": 360,
+            "groups": 179,
+            "precision": 0.521739,
+            "recall": 0.612245
+          },
+          "false": {
+            "calls": 486,
+            "hits": 258,
+            "groups": 144,
+            "precision": 0.530864,
+            "recall": 0.438776
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 1176,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          null,
+          null,
+          {
+            "answers": 1176,
+            "mean_score": 0.499789,
+            "observed": 0.5
+          },
+          null,
+          null
+        ]
+      },
+      "truth_only": {
+        "brier": 0.244237,
+        "ranking": {
+          "pairs": 588,
+          "wins": 356,
+          "ties": 3,
+          "credit": 357.5,
+          "accuracy": 0.607993,
+          "comparable_speakers": 196,
+          "constant_decisions": 23,
+          "speaker_mean": 0.607993,
+          "omit_one_range": [
+            0.605983,
+            0.611111
+          ]
+        },
+        "forced": {
+          "calls": 1176,
+          "hits": 676,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.57483,
+          "false_alarms": 239,
+          "true": {
+            "calls": 610,
+            "hits": 349,
+            "groups": 185,
+            "precision": 0.572131,
+            "recall": 0.593537
+          },
+          "false": {
+            "calls": 566,
+            "hits": 327,
+            "groups": 184,
+            "precision": 0.577739,
+            "recall": 0.556122
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 1176,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          {
+            "answers": 1,
+            "mean_score": 0.16359,
+            "observed": 1.0
+          },
+          {
+            "answers": 98,
+            "mean_score": 0.364037,
+            "observed": 0.316327
+          },
+          {
+            "answers": 979,
+            "mean_score": 0.498524,
+            "observed": 0.509704
+          },
+          {
+            "answers": 97,
+            "mean_score": 0.651339,
+            "observed": 0.57732
+          },
+          {
+            "answers": 1,
+            "mean_score": 0.803874,
+            "observed": 1.0
+          }
+        ]
+      },
+      "length": {
+        "brier": 0.240803,
+        "ranking": {
+          "pairs": 588,
+          "wins": 336,
+          "ties": 3,
+          "credit": 337.5,
+          "accuracy": 0.57398,
+          "comparable_speakers": 196,
+          "constant_decisions": 11,
+          "speaker_mean": 0.57398,
+          "omit_one_range": [
+            0.571795,
+            0.576923
+          ]
+        },
+        "forced": {
+          "calls": 1176,
+          "hits": 681,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.579082,
+          "false_alarms": 249,
+          "true": {
+            "calls": 585,
+            "hits": 339,
+            "groups": 186,
+            "precision": 0.579487,
+            "recall": 0.576531
+          },
+          "false": {
+            "calls": 591,
+            "hits": 342,
+            "groups": 195,
+            "precision": 0.57868,
+            "recall": 0.581633
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 1176,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          {
+            "answers": 1,
+            "mean_score": 0.151753,
+            "observed": 1.0
+          },
+          {
+            "answers": 187,
+            "mean_score": 0.354213,
+            "observed": 0.368984
+          },
+          {
+            "answers": 799,
+            "mean_score": 0.497692,
+            "observed": 0.481852
+          },
+          {
+            "answers": 189,
+            "mean_score": 0.650039,
+            "observed": 0.703704
+          },
+          null
+        ]
+      },
+      "constant": {
+        "brier": 0.25,
+        "ranking": {
+          "pairs": 588,
+          "wins": 0,
+          "ties": 588,
+          "credit": 294.0,
+          "accuracy": 0.5,
+          "comparable_speakers": 196,
+          "constant_decisions": 196,
+          "speaker_mean": 0.5,
+          "omit_one_range": [
+            0.5,
+            0.5
+          ]
+        },
+        "forced": {
+          "calls": 1176,
+          "hits": 588,
+          "abstain": 0,
+          "coverage": 1.0,
+          "accuracy": 0.5,
+          "false_alarms": 0,
+          "true": {
+            "calls": 1176,
+            "hits": 588,
+            "groups": 196,
+            "precision": 0.5,
+            "recall": 1.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "at_90": {
+          "calls": 0,
+          "hits": 0,
+          "abstain": 1176,
+          "coverage": 0.0,
+          "accuracy": null,
+          "false_alarms": 0,
+          "true": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          },
+          "false": {
+            "calls": 0,
+            "hits": 0,
+            "groups": 0,
+            "precision": null,
+            "recall": 0.0
+          }
+        },
+        "fifths": [
+          null,
+          null,
+          {
+            "answers": 1176,
+            "mean_score": 0.5,
+            "observed": 0.5
+          },
+          null,
+          null
+        ]
+      }
+    },
+    "personalized_minus": {
+      "unlabelled": {
+        "difference": 0.00047,
+        "speaker_interval": [
+          -3.4e-05,
+          0.000973
+        ]
+      },
+      "constant": {
+        "difference": -0.005768,
+        "speaker_interval": [
+          -0.009413,
+          -0.002076
+        ]
+      },
+      "length": {
+        "difference": 0.003429,
+        "speaker_interval": [
+          -0.001335,
+          0.008084
+        ]
+      }
+    }
+  }
+}

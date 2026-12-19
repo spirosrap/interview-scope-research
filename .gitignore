@@ -39,3 +39,7 @@
 !/EXTENSION.md
 !/extension_results.json
 !/CALIBRATION_PLAN.md
+!/calibrate.py
+!/test_calibrate.py
+!/CALIBRATION.md
+!/calibration_results.json
