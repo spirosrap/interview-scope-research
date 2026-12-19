@@ -72,7 +72,28 @@ def html(data):
         "expanded": new["all_formats"]["eligible"],
         "earlier": data["controlled"]["transfer"]["unlabelled"],
     }
+    study = json.loads(Path("within_results.json").read_text())
+    within = {}
+    for k in (
+        "later",
+        "earlier",
+        "later_all",
+        "earlier_all",
+        "expanded",
+        "expanded_all",
+        "controlled_all",
+        "controlled_matched",
+        "speech_all",
+        "speech_matched",
+    ):
+        r = study[k]
+        counts = {key: r[key] for key in ("n", "groups", "actual_false")}
+        within[k] = {
+            name: counts | r["models"][name]
+            for name in ("paired", "personal_direction", "v3", "length")
+        }
     data = {
+        "within": within,
         "replication": {k: {"unlabelled": v} for k, v in samples.items() if v},
         **data,
     }

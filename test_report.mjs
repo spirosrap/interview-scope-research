@@ -19,6 +19,20 @@ data.replication = {
   expanded: { unlabelled: fresh.all_formats.eligible },
   earlier: { unlabelled: data.controlled.transfer.unlabelled },
 }
+const within = JSON.parse(
+  readFileSync(new URL('./within_results.json', import.meta.url)),
+)
+data.within = Object.fromEntries(
+  Object.entries(within).map(([k, x]) => [
+    k,
+    Object.fromEntries(
+      Object.entries(x.models).map(([m, v]) => [
+        m,
+        { ...v, n: x.n, actual_false: x.actual_false },
+      ]),
+    ),
+  ]),
+)
 const errors = []
 let comparisons = 0
 try {
@@ -28,17 +42,20 @@ try {
     if (!r.url().startsWith('file:')) errors.push(r.url())
   })
   await page.goto(new URL('./report.html', import.meta.url).href)
-  assert.equal(await page.locator('#correct').textContent(), '9 / 16')
-  assert.equal(
-    await page.locator('#sample').inputValue(),
-    'replication.new_games',
-  )
+  assert.equal(await page.locator('#correct').textContent(), '7 / 16')
+  assert.equal(await page.locator('#sample').inputValue(), 'within.later')
   for (const lang of ['en', 'el']) {
     if (lang === 'el') {
       await page.setViewportSize({ width: 375, height: 812 })
       await page.click('#lang')
     }
     assert.equal(await page.locator('html').getAttribute('lang'), lang)
+    await page.selectOption('#sample', 'within.later')
+    await page.locator('#forced').click()
+    await page.locator('[data-pick=personal_direction]').click()
+    assert.equal(await page.locator('#correct').textContent(), '8 / 16')
+    await page.locator('[data-pick=paired]').click()
+    await page.locator('#forced').click()
     if (process.env.PREVIEW)
       await page.screenshot({
         path: join(process.env.PREVIEW, 'compare-' + lang + '.png'),
@@ -49,7 +66,25 @@ try {
         await page.selectOption('#sample', src + '.' + subset)
         for (const [model, stats] of Object.entries(variants)) {
           await page.selectOption('#reference', model)
-          for (const rule of ['forced', 'agreement', 'agree80', 'agree90']) {
+          if (src === 'within') {
+            const row = await page.locator('#ranking .on td').allTextContents()
+            const r = stats.ranking
+            assert.equal(
+              row[1],
+              new Intl.NumberFormat(lang).format(r.credit) + ' / ' + r.pairs,
+            )
+            assert.equal(row[2], stats.forced.hits + ' / ' + stats.n)
+            assert.equal(
+              row[3],
+              stats.forced.false.calls
+                ? stats.forced.false.hits + ' / ' + stats.forced.false.calls
+                : '—',
+            )
+            assert.equal(await page.locator('#rules button').count(), 2)
+          }
+          for (const rule of src === 'within'
+            ? ['forced', 'agreement']
+            : ['forced', 'agreement', 'agree80', 'agree90']) {
             const result = stats[rule]
             const v = await page.evaluate((rule) => {
               document.getElementById(rule).click()

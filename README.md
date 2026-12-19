@@ -2,13 +2,15 @@
 
 Can agreement between face, movement, voice and language models make a behavioral label more reliable? This repository tests that question on held-out recordings. The code reports aggregate errors and how often it declines to classify an answer. It does not rate anyone's honesty.
 
-**New Greek test.** The earlier 19/24 result fell to **9/16** on four new players in comparable games. Always choosing true got 10/16. Only three of seven false calls matched the reveal. [See the new test, exclusions and within-player checks](GREEK_TEST.md).
+**V4 · Within-speaker results.** Training on pairs of answers from the same person improved the ranking on the later Greek games from 7/17 to 9/17. Individual labels fell from 9/16 correct to 7/16. Even with the first round's answer key, the alternative method got only 8/16 right. [See the V4 comparison and its limits](WITHIN.md).
+
+**V3 · Greek replication.** The earlier 19/24 result fell to **9/16** on four new players in comparable games. Always choosing true got 10/16. Only three of seven false calls matched the reveal. [See the new test, exclusions and within-player checks](GREEK_TEST.md).
 
 **V3 did not reach 90% precision for both labels.** The strict rule required all channels to agree and the combined score to reach 90% in that direction. On controlled answers the rule abstained every time. The courtroom model transferred poorly to Greek speech, where seven of eleven confident false calls conflicted with the game's reveal.
 
-[Interactive report · English / Ελληνικά](report.html) · [All results](RESULTS.md) · [Evaluation plan](PLAN.md) · [Sources and methods](METHODS.md) · [Aggregate data](results.json)
+[Interactive report · English / Ελληνικά](report.html) · [Within-speaker results](WITHIN.md) · [V3 tables](RESULTS.md) · [Evaluation plan](PLAN.md) · [Sources and methods](METHODS.md) · [Aggregate data](results.json)
 
-Download [report.html](report.html) and open the saved file locally to compare all four decision rules offline. The report opens on the new Greek players. Choose the earlier Greek sample to compare the same rule on the original players.
+Download [report.html](report.html) and open the saved file locally to compare the models offline. The report opens with the V4 comparison on the later Greek players. Select a model to inspect its errors and abstentions. The earlier V3 views retain all four original decision rules.
 
 ## What happened at the 90% cutoff
 
@@ -48,4 +50,4 @@ With the browser test dependencies described in the [study guide](STUDY.md), run
 
 ## Scope
 
-This is the public research companion to a local customization of [Interview Scope](https://github.com/jimclydegm/LieDetectorAstra6.3). It contains the V3 evaluation and reports. The application and the separate factual claim checker are outside this repository. No participant recordings, transcripts, individual outputs or model weights are distributed. Do not use these experiments to judge a person or make consequential decisions.
+This is the public research companion to a local customization of [Interview Scope](https://github.com/jimclydegm/LieDetectorAstra6.3). It contains the V3 and V4 evaluations and reports. The application and the separate factual claim checker are outside this repository. No participant recordings, transcripts, individual outputs or model weights are distributed. Do not use these experiments to judge a person or make consequential decisions.

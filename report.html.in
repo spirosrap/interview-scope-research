@@ -7,7 +7,7 @@
       http-equiv="Content-Security-Policy"
       content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'"
     />
-    <title>Interview Scope · V3</title>
+    <title>Interview Scope · V4</title>
     <style>
       * {
         box-sizing: border-box;
@@ -125,6 +125,68 @@
         background: #174a43;
         color: #fff;
       }
+      .rules.two {
+        grid-template-columns: 1fr 1fr;
+      }
+      #ranking {
+        margin: 0 0 18px;
+      }
+      #ranking p {
+        font-size: 0.91rem;
+        color: #425d60;
+        margin: 12px 0 0;
+      }
+      #ranking table {
+        border-collapse: collapse;
+        font-size: 0.94rem;
+        width: 100%;
+        line-height: 1.35;
+      }
+      #ranking th,
+      #ranking td {
+        padding: 10px 12px;
+        text-align: right;
+        border-bottom: 1px solid #dfebe6;
+      }
+      #ranking th {
+        color: #49625e;
+        font-weight: 600;
+        font-size: 0.85rem;
+      }
+      #ranking th:first-child,
+      #ranking td:first-child {
+        text-align: left;
+      }
+      #ranking tr.on {
+        background: #e8f5ee;
+        color: #11564b;
+        font-weight: 700;
+      }
+      #ranking .pick {
+        border: 0;
+        background: transparent;
+        text-align: left;
+        color: inherit;
+        padding: 0;
+        font-weight: inherit;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+        text-decoration-color: #96b7ac;
+      }
+      @media (max-width: 620px) {
+        #ranking th,
+        #ranking td {
+          padding: 9px 4px;
+          font-size: 0.8rem;
+          overflow-wrap: anywhere;
+        }
+        #ranking table {
+          table-layout: fixed;
+        }
+        #ranking th:first-child {
+          width: 37%;
+        }
+      }
       #total {
         margin: 18px 0 14px;
         font-size: 0.94rem;
@@ -235,7 +297,7 @@
   <body>
     <main>
       <header>
-        <b>Interview Scope Research · V3</b><button id="lang">Ελληνικά</button>
+        <b>Interview Scope Research · V4</b><button id="lang">Ελληνικά</button>
       </header>
       <h1 data-t="title"></h1>
       <p class="sub" data-t="lead"></p>
@@ -250,6 +312,7 @@
         ></label>
       </div>
       <section class="panel">
+        <div id="ranking" hidden></div>
         <div class="rules" id="rules"></div>
         <div aria-live="polite">
           <div id="total"></div>
@@ -278,6 +341,34 @@
       const results = __RESULTS__
       const strings = {
         en: {
+          comparison: 'Can the model tell two answers apart?',
+          intro:
+            'Each pair contains one designated truth and one false statement from the same person. A correct ranking gives the false one the higher score. Calling each answer correctly is a separate test.',
+          pairCredit: 'Pairs ranked correctly',
+          answersRight: 'Correct labels',
+          falseRight: 'Correct false calls',
+          explain:
+            'All rows use forced choices. Pairs can share statements. Ties earn half credit.',
+          contributors: 'Speakers with both labels',
+          fixed: 'Same call throughout',
+          roundHits: 'Correct picks in complete rounds',
+          paired: 'V4 · Paired training',
+          personal_direction: 'V4 · Known first answers',
+          v3: 'V3 · Earlier model',
+          length: 'Length only',
+          privileged: 'Uses the first answer key for each person.',
+          rel: 'Uses the first answers without their key.',
+          info: 'The selected model’s label errors appear below.',
+          'within.later': 'V4 · Later Greek games',
+          'within.earlier': 'V4 · Earlier Greek games',
+          'within.later_all': 'V4 · Later games before filtering',
+          'within.earlier_all': 'V4 · Earlier games before filtering',
+          'within.expanded': 'V4 · All later formats',
+          'within.expanded_all': 'V4 · All later formats before filtering',
+          'within.controlled_all': 'V4 · Controlled, four channels',
+          'within.controlled_matched': 'V4 · Controlled, similar durations',
+          'within.speech_all': 'V4 · Controlled, voice and language',
+          'within.speech_matched': 'V4 · Speech, similar durations',
           title: 'How often was the label right?',
           lead: 'The 90% rule required a high score and agreement across the models. No test demonstrated 90% precision for both labels. Change the rule to see which errors remain.',
           sample: 'Evaluation sample',
@@ -329,6 +420,35 @@
           foot: 'All numbers describe groups of recordings. A model score is not a probability that an individual is lying. The two controlled samples overlap, as do the Greek tests. Each bar uses its own denominator.',
         },
         el: {
+          comparison: 'Ξεχωρίζει το μοντέλο δύο απαντήσεις του ίδιου ατόμου;',
+          intro:
+            'Κάθε ζεύγος περιέχει μία απάντηση με σήμανση «αλήθεια» και μία με σήμανση «ψέμα». Η κατάταξη είναι σωστή όταν η δεύτερη πάρει υψηλότερη βαθμολογία. Εξετάζουμε χωριστά την ένδειξη για κάθε απάντηση.',
+          pairCredit: 'Σωστή κατάταξη',
+          answersRight: 'Σωστές ενδείξεις',
+          falseRight: 'Σωστές ενδείξεις «ψέμα»',
+          explain:
+            'Ο πίνακας δείχνει υποχρεωτικές επιλογές. Μια απάντηση μπορεί να ανήκει σε πολλά ζεύγη. Η ισοπαλία δίνει μισό βαθμό.',
+          contributors: 'Ομιλητές και με τις δύο σημάνσεις',
+          fixed: 'Ίδια ένδειξη σε όλες τις απαντήσεις',
+          roundHits: 'Σωστές επιλογές σε πλήρεις γύρους',
+          paired: 'V4 · Εκπαίδευση με ζεύγη',
+          personal_direction: 'V4 · Γνωστές πρώτες απαντήσεις',
+          v3: 'V3 · Αρχικό μοντέλο',
+          length: 'Μόνο μήκος',
+          privileged:
+            'Χρησιμοποιεί τη σήμανση των πρώτων απαντήσεων του κάθε ατόμου.',
+          rel: 'Χρησιμοποιεί τις πρώτες απαντήσεις χωρίς τη σήμανσή τους.',
+          info: 'Ακολουθούν τα λάθη του επιλεγμένου μοντέλου.',
+          'within.later': 'V4 · Νεότερα ελληνικά παιχνίδια',
+          'within.earlier': 'V4 · Αρχικά ελληνικά παιχνίδια',
+          'within.later_all': 'V4 · Νεότερα πριν το φίλτρο',
+          'within.earlier_all': 'V4 · Αρχικά πριν το φίλτρο',
+          'within.expanded': 'V4 · Όλα τα νεότερα παιχνίδια',
+          'within.expanded_all': 'V4 · Όλα τα νεότερα πριν το φίλτρο',
+          'within.controlled_all': 'V4 · Πείραμα, τέσσερα κανάλια',
+          'within.controlled_matched': 'V4 · Πείραμα, παρόμοια διάρκεια',
+          'within.speech_all': 'V4 · Πείραμα, φωνή και γλώσσα',
+          'within.speech_matched': 'V4 · Ομιλία, παρόμοια διάρκεια',
           title: 'Πόσο συχνά ήταν σωστή η ένδειξη;',
           lead: 'Ο κανόνας του 90% απαιτεί υψηλή βαθμολογία και συμφωνία των μοντέλων. Καμία δοκιμή δεν τεκμηρίωσε ακρίβεια 90% και για τις δύο ενδείξεις. Άλλαξε τον κανόνα για να δεις πόσα λάθη απομένουν.',
           sample: 'Δείγμα αξιολόγησης',
@@ -383,8 +503,8 @@
       const $ = (id) => document.getElementById(id)
       let lang = 'en',
         rule = 'forced',
-        sample = 'replication.new_games',
-        model = 'unlabelled'
+        sample = 'within.later',
+        model = 'paired'
       const t = (k) => strings[lang][k]
       const pct = (v) =>
         v === null
@@ -402,14 +522,96 @@
           '%"></div></div>'
         )
       }
+      function comparison(choices, active) {
+        const box = $('ranking')
+        box.hidden = !active
+        document.querySelector('h1').textContent = t(
+          active ? 'comparison' : 'title',
+        )
+        document.querySelector('.sub').textContent = t(
+          active ? 'intro' : 'lead',
+        )
+        if (!active) {
+          box.replaceChildren()
+          return
+        }
+        const fraction = (a, b) =>
+          b ? new Intl.NumberFormat(lang).format(a) + ' / ' + b : '—'
+        const table = Object.entries(choices)
+          .map(([k, x]) => {
+            const r = x.ranking,
+              f = x.forced
+            return (
+              '<tr class="' +
+              (model === k ? 'on' : '') +
+              '"><td><button class="pick" data-pick="' +
+              k +
+              '">' +
+              t(k) +
+              '</button></td><td>' +
+              fraction(r.credit, r.pairs) +
+              '</td><td>' +
+              fraction(f.hits, x.n) +
+              '</td><td>' +
+              fraction(f.false.hits, f.false.calls) +
+              '</td></tr>'
+            )
+          })
+          .join('')
+        const r = choices[model].ranking
+        box.innerHTML =
+          '<table><thead><tr>' +
+          ['reference', 'pairCredit', 'answersRight', 'falseRight']
+            .map((k) => '<th>' + t(k) + '</th>')
+            .join('') +
+          '</tr></thead><tbody>' +
+          table +
+          '</tbody></table><p>' +
+          t('explain') +
+          '</p><p><b>' +
+          t(model) +
+          '</b> · ' +
+          t(model === 'personal_direction' ? 'privileged' : 'rel') +
+          ' ' +
+          t('contributors') +
+          ' · ' +
+          r.comparable_speakers +
+          '. ' +
+          t('fixed') +
+          ' · ' +
+          r.constant_decisions +
+          '. ' +
+          ('complete_rounds' in r
+            ? t('roundHits') +
+              ' · ' +
+              fraction(r.top_credit, r.complete_rounds) +
+              '. '
+            : '') +
+          t('info') +
+          '</p>'
+        for (const b of box.querySelectorAll('button'))
+          b.onclick = () => {
+            model = b.dataset.pick
+            $('reference').value = model
+            render()
+            box.querySelector('.on .pick').focus({ preventScroll: true })
+          }
+      }
       function render() {
         const [base, subset] = sample.split('.')
         const choices = results[base][subset]
+        const active = base === 'within'
+        comparison(choices, active)
+        const rules = active
+          ? ['forced', 'agreement']
+          : ['forced', 'agreement', 'agree80', 'agree90']
+        if (!rules.includes(rule)) rule = 'forced'
+        $('rules').classList.toggle('two', active)
         const a = choices[model],
           q = a[rule],
           truths = a.n - a.actual_false
         $('rules').replaceChildren()
-        for (const key of ['forced', 'agreement', 'agree80', 'agree90']) {
+        for (const key of rules) {
           const b = document.createElement('button')
           b.textContent = t(key)
           b.id = key
@@ -480,16 +682,20 @@
           truths +
           '. ' +
           t(
-            base === 'replication'
-              ? 'carry'
-              : subset === 'transfer'
-                ? 'gr'
-                : base === 'trials'
-                  ? 'court'
-                  : 'ctl',
+            active
+              ? /^(controlled|speech)/.test(subset)
+                ? 'ctl'
+                : 'gr'
+              : base === 'replication'
+                ? 'carry'
+                : subset === 'transfer'
+                  ? 'gr'
+                  : base === 'trials'
+                    ? 'court'
+                    : 'ctl',
           ) +
-          (model === 'size' ? ' ' + t('single') : '') +
-          (base === 'replication'
+          (model === 'size' || model === 'length' ? ' ' + t('single') : '') +
+          (active || base === 'replication'
             ? ' ' + t('always') + ' · ' + truths + ' / ' + a.n + '.'
             : '')
       }
@@ -514,7 +720,7 @@
       }
       $('sample').onchange = (e) => {
         sample = e.target.value
-        model = ''
+        if (!sample.startsWith('within.')) model = ''
         options()
       }
       $('reference').onchange = (e) => {
