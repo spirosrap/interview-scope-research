@@ -20,3 +20,7 @@ Reserve the first complete resolved trio per player as labeled enrollment. Test 
 The primary endpoint per language is top-choice accuracy for the designated false statement, with fractional credit for ties. Compare V8 to speech V5 first and to speech V6 and V7 secondarily. Include chance, fixed positions, longest answer and V7 length-only controls. Report paired whole-player 95% intervals from 20,000 bootstrap draws with seed 20261219, leave-one-production-out ranges, player means, true and false errors, pairwise comparisons, negative log choice share, statement mean squared error, 90% coverage and abstentions. Suppress samples with fewer than two people. Do not pool test languages. These shares describe choices within the game. They do not establish individual honesty or intent.
 
 Keep V8 experimental unless new results consistently improve on V5, V6, V7 and simple controls across languages with lower share error and positive paired lower bounds against V5. The app remains unchanged during the study.
+
+## Selection recorded before new feature extraction
+
+The joint model with penalty 400 had the lowest development loss. It combines the V5 speech score and 48 relative measurements. We froze that configuration after the nested comparison on 106 earlier rounds from 43 people in 19 productions. In the nested check V5 got 46 right and V8 got 42. The solver uses ridge-rescaled coordinates for numerical stability, which preserves the specified loss.
