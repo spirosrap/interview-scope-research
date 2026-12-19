@@ -73,3 +73,8 @@
 !/test_v8.py
 !/V8.md
 !/v8_results.json
+!/V3_FOLLOWUP_PLAN.md
+!/V3_FOLLOWUP.md
+!/v3_followup.py
+!/v3_followup.json
+!/test_v3_followup.py
